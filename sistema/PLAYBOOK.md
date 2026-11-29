@@ -9,7 +9,7 @@ Donos de negócio brasileiros que faturam nos EUA, Portugal, Espanha ou Austrál
 2 Reels por dia, às 10h e às 18h. Antes de agendar, consulte a fila e não ocupe horário já usado.
 
 - Help (cerca de 9 por semana): dúvida real de quem contrata ou anuncia fora. Fale com o dono do negócio, não com gestor de tráfego.
-- Hub (cerca de 4 por semana): séries fixas. "Câmbio da semana" (só com câmbio e fonte verificados), "Raio-X" (leitura de conta com números rotulados como exemplo), "Vida de quem opera fora".
+- Hub (cerca de 4 por semana): séries fixas. "Câmbio da semana" (só com câmbio e fonte verificados), "Raio-X" (leitura de conta com números rotulados como exemplo), "Vida de quem opera fora", "Notícia da semana" (notícia de marketing dos últimos 7 dias, confirmada em 2 fontes e citada na legenda).
 - Hero (cerca de 1 por semana): peça para compartilhar, como comparação de custo entre países, sempre com fonte citada na legenda.
 
 ## Direção visual

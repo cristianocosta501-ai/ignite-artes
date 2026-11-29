@@ -46,3 +46,69 @@
 
 
 "(teste)": peça do teste interior de SP (ver PLAYBOOK). Fala com o dono de PME sobre os serviços da Ignite, sem citar cidade nem região.
+
+## Dezembro: tendências e notícias de marketing
+
+De 29/11 a 06/12, a fila do Metricool já está ocupada pelos posts do Cristiano (10h, 13h e 19h), então as linhas abaixo começam em 07/12. Tema do mês: tendências de marketing de dezembro e notícias das plataformas, sempre traduzidas em decisão para o dono do negócio. Por dia: 1 peça Brasil às 12h e 1 internacional em rodízio. 24/12, 25/12 e o internacional de 31/12 ficam sem post. Carrossel só 1 por semana no horário Brasil, como o balanço do teste recomendou.
+
+| Data | Hora | Tipo | Formato | Região | Assunto | Status |
+|---|---|---|---|---|---|---|
+| Seg 07/12 | 12h | Reel | Hub | Brasil | Notícia: Black Friday 2026 com mais pedidos (+10,5%) e tíquete médio menor (-5,5%). O que isso muda no seu anúncio de Natal (fonte: Neotrust/Confi) (palavra-chave: tráfego pago) | Planejado |
+| Seg 07/12 | 18h | Reel | Hub | EUA | Notícia: o que a temporada de fim de ano nos EUA mostrou até aqui, de Black Friday a Cyber Monday (com fonte) (palavra-chave: negócio nos EUA) | Planejado |
+| Ter 08/12 | 12h | Reel | Help | Brasil | A Black Friday vendeu à noite (pico entre 19h e 20h): programe anúncio e atendimento para o horário que vende (fonte: Neotrust/Confi) (palavra-chave: anúncios no Instagram) | Planejado |
+| Ter 08/12 | 10h | Reel | Help | Portugal e Espanha | Natal em Portugal, Reis na Espanha: a campanha da Europa vai até 6 de janeiro (palavra-chave: negócio em Portugal, Espanha) | Planejado |
+| Qua 09/12 | 12h | Carrossel | Hub | Brasil | Notícia: o que a Meta ligou por padrão na sua conta em novembro (ofertas detectadas no site, medição de conversão no aparelho) e como conferir (palavra-chave: Meta Ads) | Planejado |
+| Qua 09/12 | 19h | Reel | Help | Austrália | Natal no verão: o Boxing Day (26/12) é a data que vende na Austrália (palavra-chave: negócio na Austrália) | Planejado |
+| Qui 10/12 | 12h | Reel | Help | Brasil | 13º no bolso: quando o cliente recebe a 2ª parcela e como ajustar a verba nessa semana (conferir a data legal no dia) (palavra-chave: como anunciar) | Planejado |
+| Qui 10/12 | 18h | Reel | Hub | EUA | Notícia: a Meta passou a aceitar atribuição de ferramentas externas (23/11): medir a venda em dólar com o que você já usa (palavra-chave: anúncios, em dólar) | Planejado |
+| Sex 11/12 | 12h | Reel | Hub | Brasil | Notícia: o Google anunciou outra atualização da busca para dezembro. Quem depende só do orgânico oscila; anúncio no Google e perfil da empresa seguram a procura (palavra-chave: anúncios no Google) | Planejado |
+| Sex 11/12 | 10h | Reel | Hub | Portugal e Espanha | Câmbio da semana: o euro em dezembro (PTAX do Banco Central no dia) | Planejado |
+| Sáb 12/12 | 12h | Reel | Help | Brasil | Parcelado ou Pix: a forma de pagamento que precisa estar no anúncio de Natal (fonte: pesquisa Fecomércio MG, citar que é de Minas Gerais) (palavra-chave: marketing para pequenas empresas) | Planejado |
+| Sáb 12/12 | 19h | Reel | Help | Austrália | Férias de verão de dezembro a janeiro: o calendário do anúncio na Austrália (conferir as datas no dia) (palavra-chave: negócio na Austrália) | Planejado |
+| Dom 13/12 | 12h | Reel | Hub | Brasil | Tendência: 43,9% topariam uma IA que pesquisa e compara compras por eles. Preço claro, avaliação e perfil completo passam a vender (fonte: Mobile Time/Opinion Box) (palavra-chave: tráfego pago) | Planejado |
+| Dom 13/12 | 18h | Reel | Hub | EUA | Câmbio da semana: o dólar em dezembro (PTAX do Banco Central no dia) | Planejado |
+| Seg 14/12 | 12h | Carrossel | Help | Brasil | Natal no balcão: anúncio para quem vende na loja física (alcance pelo bairro, horário de fim de ano no Google, retirada na loja) (palavra-chave: anúncios no Google) | Planejado |
+| Seg 14/12 | 10h | Reel | Help | Portugal e Espanha | A Black Friday acabou na Europa: o que a campanha de dezembro mantém e o que troca (palavra-chave: negócio em Portugal, Espanha) | Planejado |
+| Ter 15/12 | 12h | Reel | Hub | Brasil | Notícia da semana (escolhida no dia; ver regra abaixo) (palavra-chave conforme a notícia) | Planejado |
+| Ter 15/12 | 19h | Reel | Hub | Austrália | Câmbio da semana: o dólar australiano em dezembro (com fonte e data) | Planejado |
+| Qua 16/12 | 12h | Reel | Help | Brasil | Tíquete médio caiu na Black Friday: kit, combo e presente pronto no anúncio de Natal (fonte: Neotrust/Confi) (palavra-chave: anúncios no Instagram) | Planejado |
+| Qua 16/12 | 18h | Reel | Help | EUA | Passou o prazo de entrega? Gift card e retirada na loja ainda vendem nos EUA (palavra-chave: negócio nos EUA) | Planejado |
+| Qui 17/12 | 12h | Reel | Hub | Brasil | Raio-X de dezembro: o custo por venda sobe, e tudo bem se a margem segura (dados fictícios) (palavra-chave: custo por venda) | Planejado |
+| Qui 17/12 | 10h | Reel | Hero | Portugal e Espanha | Dezembro no comércio online de Portugal e Espanha em números (dado oficial com fonte; sem fonte, trocar o tema) (palavra-chave: em euro) | Planejado |
+| Sex 18/12 | 12h | Reel | Help | Brasil | Depois do dia 20, o anúncio de Natal vira vale-presente, retirada na loja e entrega no mesmo dia (palavra-chave: Meta Ads) | Planejado |
+| Sex 18/12 | 19h | Reel | Hero | Austrália | Boxing Day em números: quanto o varejo australiano vende (com fonte; sem fonte, trocar o tema) (palavra-chave: em dólar australiano) | Planejado |
+| Sáb 19/12 | 12h | Reel | Help | Brasil | Recesso no WhatsApp: mensagem automática de fim de ano e a lista de quem chamou para responder em janeiro (palavra-chave: vender pelo WhatsApp) | Planejado |
+| Sáb 19/12 | 18h | Reel | Help | EUA | Último sábado antes do Natal: os prazos de entrega dos Correios americanos e das transportadoras no anúncio (datas conferidas no dia) (palavra-chave: negócio nos EUA) | Planejado |
+| Dom 20/12 | 12h | Carrossel | Hub | Brasil | Retrospectiva 2026: 5 mudanças do ano no Google e na Meta que o dono do negócio precisa saber (cada uma com fonte) (palavra-chave: tráfego pago) | Planejado |
+| Dom 20/12 | 10h | Reel | Hub | Portugal e Espanha | Vida de quem opera na Europa: fechar o ano com o relatório em euro | Planejado |
+| Seg 21/12 | 12h | Reel | Help | Brasil | Semana do Natal: pausar, manter ou subir a verba? (palavra-chave: gestão de tráfego) | Planejado |
+| Seg 21/12 | 19h | Reel | Hub | Austrália | Vida de quem opera na Austrália: Natal no verão com o cliente de férias | Planejado |
+| Ter 22/12 | 12h | Reel | Hub | Brasil | Notícia da semana (escolhida no dia) (palavra-chave conforme a notícia) | Planejado |
+| Ter 22/12 | 18h | Reel | Hub | EUA | Tendências de 2027 para quem tem negócio nos EUA (com fonte) (palavra-chave: tráfego pago, em dólar) | Planejado |
+| Qua 23/12 | 12h | Reel | Help | Brasil | Recesso de fim de ano: quem olha a conta de anúncios enquanto a empresa fecha (palavra-chave: agência de marketing) | Planejado |
+| Qua 23/12 | 10h | Reel | Help | Portugal e Espanha | Liquidação de janeiro na Espanha: anúncio pronto antes da data de início (conferir a data no dia) (palavra-chave: negócio na Espanha) | Planejado |
+| Sáb 26/12 | 12h | Reel | Help | Brasil | Janeiro começa agora: a verba de 2027 em 3 contas (exemplo em R$) (palavra-chave: custo por venda) | Planejado |
+| Sáb 26/12 | 19h | Reel | Help | Austrália | Depois do Boxing Day: a semana até o Ano Novo na conta de anúncios (palavra-chave: negócio na Austrália) | Planejado |
+| Dom 27/12 | 12h | Carrossel | Hub | Brasil | Tendências de 2027 que já apareceram em dezembro: IA comparando preço, atribuição externa, ofertas automáticas (com fonte) (palavra-chave: marketing para pequenas empresas) | Planejado |
+| Dom 27/12 | 18h | Reel | Help | EUA | Ano novo, verba nova: a conta de janeiro em dólar (palavra-chave: negócio nos EUA) | Planejado |
+| Seg 28/12 | 12h | Reel | Help | Brasil | Liquidação de janeiro: como anunciar estoque parado sem queimar a marca (palavra-chave: Meta Ads) | Planejado |
+| Seg 28/12 | 10h | Reel | Hub | Portugal e Espanha | Câmbio da semana: o euro no fim do ano (PTAX do Banco Central no dia) | Planejado |
+| Ter 29/12 | 12h | Reel | Hub | Brasil | Notícia da semana (escolhida no dia) (palavra-chave conforme a notícia) | Planejado |
+| Ter 29/12 | 19h | Reel | Hub | Austrália | Tendências de 2027 para quem tem negócio na Austrália (com fonte) (palavra-chave: negócio na Austrália) | Planejado |
+| Qua 30/12 | 12h | Reel | Hub | Brasil | Raio-X: o fechamento do ano em uma página (dados fictícios) (palavra-chave: relatório de marketing) | Planejado |
+| Qua 30/12 | 18h | Reel | Hub | EUA | Câmbio da semana: o dólar no fim do ano (PTAX do Banco Central no dia) | Planejado |
+| Qui 31/12 | 12h | Reel | Help | Brasil | Meta de 2027 com número: venda, custo por venda e data para revisar (palavra-chave: gestão de tráfego) | Planejado |
+
+Regras de dezembro:
+- Notícia e tendência só entram com fonte verificada na web no dia da produção, com data e veículo na legenda. Os números abaixo foram levantados em 29/11 e precisam ser conferidos de novo antes de ir para a arte.
+- "Notícia da semana": no dia, escolha a notícia de marketing dos últimos 7 dias que mais muda a decisão do dono (plataforma, busca, comércio, pagamento) e confirme em 2 fontes. Se nada relevante saiu, troque por uma dica de dezembro da mesma região.
+- Data legal ou de calendário (13º, prazos de entrega, liquidações, férias) é conferida no dia, em fonte oficial.
+- Pesquisa regional é citada como regional: a da Fecomércio MG é de Minas Gerais.
+- Não repita os temas que já estão na fila de 29/11 a 06/12 (ler a Black Friday, quando subir o anúncio de Natal, o que muda na conta em dezembro, o painel depois da Black Friday).
+
+Fontes já levantadas em 29/11:
+- Black Friday 2026: R$ 5,45 bi no e-commerce na sexta (+3%), 10,49 milhões de pedidos (+10,5%), tíquete médio de R$ 519,79 (-5,5%), pico entre 19h e 19h59 e 35,6% do faturamento à noite. Fonte: Confi/Neotrust, via CNN Brasil (28/11/2026): https://www.cnnbrasil.com.br/economia/money/negocios/black-friday-tem-leve-alta-no-faturamento-e-soma-r-545-bi-diz-pesquisa/
+- Sábado pós-Black Friday: R$ 1,86 bi (-1,1%). Fonte: Neotrust, via InfoMoney/O Globo (29/11/2026): https://www.infomoney.com.br/mercados/no-dia-seguinte-a-black-friday-2026-comercio-eletronico-fatura-11-menos-que-em-25/
+- Google: core update de novembro de 10/11 a 24/11 e outro anunciado para dezembro. Meta: atribuição personalizada no Gerenciador de Eventos (23/11). Pesquisa Mobile Time/Opinion Box: 43,9% topariam um agente de IA para comparar compras. Fonte: boletim Lucro Digital (25/11/2026): https://www.lucrodigital.com.br/boletim-lucro-digital-2026-11-25/
+- Meta: medição de conversão no aparelho ligada por padrão (12/11) e "ofertas detectadas" do site usadas nos anúncios, também marcada por padrão. Fonte: Ads Uploader (25/11/2026): https://adsuploader.com/blog/meta-ads-updates (confirmar na central de ajuda da Meta antes de publicar).
+- Natal 2026 em Minas Gerais: 43,4% esperam vender mais; pagamento: cartão parcelado 44%, Pix 28,8%; 60% esperam o pico na segunda quinzena. Fonte: Fecomércio MG (25/11/2026): https://noticiasdahora.com.br/cidades/outras-noticias/fecomercio-aponta-empresarios-do-setor-varejista-apostam-em-atendimento-e-promocoes-no-natal/
