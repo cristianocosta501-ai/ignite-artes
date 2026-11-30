@@ -1,0 +1,17 @@
+{"peca":"2026-12-02 10h reel resultado-mes-que-vem (retrofit de áudio)","fps":30,"frames":900,"cues":[
+{"frame":0,"type":"impact","hero":true,"what":"gancho: o resultado vem mês que vem"},
+{"frame":31,"type":"pop","hero":false,"what":"card mensagem da agência"},
+{"frame":178,"type":"whoosh","hero":false,"what":"transição laranja 1"},
+{"frame":208,"type":"tick","hero":false,"what":"etiqueta setembro"},
+{"frame":238,"type":"tick","hero":false,"what":"etiqueta outubro"},
+{"frame":268,"type":"stamp","hero":true,"what":"principal: novembro, terceiro mês"},
+{"frame":299,"type":"click","hero":false,"what":"rótulo e dezembro?"},
+{"frame":358,"type":"whoosh","hero":false,"what":"transição laranja 2"},
+{"frame":391,"type":"click","hero":false,"what":"rótulo aprendizado não dura 3 meses"},
+{"frame":508,"type":"whoosh","hero":false,"what":"transição laranja 3"},
+{"frame":535,"type":"pop","hero":false,"what":"card 1 meta com número"},
+{"frame":589,"type":"pop","hero":false,"what":"card 2 data para revisar"},
+{"frame":643,"type":"pop","hero":false,"what":"card 3 o que muda se não bater"},
+{"frame":718,"type":"whoosh","hero":false,"what":"transição laranja 4"},
+{"frame":763,"type":"stamp","hero":true,"what":"CTA comenta quantas vezes"},
+{"frame":788,"type":"click","hero":false,"what":"rótulo sem julgamento"}]}
