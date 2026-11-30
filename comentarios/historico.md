@@ -53,3 +53,8 @@
 - Pista fora da regra (post não visto, sem link direto e sem comentário pronto): Ginny Marvin (Ads Liaison do Google) respondeu no LinkedIn a David Melamed sobre pontuar valores de conversão de forma dinâmica no Smart Bidding, citado pelo Search Engine Roundtable em 25/11/2026. Post em inglês, data do post não conferida, achável no perfil dela ou no dele.
 - Décimo dia útil seguido sem post (duas semanas inteiras): a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
 - Lista de alvos sem alterações; nenhum nome novo nesta semana.
+
+## 2026-11-30 (segunda)
+- Nenhum post sugerido. Seis buscas (Black Friday e balanço da Neotrust, Meta Ads, Google Ads, CAC, atribuição, varejo, nomes da lista e prefixo de ID das publicações de 28 a 30/11) só devolveram posts do LinkedIn de 2021 a 2023 e matérias de veículos. A abertura de 6 páginas e perfis da lista (Mercado & Consumo, E-Commerce Brasil, Meio & Mensagem, Google Ads, Rafael Kiso, Gustavo Esteves) falhou por permissão de leitura não concedida nesta execução. Nada foi completado com post antigo.
+- Décimo primeiro dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
+- Lista de alvos sem alterações; nenhum nome novo nesta semana.
