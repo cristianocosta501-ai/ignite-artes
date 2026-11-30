@@ -1,0 +1,17 @@
+{"peca":"2026-11-30 reel clicou-nao-chamou (retrofit de áudio)","fps":30,"frames":900,"cues":[
+{"frame":0,"type":"impact","hero":true,"what":"gancho: título na tela"},
+{"frame":31,"type":"pop","hero":false,"what":"card 240 cliques no botão"},
+{"frame":67,"type":"stamp","hero":true,"what":"número principal: 31 conversas"},
+{"frame":178,"type":"whoosh","hero":false,"what":"transição laranja 1"},
+{"frame":208,"type":"tick","hero":false,"what":"etiqueta sem mensagem pronta"},
+{"frame":238,"type":"tick","hero":false,"what":"etiqueta sem preço"},
+{"frame":272,"type":"click","hero":false,"what":"rótulo e aí desistiu"},
+{"frame":358,"type":"whoosh","hero":false,"what":"transição laranja 2"},
+{"frame":391,"type":"click","hero":false,"what":"rótulo não sabe o que perguntar"},
+{"frame":508,"type":"whoosh","hero":false,"what":"transição laranja 3"},
+{"frame":535,"type":"pop","hero":false,"what":"card 1 mensagem pronta"},
+{"frame":589,"type":"pop","hero":false,"what":"card 2 preço ou faixa"},
+{"frame":643,"type":"pop","hero":false,"what":"card 3 resposta automática"},
+{"frame":718,"type":"whoosh","hero":false,"what":"transição laranja 4"},
+{"frame":763,"type":"stamp","hero":true,"what":"CTA manda para quem cuida do WhatsApp"},
+{"frame":788,"type":"click","hero":false,"what":"rótulo vale conferir"}]}
