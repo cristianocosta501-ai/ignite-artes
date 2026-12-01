@@ -1,15 +1,9 @@
 {
-"fetchedAt": "2026-11-30T08:40:00Z",
+"fetchedAt": "2026-12-01T08:30:00Z",
 "source": "Metricool",
 "profile": "ignit.agency",
-"followers": 59,
+"followers": 61,
 "daily": [
-{
-"d": "2026-09-01",
-"followers": 53,
-"reach": 4,
-"views": 14
-},
 {
 "d": "2026-09-02",
 "followers": 53,
@@ -541,8 +535,14 @@
 {
 "d": "2026-11-29",
 "followers": 59,
-"reach": 62,
-"views": 263
+"reach": 86,
+"views": 298
+},
+{
+"d": "2026-11-30",
+"followers": 61,
+"reach": 86,
+"views": 216
 }
 ],
 "posts": [
@@ -878,7 +878,7 @@
 "title": "Anúncios para brasileiros nos EUA ou para o público americano?",
 "url": "https://www.instagram.com/p/DfzvrauiLtw/",
 "reach": 21,
-"views": 43,
+"views": 44,
 "likes": 14,
 "comments": 0,
 "saves": 6,
@@ -994,9 +994,9 @@
 "region": "Brasil",
 "title": "Desconto não conserta anúncio ruim",
 "url": "https://www.instagram.com/p/DgNgCS5ijV4/",
-"reach": 15,
-"views": 49,
-"likes": 9,
+"reach": 16,
+"views": 51,
+"likes": 10,
 "comments": 1,
 "saves": 5,
 "shares": 0
@@ -1034,7 +1034,7 @@
 "title": "Relatório de tráfego pago: o que o painel precisa mostrar primeiro",
 "url": "https://www.instagram.com/p/DgQEwHfiNuv/",
 "reach": 16,
-"views": 47,
+"views": 49,
 "likes": 11,
 "comments": 0,
 "saves": 6,
@@ -1047,7 +1047,7 @@
 "title": "O que olhar antes de aumentar a verba de anúncio",
 "url": "https://www.instagram.com/reel/DgSUiNUBrCs/",
 "reach": 80,
-"views": 109,
+"views": 110,
 "likes": 11,
 "comments": 0,
 "saves": 8,
@@ -1060,7 +1060,7 @@
 "title": "Trocar de agência não conserta rastreio",
 "url": "https://www.instagram.com/p/DgTSJZMipKY/",
 "reach": 17,
-"views": 41,
+"views": 42,
 "likes": 13,
 "comments": 0,
 "saves": 7,
@@ -1085,8 +1085,8 @@
 "region": "Brasil",
 "title": "Por que o anúncio mais curtido vendeu menos",
 "url": "https://www.instagram.com/reel/DgU5OnGivBK/",
-"reach": 13,
-"views": 27,
+"reach": 14,
+"views": 30,
 "likes": 11,
 "comments": 0,
 "saves": 6,
@@ -1098,8 +1098,8 @@
 "region": "Brasil",
 "title": "Quem vende no fim de ano começou a anunciar em outubro",
 "url": "https://www.instagram.com/p/DgV231XiMCR/",
-"reach": 14,
-"views": 34,
+"reach": 17,
+"views": 40,
 "likes": 9,
 "comments": 0,
 "saves": 5,
@@ -1111,36 +1111,67 @@
 "region": "Brasil",
 "title": "Como ler o resultado da Black Friday",
 "url": "https://www.instagram.com/p/DgVN9_-Dc2M/",
-"reach": 14,
-"views": 32,
+"reach": 15,
+"views": 37,
 "likes": 10,
 "comments": 0,
 "saves": 7,
 "shares": 0
+},
+{
+"date": "2026-11-30",
+"type": "Reel",
+"region": "Brasil",
+"title": "Por que o cliente clica no anúncio e não chama no WhatsApp",
+"url": "https://www.instagram.com/reel/DgXeaz3zwJg/",
+"reach": 12,
+"views": 17,
+"likes": 10,
+"comments": 1,
+"saves": 4,
+"shares": 0
+},
+{
+"date": "2026-11-30",
+"type": "Post",
+"region": "Brasil",
+"title": "Por que o anúncio com mais curtida não é o que mais vende",
+"url": "https://www.instagram.com/p/DgYbwV3jc-j/",
+"reach": 8,
+"views": 20,
+"likes": 4,
+"comments": 0,
+"saves": 2,
+"shares": 0
+},
+{
+"date": "2026-11-30",
+"type": "Post",
+"region": "Brasil",
+"title": "48 prompts de Claude para planejar, criar, anunciar e medir sua mídia",
+"url": "https://www.instagram.com/p/DgYOEvoCs9t/",
+"reach": 11,
+"views": 35,
+"likes": 7,
+"comments": 10,
+"saves": 4,
+"shares": 0
+},
+{
+"date": "2026-11-30",
+"type": "Carrossel",
+"region": "Brasil",
+"title": "Por que o custo por venda subiu",
+"url": "https://www.instagram.com/p/DgXyz_ZCDN9/",
+"reach": 6,
+"views": 23,
+"likes": 5,
+"comments": 0,
+"saves": 3,
+"shares": 0
 }
 ],
 "queue": [
-{
-"date": "2026-11-30",
-"time": "10h",
-"type": "Reel",
-"region": "Brasil",
-"title": "Por que o cliente clica no anúncio e não chama no WhatsApp"
-},
-{
-"date": "2026-11-30",
-"time": "13h",
-"type": "Carrossel",
-"region": "Brasil",
-"title": "Por que o custo por venda subiu"
-},
-{
-"date": "2026-11-30",
-"time": "19h",
-"type": "Post",
-"region": "Brasil",
-"title": "Por que o anúncio com mais curtida não é o que mais vende"
-},
 {
 "date": "2026-12-01",
 "time": "10h",
@@ -1167,7 +1198,7 @@
 "time": "10h",
 "type": "Reel",
 "region": "Brasil",
-"title": "O resultado vem mês que vem"
+"title": "\"O resultado vem mês que vem\""
 },
 {
 "date": "2026-12-02",

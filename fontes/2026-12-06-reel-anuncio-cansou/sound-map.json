@@ -1,0 +1,97 @@
+{
+"peca": "2026-12-06 10h reel anuncio-cansou-frequencia (retrofit de áudio)",
+"fps": 30,
+"frames": 900,
+"cues": [
+{
+"frame": 0,
+"type": "impact",
+"hero": true,
+"what": "gancho: o anúncio que vendia cansou"
+},
+{
+"frame": 31,
+"type": "stamp",
+"hero": false,
+"what": "etiqueta frequência 4,6 (exemplo)"
+},
+{
+"frame": 178,
+"type": "whoosh",
+"hero": false,
+"what": "transição laranja 1"
+},
+{
+"frame": 208,
+"type": "tick",
+"hero": false,
+"what": "rótulo SEMANA 1: 1,4"
+},
+{
+"frame": 238,
+"type": "stamp",
+"hero": true,
+"what": "número principal: SEMANA 5: 4,6"
+},
+{
+"frame": 271,
+"type": "click",
+"hero": false,
+"what": "anotação e o custo subindo"
+},
+{
+"frame": 358,
+"type": "whoosh",
+"hero": false,
+"what": "transição laranja 2"
+},
+{
+"frame": 392,
+"type": "click",
+"hero": false,
+"what": "anotação passa direto pelo anúncio"
+},
+{
+"frame": 508,
+"type": "whoosh",
+"hero": false,
+"what": "transição laranja 3"
+},
+{
+"frame": 535,
+"type": "pop",
+"hero": false,
+"what": "card 1 novo gancho, mesma oferta"
+},
+{
+"frame": 589,
+"type": "pop",
+"hero": false,
+"what": "card 2 outro formato"
+},
+{
+"frame": 643,
+"type": "pop",
+"hero": false,
+"what": "card 3 público maior"
+},
+{
+"frame": 718,
+"type": "whoosh",
+"hero": false,
+"what": "transição laranja 4"
+},
+{
+"frame": 763,
+"type": "stamp",
+"hero": true,
+"what": "CTA comenta QUANTAS SEMANAS"
+},
+{
+"frame": 788,
+"type": "click",
+"hero": false,
+"what": "rótulo a gente responde"
+}
+]
+}

@@ -1,0 +1,115 @@
+{
+"peca": "2026-12-05 10h reel vendeu-ou-vibrou (retrofit de áudio)",
+"fps": 30,
+"frames": 900,
+"cues": [
+{
+"frame": 0,
+"type": "impact",
+"hero": true,
+"what": "gancho: vendeu ou só vibrou?"
+},
+{
+"frame": 29,
+"type": "receive",
+"hero": false,
+"what": "notificação nova compra 1"
+},
+{
+"frame": 66,
+"type": "receive",
+"hero": false,
+"what": "notificação nova compra 2"
+},
+{
+"frame": 100,
+"type": "receive",
+"hero": false,
+"what": "notificação nova compra 3"
+},
+{
+"frame": 178,
+"type": "whoosh",
+"hero": false,
+"what": "transição laranja 1"
+},
+{
+"frame": 260,
+"type": "tick",
+"hero": false,
+"what": "rótulo PAINEL: 3"
+},
+{
+"frame": 285,
+"type": "stamp",
+"hero": true,
+"what": "número principal: CAIXA: 1"
+},
+{
+"frame": 358,
+"type": "whoosh",
+"hero": false,
+"what": "transição laranja 2"
+},
+{
+"frame": 367,
+"type": "thump",
+"hero": false,
+"what": "card do gerenciador pousa"
+},
+{
+"frame": 471,
+"type": "press",
+"hero": false,
+"what": "palavra FECHA"
+},
+{
+"frame": 508,
+"type": "whoosh",
+"hero": false,
+"what": "transição laranja 3"
+},
+{
+"frame": 535,
+"type": "pop",
+"hero": false,
+"what": "card 1 mesma venda contada 2x"
+},
+{
+"frame": 592,
+"type": "pop",
+"hero": false,
+"what": "card 2 viu o anúncio, comprou depois"
+},
+{
+"frame": 649,
+"type": "pop",
+"hero": false,
+"what": "card 3 pedido cancelado"
+},
+{
+"frame": 718,
+"type": "whoosh",
+"hero": false,
+"what": "transição laranja 4"
+},
+{
+"frame": 746,
+"type": "click",
+"hero": false,
+"what": "subtítulo painel, caixa e WhatsApp"
+},
+{
+"frame": 763,
+"type": "stamp",
+"hero": true,
+"what": "CTA comenta RAIO-X"
+},
+{
+"frame": 782,
+"type": "click",
+"hero": false,
+"what": "rótulo a gente olha a sua"
+}
+]
+}
