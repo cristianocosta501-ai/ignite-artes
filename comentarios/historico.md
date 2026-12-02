@@ -64,3 +64,8 @@
 - Pistas fora da regra (posts não abertos, sem comentário pronto): Jérôme Segura (DataDome) publicou em 30/11/2026 os dados de agentes de IA na Black Friday, citado pela PPC Land em 01/12; post em inglês, achável no perfil dele. Yash Mandlesha publicou o print da nova tela de grupos de recursos da PMax, citado pelo Search Engine Roundtable em 30/11; data do post não conferida. Dorron Shapow, post em inglês sobre o valor de SEO, de 29/11/2026 pelo ID da publicação: https://www.linkedin.com/posts/dshapowseo_i-remember-when-the-value-of-seo-was-relatively-share-7532877561085808641-3eUQ/
 - Décimo segundo dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
 - Lista de alvos sem alterações; nenhum nome novo nesta semana.
+
+## 2026-12-02 (quarta)
+- Nenhum post sugerido. Cinco buscas (Black Friday e Cyber Monday, Meta Ads, Google Ads, CAC, atribuição, nomes da lista e prefixo de ID das publicações de 30/11 a 02/12) só devolveram posts do LinkedIn de 2021 a meados de 2026 e matérias de veículos. A abertura de 6 páginas e perfis da lista (Meio & Mensagem, E-Commerce Brasil, Google Ads, Mercado & Consumo, Rafael Kiso, Gustavo Esteves) falhou por permissão de leitura não concedida nesta execução. Nada foi completado com post antigo.
+- Décimo terceiro dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
+- Lista de alvos sem alterações; nenhum nome novo nesta semana.
