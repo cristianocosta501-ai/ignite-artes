@@ -1,15 +1,9 @@
 {
-"fetchedAt": "2026-12-01T08:30:00Z",
+"fetchedAt": "2026-12-02T08:25:00Z",
 "source": "Metricool",
 "profile": "ignit.agency",
-"followers": 61,
+"followers": 62,
 "daily": [
-{
-"d": "2026-09-02",
-"followers": 53,
-"reach": 0,
-"views": 0
-},
 {
 "d": "2026-09-03",
 "followers": 53,
@@ -543,6 +537,12 @@
 "followers": 61,
 "reach": 86,
 "views": 216
+},
+{
+"d": "2026-12-01",
+"followers": 62,
+"reach": 53,
+"views": 155
 }
 ],
 "posts": [
@@ -1008,7 +1008,7 @@
 "title": "Por que o custo por clique sobe na Black Friday",
 "url": "https://www.instagram.com/reel/DgPv-p2hV3a/",
 "reach": 63,
-"views": 90,
+"views": 94,
 "likes": 12,
 "comments": 0,
 "saves": 6,
@@ -1020,8 +1020,8 @@
 "region": "Brasil",
 "title": "Relatório bonito não é resultado",
 "url": "https://www.instagram.com/p/DgQta0giJ-y/",
-"reach": 16,
-"views": 35,
+"reach": 17,
+"views": 36,
 "likes": 12,
 "comments": 2,
 "saves": 7,
@@ -1034,7 +1034,7 @@
 "title": "Relatório de tráfego pago: o que o painel precisa mostrar primeiro",
 "url": "https://www.instagram.com/p/DgQEwHfiNuv/",
 "reach": 16,
-"views": 49,
+"views": 51,
 "likes": 11,
 "comments": 0,
 "saves": 6,
@@ -1047,7 +1047,7 @@
 "title": "O que olhar antes de aumentar a verba de anúncio",
 "url": "https://www.instagram.com/reel/DgSUiNUBrCs/",
 "reach": 80,
-"views": 110,
+"views": 111,
 "likes": 11,
 "comments": 0,
 "saves": 8,
@@ -1085,8 +1085,8 @@
 "region": "Brasil",
 "title": "Por que o anúncio mais curtido vendeu menos",
 "url": "https://www.instagram.com/reel/DgU5OnGivBK/",
-"reach": 14,
-"views": 30,
+"reach": 15,
+"views": 35,
 "likes": 11,
 "comments": 0,
 "saves": 6,
@@ -1098,8 +1098,8 @@
 "region": "Brasil",
 "title": "Quem vende no fim de ano começou a anunciar em outubro",
 "url": "https://www.instagram.com/p/DgV231XiMCR/",
-"reach": 17,
-"views": 40,
+"reach": 19,
+"views": 42,
 "likes": 9,
 "comments": 0,
 "saves": 5,
@@ -1125,7 +1125,7 @@
 "title": "Por que o cliente clica no anúncio e não chama no WhatsApp",
 "url": "https://www.instagram.com/reel/DgXeaz3zwJg/",
 "reach": 12,
-"views": 17,
+"views": 18,
 "likes": 10,
 "comments": 1,
 "saves": 4,
@@ -1137,11 +1137,11 @@
 "region": "Brasil",
 "title": "Por que o anúncio com mais curtida não é o que mais vende",
 "url": "https://www.instagram.com/p/DgYbwV3jc-j/",
-"reach": 8,
-"views": 20,
-"likes": 4,
+"reach": 10,
+"views": 25,
+"likes": 5,
 "comments": 0,
-"saves": 2,
+"saves": 3,
 "shares": 0
 },
 {
@@ -1150,8 +1150,8 @@
 "region": "Brasil",
 "title": "48 prompts de Claude para planejar, criar, anunciar e medir sua mídia",
 "url": "https://www.instagram.com/p/DgYOEvoCs9t/",
-"reach": 11,
-"views": 35,
+"reach": 12,
+"views": 37,
 "likes": 7,
 "comments": 10,
 "saves": 4,
@@ -1163,42 +1163,60 @@
 "region": "Brasil",
 "title": "Por que o custo por venda subiu",
 "url": "https://www.instagram.com/p/DgXyz_ZCDN9/",
-"reach": 6,
-"views": 23,
+"reach": 9,
+"views": 31,
 "likes": 5,
 "comments": 0,
 "saves": 3,
+"shares": 0
+},
+{
+"date": "2026-12-01",
+"type": "Reel",
+"region": "Brasil",
+"title": "Por que o lead some depois do primeiro contato",
+"url": "https://www.instagram.com/reel/DgaDV-qMuoV/",
+"reach": 14,
+"views": 26,
+"likes": 10,
+"comments": 1,
+"saves": 4,
+"shares": 0
+},
+{
+"date": "2026-12-01",
+"type": "Post",
+"region": "Brasil",
+"title": "Por que o mesmo anúncio funciona no Instagram e falha no Facebook",
+"url": "https://www.instagram.com/p/DgaX7TBiMcc/",
+"reach": 10,
+"views": 20,
+"likes": 2,
+"comments": 0,
+"saves": 3,
+"shares": 0
+},
+{
+"date": "2026-12-01",
+"type": "Post",
+"region": "Brasil",
+"title": "Agência boa fala de venda antes de falar de alcance",
+"url": "https://www.instagram.com/p/DgbAfgECN8c/",
+"reach": 6,
+"views": 16,
+"likes": 3,
+"comments": 0,
+"saves": 2,
 "shares": 0
 }
 ],
 "queue": [
 {
-"date": "2026-12-01",
-"time": "10h",
-"type": "Reel",
-"region": "Brasil",
-"title": "Por que o lead some depois do primeiro contato"
-},
-{
-"date": "2026-12-01",
-"time": "13h",
-"type": "Post",
-"region": "Brasil",
-"title": "Por que o mesmo anúncio funciona no Instagram e falha no Facebook"
-},
-{
-"date": "2026-12-01",
-"time": "19h",
-"type": "Post",
-"region": "Brasil",
-"title": "Agência boa fala de venda antes de falar de alcance"
-},
-{
 "date": "2026-12-02",
 "time": "10h",
 "type": "Reel",
 "region": "Brasil",
-"title": "\"O resultado vem mês que vem\""
+"title": "O resultado vem mês que vem"
 },
 {
 "date": "2026-12-02",
