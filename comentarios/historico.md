@@ -69,3 +69,9 @@
 - Nenhum post sugerido. Cinco buscas (Black Friday e Cyber Monday, Meta Ads, Google Ads, CAC, atribuição, nomes da lista e prefixo de ID das publicações de 30/11 a 02/12) só devolveram posts do LinkedIn de 2021 a meados de 2026 e matérias de veículos. A abertura de 6 páginas e perfis da lista (Meio & Mensagem, E-Commerce Brasil, Google Ads, Mercado & Consumo, Rafael Kiso, Gustavo Esteves) falhou por permissão de leitura não concedida nesta execução. Nada foi completado com post antigo.
 - Décimo terceiro dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
 - Lista de alvos sem alterações; nenhum nome novo nesta semana.
+
+## 2026-12-03 (quinta)
+- Nenhum post sugerido. Seis buscas (Black Friday, Meta Ads, Google Ads, Performance Max, CAC, varejo, nomes da lista e prefixo de ID das publicações de 01 a 03/12) só devolveram posts do LinkedIn de 2021 a meados de 2026 e páginas de perfil. A abertura de 6 páginas e perfis da lista falhou: Meio & Mensagem, E-Commerce Brasil, Google Ads, Mercado & Consumo e Gustavo Esteves por permissão de leitura não concedida nesta execução; Rafael Kiso por robots.txt do LinkedIn. Nada foi completado com post antigo.
+- Pista fora da regra (post não visto, sem link e sem comentário pronto): Hana Kobzová publicou no LinkedIn o achado de que a PMax com meta de pagamento por lead não tem limite diário de gasto, citado pelo PPC News Feed em 03/12/2026. Data do post não conferida, achável no perfil dela.
+- Décimo quarto dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
+- Lista de alvos sem alterações; nenhum nome novo nesta semana.
