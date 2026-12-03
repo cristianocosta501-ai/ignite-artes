@@ -32,7 +32,7 @@ Formatos na semana: pelo menos 2 carrosséis e 2 estáticos.
 - Remover caracteres invisíveis (U+00AD, U+180E, U+200B a U+200F, U+202A a U+202E, U+2060 a U+206F, U+FEFF) de todo texto.
 
 ## 5. Fatos que podem ser citados
-- EstrelaBet: operação saiu de "não entregava" para R$30 milhões em resultado de mídia (programática, Meta, Google, Kwai, X) com CAC de R$69; time de parceiros com mais de R$5 milhões e CAC perto de R$80 por novo apostador com primeiro depósito.
+- Operação de apostas (EstrelaBet; desde 03/12/2026 citar SEM a marca e sempre como caso anterior à MP 1.394/2026, que proibiu a publicidade de apostas): operação saiu de "não entregava" para R$30 milhões em resultado de mídia (programática, Meta, Google, Kwai, X) com CAC de R$69; time de parceiros com mais de R$5 milhões e CAC perto de R$80 por novo apostador com primeiro depósito.
 - Sullato (Veículos e Vans e Micros): CPL de R$7 com R$4 mil por mês somando 2 contas; 10 a 18 contatos por dia. Fechamento de venda não era informado pelo cliente.
 - Angiclin: +49% em marcações e +63% em contatos para consultas, com R$1 mil por mês, só Google Ads.
 - CMais: +58% em contatos e +47% na contratação de acompanhantes e enfermeiros de idosos.
