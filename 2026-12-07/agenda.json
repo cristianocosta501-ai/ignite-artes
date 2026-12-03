@@ -1,0 +1,62 @@
+{
+ "semana": "2026-12-07",
+ "posts": [
+  {
+   "data": "2026-12-07",
+   "hora": "08:00",
+   "formato": "carrossel",
+   "tema": "O clique da IA no Search Console",
+   "midia": "csc_search-console-clique-da-ia.pdf",
+   "documentTitle": "O clique da IA agora aparece no Search Console",
+   "texto": "O Search Console passou a mostrar quantos cliques a resposta de IA do Google manda para o seu site.\n\nO anúncio saiu em 1º de dezembro, no blog do Google para desenvolvedores. Os relatórios de recursos de IA generativa, que cobrem os AI Overviews e o Modo IA, ganharam cliques e CTR médio. Até agora, mostravam só impressões.\n\nHá limites. As consultas não aparecem uma a uma, por privacidade. Elas vêm agrupadas por assunto, e os grupos de consultas chegam aos poucos. A parcela de impressões em IA aparece em cinco faixas de 20 pontos, só para grupos com mais de 100 impressões.\n\nNa minha leitura, é a primeira vez que dá para ver, no próprio site, se a resposta de IA tira ou traz clique. Antes de mover verba de busca paga para cobrir o orgânico, eu faria quatro coisas:\n\n1. Comparar o CTR dos recursos de IA com o da busca comum, por grupo de assunto\n2. Separar os grupos que vendem dos que só trazem visita\n3. Ver onde o anúncio já aparece nas mesmas consultas\n4. Reservar verba só onde o clique caiu e a consulta vende\n\nVocê já abriu esse relatório no Search Console do seu site?\n\n#seo #googleads #midiapaga #growth",
+   "primeiro_comentario": "Fonte: Google Search Central Blog, 01/12/2026, \"Deeper insights into your Search generative AI and property group performance in Search Console\": https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+  },
+  {
+   "data": "2026-12-08",
+   "hora": "08:00",
+   "formato": "estatico",
+   "tema": "Black Friday: buscas por devolução +5.000%",
+   "midia": "p_devolucao.png",
+   "documentTitle": null,
+   "texto": "Na Black Friday, a busca por \"política de devolução para pedidos online\" cresceu mais de 5.000% em um ano, segundo o Google.\n\nOs dados saíram no blog do Google em 30 de novembro, assinados pela vice-presidente de varejo da empresa. No app Gemini, os pedidos do tipo \"isso é uma boa oferta?\" cresceram 190% sobre a Black Friday anterior. \"Vale a pena\" subiu 165% e \"é confiável\" subiu 160%. Na busca, \"retirada no mesmo dia\" cresceu 110%.\n\nO post não informa país nem volume absoluto, e termo muito específico cresce muito a partir de base pequena. Mesmo assim, a direção é clara: o comprador pergunta antes de clicar, e cada vez mais pergunta para a IA.\n\nNa minha leitura, isso muda o que a mídia precisa entregar antes do Natal. A IA monta a resposta com o que encontra na página e no feed da loja. O próprio Google recomenda manter a informação de produto correta para isso. O que eu conferiria nesta semana:\n\n1. Política de troca e devolução visível na página do produto\n2. Prazo de entrega e retirada informados no feed do Merchant Center\n3. Preço e estoque do feed batendo com a página\n4. Avaliações de produto ativas, onde a loja tem\n\nA sua loja deixa a política de troca a um clique do botão de comprar?\n\n#ecommerce #googleads #midiapaga #blackfriday",
+   "primeiro_comentario": "Fonte: Google, The Keyword, 30/11/2026, \"What this year's Black Friday trends say about how people shop\" (Courtney Rose, VP de Varejo): https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/\nComparações ano contra ano; o post não informa país, volume absoluto nem método."
+  },
+  {
+   "data": "2026-12-09",
+   "hora": "08:00",
+   "formato": "video",
+   "tema": "A peça escolhe o público (4 ângulos de criativo)",
+   "midia": "p_criativo_motion.mp4",
+   "documentTitle": null,
+   "texto": "Com público aberto no Meta Ads, quem escolhe para quem o anúncio aparece é, em boa parte, o criativo.\n\nNa minha leitura, a segmentação detalhada perdeu peso. A plataforma entrega para quem reage à peça. Um vídeo que fala de preço atrai quem compara preço. Um que mostra o produto em uso atrai quem ainda está entendendo o problema.\n\nPor isso, quando monto os testes de uma conta, separo os criativos por ângulo, além do formato:\n\n1. Dor: a situação que o cliente quer resolver\n2. Prova: o produto funcionando, depoimento real ou número verificado\n3. Oferta: preço, condição e prazo\n4. Objeção: a dúvida que trava a compra, respondida\n\nCada ângulo roda com o mesmo público aberto e a mesma meta. O que muda é a peça. Depois de duas semanas, olho o custo por venda e quem comprou em cada um. Às vezes o ângulo que vence traz um cliente diferente do que a empresa imaginava, e isso também orienta o próximo teste.\n\nNo vídeo, os quatro ângulos lado a lado.\n\nNa sua conta, os testes de criativo mudam o ângulo ou só o formato da peça?\n\n#metaads #criativos #midiapaga #performance",
+   "primeiro_comentario": ""
+  },
+  {
+   "data": "2026-12-10",
+   "hora": "08:00",
+   "formato": "estatico",
+   "tema": "Ignite: janeiro se decide em dezembro (RAIO-X)",
+   "midia": "p_janeiro.png",
+   "documentTitle": null,
+   "texto": "A verba de janeiro se decide na primeira quinzena de dezembro, e quase sempre com pressa.\n\nDepois do Natal, parte do time está de folga, o cliente quer resultado na primeira semana do ano e a conta recomeça sem plano. Por isso, antes de fechar o primeiro trimestre, eu respondo quatro perguntas com os dados do último:\n\n1. O que escalar: campanha com custo por venda estável e espaço de público\n2. O que cortar: o que só vendeu com o desconto da Black Friday\n3. O que testar: um ângulo de criativo ou um canal novo, com prazo e critério de corte\n4. Quanto reservar para teste, separado da verba que precisa render\n\nSem essas respostas, janeiro vira um mês de reaprender a conta com a verba cheia.\n\nNa Ignit Agency, o RAIO-X é a auditoria de conta que levanta esses dados antes do planejamento. Se quiser que a gente olhe a sua conta antes de fechar a verba de janeiro, comente RAIO-X que eu te chamo.\n\nA verba de janeiro da sua empresa já está definida?\n\n#planejamento #midiapaga #ignitagency #growth",
+   "primeiro_comentario": ""
+  },
+  {
+   "data": "2026-12-11",
+   "hora": "08:00",
+   "formato": "carrossel",
+   "tema": "Angiclin: +49% em marcações com R$1 mil",
+   "midia": "cang_angiclin-49-marcacoes.pdf",
+   "documentTitle": "Angiclin: +49% em marcações com R$ 1 mil por mês",
+   "texto": "Com R$1 mil por mês e só Google Ads, as marcações de consulta da Angiclin subiram 49%.\n\nNo mesmo trabalho, os contatos para consulta cresceram 63%. Um canal, uma conta e um orçamento pequeno.\n\nO que eu levo desse resultado é a métrica que importa. Em clínica, quem paga a conta é a consulta marcada. Clique e visita ajudam a ler a campanha, mas não decidem nada sozinhos.\n\nPara qualquer conta com verba desse tamanho, o que eu defendo:\n\n1. Medir a marcação como conversão principal, e deixar a visita ao site como secundária\n2. Concentrar a verba nas buscas de quem já procura a consulta\n3. Restringir a região ao raio de onde o paciente realmente vem\n4. Revisar toda semana os termos e horários que gastam sem marcar\n\nCom R$1 mil, cada busca errada pesa no fim do mês.\n\nNo carrossel, os números e o passo a passo.\n\nQual é a conversão principal da sua conta hoje: visita, contato ou marcação?\n\n#googleads #saude #midiapaga #performance",
+   "primeiro_comentario": ""
+  }
+ ],
+ "artigo": {
+  "data": "2026-12-07",
+  "formato": "artigo (publicação manual no LinkedIn)",
+  "titulo": "Growth é rotina de teste",
+  "capa": "art_capa.png",
+  "texto": "Growth é rotina de teste\n\nA maioria das empresas que diz fazer growth não tem um calendário de testes. Tem ideias, tem campanha nova todo mês e tem alguém que \"testa coisas\". O que falta é a rotina que transforma essas tentativas em aprendizado.\n\nNa minha leitura, o que define growth é a cadência: hipótese, prazo, critério de corte e registro. Sem isso, a empresa troca de criativo, de público e de canal o tempo todo e, no fim do trimestre, não sabe dizer o que funcionou.\n\nAção isolada e teste\n\nUma ação isolada é trocar o criativo porque o CPA subiu. Um teste é trocar o criativo com uma pergunta definida antes: este ângulo de oferta vende mais barato que o ângulo de prova, para o mesmo público?\n\nA diferença parece pequena, mas muda o que sobra no fim. A ação isolada deixa um resultado. O teste deixa uma resposta que serve para as próximas decisões.\n\nO modelo de hipótese que eu uso\n\nToda hipótese que entra no calendário precisa caber numa frase com quatro partes:\n\n1. O que vou mudar\n2. Qual métrica deve mexer\n3. Quanto ela precisa mexer para eu considerar que funcionou\n4. Em quanto tempo\n\nExemplo ilustrativo: \"Se eu trocar a página de destino por uma versão com o preço acima da dobra, a taxa de conversão do clique em lead sobe pelo menos 15% em três semanas, com a mesma verba.\"\n\nSe a hipótese não cabe nessa frase, ela ainda é uma ideia. Vale anotar, mas ainda não vale verba.\n\nO critério de corte vem antes\n\nUm erro comum é decidir o critério depois de ver o resultado. Quando o número sai, sempre aparece um motivo para estender o teste ou para declarar vitória com um dado parcial.\n\nPor isso, defino três coisas antes de o teste começar:\n\n1. O volume mínimo para ler o resultado, contado em conversões e não em dias\n2. O limite de gasto, a partir do qual o teste para mesmo sem resposta\n3. O que acontece em cada cenário: escalar, ajustar ou encerrar\n\nEm mídia paga, o volume mínimo costuma ser o ponto que mais pesa. Com poucas conversões por semana, um teste de criativo pode levar um mês para dizer alguma coisa. Nesse caso, prefiro testar uma variável de cada vez e com diferença grande entre as versões, para o sinal aparecer antes.\n\nOnde registrar o que foi aprendido\n\nTeste sem registro se perde na primeira troca de pessoa no time. O registro não precisa de ferramenta especial. Uma planilha com estas colunas resolve:\n\n1. Data de início e de fim\n2. Hipótese, na frase de quatro partes\n3. Resultado, com o número\n4. Decisão tomada\n5. O que esse resultado muda nos próximos testes\n\nA última coluna é a mais importante e a mais esquecida. É ela que faz o próximo teste começar de um ponto melhor que o anterior.\n\nUm mês de testes em mídia paga\n\nUm calendário possível para uma conta com volume médio, como exemplo ilustrativo:\n\nSemana 1: teste de ângulo de criativo no Meta Ads, dor contra oferta, com o mesmo público aberto.\nSemana 2: primeira leitura do teste de criativo e início de um teste de página de destino no Google Ads.\nSemana 3: decisão sobre o criativo e ajuste da verba entre os dois ângulos.\nSemana 4: leitura da página de destino, revisão do registro e escolha das hipóteses do mês seguinte.\n\nDois testes por mês parecem pouco. Ao fim de um ano, são cerca de 24 respostas sobre a própria conta, registradas e comparáveis entre si.\n\nO que muda na conversa com o cliente\n\nQuando existe calendário, a reunião mensal mostra respostas, além das ações. O cliente vê o que foi testado, o que deu certo, o que deu errado e o que vem a seguir. O resultado ruim de um teste vira uma informação que evitou gasto maior, e a conversa sai do \"por que não funcionou\" para \"o que testamos agora\".\n\nNa sua empresa, existe um calendário de testes com critério de corte definido antes, ou os testes acontecem conforme o mês pede?"
+ }
+}
