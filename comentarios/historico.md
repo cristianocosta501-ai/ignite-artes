@@ -75,3 +75,9 @@
 - Pista fora da regra (post não visto, sem link e sem comentário pronto): Hana Kobzová publicou no LinkedIn o achado de que a PMax com meta de pagamento por lead não tem limite diário de gasto, citado pelo PPC News Feed em 03/12/2026. Data do post não conferida, achável no perfil dela.
 - Décimo quarto dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
 - Lista de alvos sem alterações; nenhum nome novo nesta semana.
+
+## 2026-12-04 (sexta)
+- Nenhum post sugerido. Seis buscas (Meta Ads, Google Ads, mídia paga, Black Friday, CAC, varejo, nomes da lista e prefixos de ID das publicações de 02 a 04/12) só devolveram posts do LinkedIn de 2020 a meados de 2026 e páginas de perfil. A abertura de 6 páginas e perfis da lista falhou: Meio & Mensagem, E-Commerce Brasil, Mercado & Consumo, Rafael Kiso e Gustavo Esteves por permissão de leitura não concedida nesta execução; Google Ads por robots.txt do LinkedIn. Nada foi completado com post antigo.
+- Pistas fora da regra (posts não vistos, sem link direto e sem comentário pronto): Adrian Dekker publicou no LinkedIn o e-mail do Google sobre a retirada dos anúncios do Shopping na Itália em 16/12, citado pelo Search Engine Roundtable em 03/12/2026; data do post não conferida, achável no perfil dele. Ginny Marvin (Ads Liaison do Google) publicou o artigo "Optimizing low-volume lead gen for lead quality", citado no resumo do Search Engine Roundtable de 03/12; data não conferida: https://www.linkedin.com/pulse/optimizing-low-volume-lead-gen-quality-google-ads--ndlfc/
+- Décimo quinto dia útil seguido sem post (três semanas inteiras): a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
+- Lista de alvos sem alterações; nenhum nome novo nesta semana.
