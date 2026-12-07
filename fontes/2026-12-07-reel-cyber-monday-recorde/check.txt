@@ -1,0 +1,1 @@
+RESULTADO: 29/29 sons no frame (tolerância ±1)

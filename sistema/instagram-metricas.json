@@ -1,5 +1,5 @@
 {
-"fetchedAt": "2026-12-06T08:30:00Z",
+"fetchedAt": "2026-12-07T08:40:00Z",
 "source": "Metricool",
 "profile": "ignit.agency",
 "followers": 63,
@@ -560,7 +560,13 @@
 "d": "2026-12-05",
 "followers": 63,
 "reach": 13,
-"views": 84
+"views": 87
+},
+{
+"d": "2026-12-06",
+"followers": 63,
+"reach": 13,
+"views": 65
 }
 ],
 "posts": [
@@ -1182,7 +1188,7 @@
 "title": "Por que o custo por venda subiu",
 "url": "https://www.instagram.com/p/DgXyz_ZCDN9/",
 "reach": 14,
-"views": 44,
+"views": 47,
 "likes": 9,
 "comments": 0,
 "saves": 4,
@@ -1233,8 +1239,8 @@
 "region": "Brasil",
 "title": "O resultado vem mês que vem",
 "url": "https://www.instagram.com/reel/Dgcn88lN1-e/",
-"reach": 11,
-"views": 22,
+"reach": 12,
+"views": 23,
 "likes": 9,
 "comments": 0,
 "saves": 4,
@@ -1246,8 +1252,8 @@
 "region": "Brasil",
 "title": "Quando subir o anúncio de Natal",
 "url": "https://www.instagram.com/p/DgdlM7MivUq/",
-"reach": 15,
-"views": 46,
+"reach": 16,
+"views": 47,
 "likes": 9,
 "comments": 0,
 "saves": 4,
@@ -1277,7 +1283,7 @@
 "reach": 36,
 "saves": 4,
 "shares": 2,
-"views": 61
+"views": 62
 },
 {
 "date": "2026-12-03",
@@ -1287,10 +1293,10 @@
 "url": "https://www.instagram.com/p/DgfhFLRCGtd/",
 "comments": 0,
 "likes": 6,
-"reach": 13,
+"reach": 14,
 "saves": 3,
 "shares": 0,
-"views": 22
+"views": 24
 },
 {
 "date": "2026-12-03",
@@ -1324,8 +1330,8 @@
 "region": "Brasil",
 "title": "O que olhar no painel depois da Black Friday",
 "url": "https://www.instagram.com/p/DgiF6WTjXv_/",
-"reach": 10,
-"views": 33,
+"reach": 12,
+"views": 38,
 "likes": 8,
 "comments": 0,
 "saves": 4,
@@ -1337,11 +1343,11 @@
 "region": "Brasil",
 "title": "Por que o site lento derruba a venda em dezembro",
 "url": "https://www.instagram.com/p/DglTioGJbDz/",
-"reach": 5,
-"views": 22,
-"likes": 1,
+"reach": 10,
+"views": 31,
+"likes": 4,
 "comments": 0,
-"saves": 1,
+"saves": 4,
 "shares": 0
 },
 {
@@ -1350,35 +1356,67 @@
 "region": "Brasil",
 "title": "Tráfego pago com pouca verba: por onde começar",
 "url": "https://www.instagram.com/p/Dgkqaf4DVR0/",
-"reach": 12,
-"views": 29,
+"reach": 15,
+"views": 36,
 "likes": 8,
 "comments": 0,
 "saves": 4,
+"shares": 0
+},
+{
+"date": "2026-12-06",
+"type": "Reel",
+"region": "Brasil",
+"title": "Por que o anúncio que vendia parou de vender",
+"url": "https://www.instagram.com/reel/Dgm6ucqIlGq/",
+"reach": 6,
+"views": 10,
+"likes": 1,
+"comments": 0,
+"saves": 1,
+"shares": 0
+},
+{
+"date": "2026-12-06",
+"type": "Post",
+"region": "Brasil",
+"title": "Por que a plataforma não sabe quem comprou",
+"url": "https://www.instagram.com/p/Dgn4WgLJfXG/",
+"reach": 4,
+"views": 14,
+"likes": 2,
+"comments": 0,
+"saves": 1,
+"shares": 0
+},
+{
+"date": "2026-12-06",
+"type": "Post",
+"region": "Brasil",
+"title": "O que muda na conta de anúncios em dezembro",
+"url": "https://www.instagram.com/p/DgnPUfrpVKW/",
+"reach": 8,
+"views": 12,
+"likes": 1,
+"comments": 0,
+"saves": 1,
 "shares": 0
 }
 ],
 "queue": [
 {
-"date": "2026-12-06",
-"time": "10h",
+"date": "2026-12-07",
+"time": "12h",
 "type": "Reel",
 "region": "Brasil",
-"title": "Por que o anúncio que vendia parou de vender"
+"title": "O que a Black Friday ensinou ao tráfego pago"
 },
 {
-"date": "2026-12-06",
-"time": "13h",
-"type": "Post",
-"region": "Brasil",
-"title": "O que muda na conta de anúncios em dezembro"
-},
-{
-"date": "2026-12-06",
-"time": "19h",
-"type": "Post",
-"region": "Brasil",
-"title": "Por que a plataforma não sabe quem comprou"
+"date": "2026-12-07",
+"time": "18h",
+"type": "Reel",
+"region": "EUA",
+"title": "Negócio nos EUA: o Cyber Monday bateu recorde"
 }
 ]
 }

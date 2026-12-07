@@ -1,0 +1,181 @@
+{
+ "peca": "2026-12-07 18h reel EUA cyber-monday-recorde",
+ "fps": 30,
+ "frames": 900,
+ "cues": [
+  {
+   "frame": 3,
+   "type": "whoosh",
+   "hero": false,
+   "what": "celular sobe girando"
+  },
+  {
+   "frame": 9,
+   "type": "impact",
+   "hero": true,
+   "what": "gancho: celular trava, Negócio nos EUA: Cyber Monday recorde"
+  },
+  {
+   "frame": 25,
+   "type": "tick",
+   "hero": false,
+   "what": "etiqueta US$ 15,6 bi"
+  },
+  {
+   "frame": 135,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 1"
+  },
+  {
+   "frame": 141,
+   "type": "tick",
+   "hero": false,
+   "what": "barra Ação de Graças"
+  },
+  {
+   "frame": 146,
+   "type": "tick",
+   "hero": false,
+   "what": "barra Black Friday"
+  },
+  {
+   "frame": 151,
+   "type": "tick",
+   "hero": false,
+   "what": "barra fim de semana"
+  },
+  {
+   "frame": 156,
+   "type": "tick",
+   "hero": false,
+   "what": "barra Cyber Monday"
+  },
+  {
+   "frame": 160,
+   "type": "stamp",
+   "hero": true,
+   "what": "número principal: Cyber Monday +9,5%"
+  },
+  {
+   "frame": 270,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 2"
+  },
+  {
+   "frame": 276,
+   "type": "tick",
+   "hero": false,
+   "what": "barra 59% começa"
+  },
+  {
+   "frame": 282,
+   "type": "pop",
+   "hero": false,
+   "what": "59% aparece"
+  },
+  {
+   "frame": 405,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja"
+  },
+  {
+   "frame": 411,
+   "type": "tick",
+   "hero": false,
+   "what": "barra outras visitas"
+  },
+  {
+   "frame": 417,
+   "type": "tick",
+   "hero": false,
+   "what": "barra via IA"
+  },
+  {
+   "frame": 540,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 4"
+  },
+  {
+   "frame": 546,
+   "type": "thump",
+   "hero": false,
+   "what": "papel bate"
+  },
+  {
+   "frame": 550,
+   "type": "press",
+   "hero": false,
+   "what": "palavra 1"
+  },
+  {
+   "frame": 554,
+   "type": "press",
+   "hero": false,
+   "what": "palavra 2"
+  },
+  {
+   "frame": 558,
+   "type": "press",
+   "hero": false,
+   "what": "palavra 3"
+  },
+  {
+   "frame": 562,
+   "type": "press",
+   "hero": false,
+   "what": "palavra 4"
+  },
+  {
+   "frame": 566,
+   "type": "press",
+   "hero": false,
+   "what": "palavra 5"
+  },
+  {
+   "frame": 570,
+   "type": "press",
+   "hero": true,
+   "what": "palavra 6"
+  },
+  {
+   "frame": 675,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 5"
+  },
+  {
+   "frame": 684,
+   "type": "pop",
+   "hero": false,
+   "what": "check 1"
+  },
+  {
+   "frame": 690,
+   "type": "pop",
+   "hero": false,
+   "what": "check 2"
+  },
+  {
+   "frame": 696,
+   "type": "pop",
+   "hero": false,
+   "what": "check 3"
+  },
+  {
+   "frame": 810,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição logo"
+  },
+  {
+   "frame": 825,
+   "type": "stamp",
+   "hero": true,
+   "what": "CTA: Comenta RAIO-X"
+  }
+ ]
+}

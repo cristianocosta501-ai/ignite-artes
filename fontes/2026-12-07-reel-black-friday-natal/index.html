@@ -1,0 +1,66 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=style.css>
+<style>
+.glc{position:relative;margin-top:60px;height:300px}
+.glc .sl{position:absolute;inset:0}
+.gcard{background:#16161A;border:3px solid #FA581A;border-radius:34px;padding:34px 44px;height:300px}
+.gcard small{display:block;font-size:40px;font-weight:700;color:#B8B8BE}
+.gcard b{display:block;font-size:130px;font-weight:900;letter-spacing:-.03em;line-height:1.1}
+.gcard.after b{color:#FF7A45}
+.gch{position:absolute;inset:0;opacity:0;mix-blend-mode:screen}
+.gch .gcard{background:transparent;border-color:currentColor}
+.src{font-size:32px;color:#9a9aa2;font-weight:500;margin-top:22px}
+.alt .src{color:#fff}
+.cht{display:flex;gap:60px;align-items:flex-end;height:440px;margin-top:50px;padding:0 10px;border-bottom:4px solid #333338}
+.grp{flex:1;display:flex;gap:22px;align-items:flex-end;height:100%}
+.bc{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.bv{font-size:38px;font-weight:900;margin-bottom:12px;white-space:nowrap}
+.bb{width:100%;border-radius:16px 16px 0 0;background:#3A3A40;transform-origin:50% 100%}
+.bb.on{background:#FA581A}
+.gl2{display:flex;gap:60px;margin-top:16px;padding:0 10px}.gl2 div{flex:1;text-align:center;font-size:40px;font-weight:700}
+.gl2 small{display:block;font-size:30px;color:#9a9aa2;font-weight:500}
+.stp{display:inline-block;margin-top:34px;background:#FA581A;font-size:50px;font-weight:900;padding:16px 34px;border-radius:20px;align-self:flex-start}
+.chips{display:flex;gap:14px;margin-top:50px}
+.chips .chip{font-size:42px;white-space:nowrap;padding:18px 34px;margin:0}
+.cur{display:inline-block;width:.5em;height:.9em;background:#fff;vertical-align:-0.08em;margin-left:4px}
+</style>
+<div id=root></div><script src=engine.js></script><script>
+const before='R$ 549,83',after='R$ 519,79';
+const gcard=(cls)=>`<div class="gcard ${cls}"><small class="txt gy">Tíquete médio · 2025</small><b class="txt gv">${before}</b></div>`;
+const hash=(a,b)=>{const x=Math.sin(a*12.9898+b*78.233)*43758.5453;return x-Math.floor(x)};
+const bars=[[300,'2025',''],[331,'2026',1],[300,'R$ 549,83',''],[284,'R$ 519,79',1]];
+init([
+{html:`<h1 data-t>O que a Black Friday ensinou ao <span class="hl">tráfego pago</span></h1>
+<div class="glc">${[0,1,2,3,4,5].map(k=>`<div class="sl" data-sl="${k}">${gcard('')}</div>`).join('')}<div class="gch" style="color:#FF2A2A">${gcard('')}</div><div class="gch" style="color:#2A6BFF">${gcard('')}</div></div>
+<div class="chip txt" style="margin-top:30px;align-self:flex-start">Pedidos +10,5%</div>
+<div class="src txt">Fonte: Confi/Neotrust · e-commerce, 27/11/2026</div>`,
+ fx(L,el,t){const a=.6,b=a+8/30,on=t>=a&&t<b,late=t>=a+4/30;
+  el.querySelectorAll('.gcard').forEach(c=>{c.classList.toggle('after',late);c.querySelector('.gy').textContent='Tíquete médio · '+(late?'2026':'2025');c.querySelector('.gv').textContent=late?after:before});
+  const f=Math.round(t*30),k=on?(t-a)/(b-a):0,amp=Math.sin(k*Math.PI);
+  el.querySelectorAll('.sl').forEach((s,i)=>{if(!on){s.style.clipPath=i?'inset(0 0 100% 0)':'none';s.style.transform='none';return}
+   s.style.clipPath=`inset(${i*100/6}% 0 ${100-(i+1)*100/6}% 0)`;s.style.transform=`translateX(${(hash(f,i)-.5)*360*(.4+amp)}px)`});
+  el.querySelectorAll('.gch').forEach((g,i)=>{g.style.opacity=on?.8:0;g.style.transform=`translateX(${(i?-1:1)*36*(.4+amp)}px)`});
+ }},
+{html:`<h2 data-t>Mais pedidos. Cada um <span class="hl">valeu menos.</span></h2>
+<div class="cht"><div class="grp">${bars.slice(0,2).map((b,i)=>`<div class="bc"><div class="bv txt">${b[1]}</div><div class="bb ${b[2]?'on':''}" data-b="${i}" style="height:${b[0]}px"></div></div>`).join('')}</div><div class="grp">${bars.slice(2).map((b,i)=>`<div class="bc"><div class="bv txt">${b[1]}</div><div class="bb ${b[2]?'on':''}" data-b="${i+2}" style="height:${b[0]}px"></div></div>`).join('')}</div></div>
+<div class="gl2"><div class="txt">Pedidos<small>2025 × 2026</small></div><div class="txt">Tíquete médio<small>2025 × 2026</small></div></div>
+<div class="stp txt" data-stp>+10,5% pedidos · −5,5% tíquete</div>`,
+ fx(L,el){el.querySelectorAll('[data-b]').forEach(e=>{const d=.2+(+e.dataset.b)*5/30,p=clamp((L-d)/(8/30));const o=p<1?eo(p)*(1+.12*Math.sin(p*Math.PI)):1;e.style.transform=`scaleY(${o})`;e.parentNode.querySelector('.bv').style.opacity=eo(p)});
+  const s=el.querySelector('[data-stp]'),p=clamp((L-160/30+135/30)/(5/30));s.style.opacity=p;s.style.transform=p<1?`scale(${1.6-.6*eo(p)}) rotate(${-4*(1-p)}deg)`:'none'}},
+{html:`<h2 data-t>Mesmo custo por venda <span class="hl">pesa mais.</span></h2>
+<div class="card"><div class="row" data-in=".3"><span class="txt">Custo por venda</span><span class="v txt">R$ 60</span></div>
+<div class="row" data-in=".5" style="margin-top:26px"><span class="txt">Sobre R$ 549,83</span><span class="v txt">10,9%</span></div>
+<div class="row" data-in=".7" style="margin-top:26px"><span class="txt">Sobre R$ 519,79</span><span class="v txt">11,5%</span></div></div>
+<div class="ex txt" data-in=".7">R$ 60: exemplo ilustrativo</div>`},
+{alt:1,html:`<h2 data-t>Antes de subir a verba de Natal:</h2>
+<div class="chk" data-in=".3"><u>✓</u><span class="txt">Custo por venda abaixo da margem</span></div>
+<div class="chk" data-in=".5"><u>✓</u><span class="txt">Preço e parcela no anúncio</span></div>
+<div class="chk" data-in=".7"><u>✓</u><span class="txt">Frete e prazo claros</span></div>`},
+{html:`<h2 data-t>Confira toda segunda <span class="hl">até o Natal.</span></h2>
+<div class="chips"><span class="chip txt" data-in=".3">seg 07/12</span><span class="chip txt" data-in=".5">seg 14/12</span><span class="chip txt" data-in=".7">seg 21/12</span></div>
+<div class="card" data-in=".7"><div class="row"><span class="txt">Custo por venda <span class="hl">×</span> margem do pedido</span></div></div>`},
+{html:`<h2 data-t>Black Friday mediu volume. <span class="hl">Natal mede margem.</span></h2>
+<div class="sub txt" data-in=".5">Pedidos +10,5% · tíquete −5,5%</div><div class="src txt" data-in=".5">Fonte: Confi/Neotrust, 27/11/2026</div>`},
+{html:`<div class="end">${LOGO}<h2 data-t>Quer essa conta na sua loja?</h2><div class="pill" data-pill>Comenta <span data-ty></span><i class="cur"></i></div><div class="hand">@ignit.agency</div></div>`,
+ fx(L,el){const p=el.querySelector('[data-pill]'),a=eo((L-.3)/.2);p.style.opacity=a;const W='RAIO-X',keys=[14,17,20,23,26,29];const f=Math.round(L*30);const n=keys.filter(k=>f>=k).length;el.querySelector('[data-ty]').textContent=W.slice(0,n);
+  el.querySelector('.cur').style.display=n<W.length?'inline-block':'none';const s=clamp((L-33/30)/(5/30));p.style.transform=L>=33/30&&s<1?`scale(${1.15-.15*eo(s)})`:'none'}}
+]);</script>

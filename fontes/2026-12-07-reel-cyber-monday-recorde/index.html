@@ -1,0 +1,60 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=style.css>
+<style>
+.ostage{position:relative;height:700px;margin-top:90px;perspective:1600px;display:flex;justify-content:center}
+.ph{position:relative;width:310px;height:636px;border-radius:40px;background:#050505;border:8px solid #2E2E2E;box-shadow:0 40px 120px rgba(0,0,0,.6);transform-style:preserve-3d}
+.scr{position:absolute;inset:9px;border-radius:31px;overflow:hidden;background:#141414}
+.feed{position:absolute;left:12px;right:12px;top:0}
+.feed div{height:170px;margin-bottom:12px;border-radius:16px;background:#262626;padding:16px}
+.feed div:nth-child(5n+3){background:#FA581A}
+.feed div i{display:block;height:12px;width:55%;border-radius:6px;background:#3a3a3a}.feed div i+i{width:35%;margin-top:10px}
+.feed div:nth-child(5n+3) i{background:#F5C4AE}
+.olab{position:absolute;top:-46px;left:50%;background:#FA581A;font-size:50px;font-weight:900;padding:14px 34px;border-radius:99px;white-space:nowrap}
+.src{font-size:32px;color:#9a9aa2;font-weight:500;margin-top:20px}.alt .src{color:#fff}
+.cht{display:flex;gap:26px;align-items:flex-end;height:460px;margin-top:46px;border-bottom:4px solid #333338}
+.bc{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.bv{font-size:36px;font-weight:900;margin-bottom:12px;white-space:nowrap}
+.bb{width:100%;border-radius:16px 16px 0 0;background:#3A3A40;transform-origin:50% 100%}.bb.on{background:#FA581A}
+.bl{display:flex;gap:26px;margin-top:14px}.bl div{flex:1;text-align:center;font-size:30px;font-weight:700;line-height:1.15}
+.stp{display:inline-block;margin-top:30px;background:#FA581A;font-size:50px;font-weight:900;padding:16px 34px;border-radius:20px;align-self:flex-start}
+.paper{background:#EFE8DA;border-radius:8px;padding:80px 70px;box-shadow:0 30px 80px rgba(0,0,0,.55);display:flex;flex-wrap:wrap;gap:6px 30px;align-content:center;min-height:720px;margin-top:20px}
+.paper span{font-weight:900;font-size:120px;line-height:1;letter-spacing:-.03em;color:#16130F;display:inline-block}
+.paper span.last{color:#D9480F}
+</style>
+<div id=root></div><script src=engine.js></script><script>
+const feed='<div class="feed">'+Array.from({length:40},()=>'<div><i></i><i></i></div>').join('')+'</div>';
+const bars=[[191,'US$ 7,1 bi','Ação de<br>Graças'],[353,'US$ 13,1 bi','Black<br>Friday'],[345,'US$ 12,8 bi','Fim de<br>semana'],[420,'US$ 15,6 bi','Cyber<br>Monday',1]];
+const PW=['O','mercado','cresceu.','E','a sua','conta?'];
+init([
+{html:`<h1 data-t><span class="hl">Negócio nos EUA:</span> o Cyber Monday bateu recorde</h1>
+<div class="ostage"><div class="ph" data-ph><div class="scr">${feed}</div><div class="olab txt" data-lab>US$ 15,6 bi em um dia</div></div></div>
+<div class="src txt">Fonte: Adobe Analytics, 01/12/2026 · vendas online nos EUA</div>`,
+ fx(L,el,t){const f=t*30,ph=el.querySelector('[data-ph]');const r=clamp(f/9),y=900*(1-eo(r))-(r<1?0:0);const s=clamp(f/12);
+  const ov=f>=9&&f<16?Math.sin((f-9)/7*Math.PI)*-14:0;ph.style.transform=`translateY(${y+ov}px) rotateY(${-38*(1-eo(s))}deg) rotateZ(${-8*(1-eo(s))}deg)`;
+  let off=0;for(let i=0;i<Math.min(f,12);i++)off+=110*(1-i/12);const sp=f<12?110*(1-f/12):0;
+  const fd=el.querySelector('.feed');fd.style.transform=`translateY(${-off}px)`;fd.style.filter=sp>4?`blur(${sp/16}px)`:'none';
+  const lb=el.querySelector('[data-lab]'),p=clamp((f-25)/6);lb.style.opacity=p>0?1:0;lb.style.transform=`translateX(-50%) scale(${p<1?eo(p)*(1+.15*Math.sin(p*Math.PI)):1})`}},
+{html:`<h2 data-t>5 dias, <span class="hl">US$ 48,6 bi</span> online.</h2>
+<div class="cht">${bars.map((b,i)=>`<div class="bc"><div class="bv txt">${b[1]}</div><div class="bb ${b[3]?'on':''}" data-b="${i}" style="height:${b[0]}px"></div></div>`).join('')}</div>
+<div class="bl">${bars.map(b=>`<div class="txt">${b[2]}</div>`).join('')}</div>
+<div class="stp txt" data-stp>Cyber Monday: +9,5% sobre 2025</div>`,
+ fx(L,el){el.querySelectorAll('[data-b]').forEach(e=>{const d=.2+(+e.dataset.b)*5/30,p=clamp((L-d)/(8/30));e.style.transform=`scaleY(${p<1?eo(p)*(1+.12*Math.sin(p*Math.PI)):1})`;e.parentNode.querySelector('.bv').style.opacity=eo(p)});
+  const s=el.querySelector('[data-stp]'),p=clamp((L-25/30)/(5/30));s.style.opacity=p;s.style.transform=p<1?`scale(${1.6-.6*eo(p)}) rotate(${-4*(1-p)}deg)`:'none'}},
+{html:`<h2 data-t>No celular: <span class="hl">59%</span> das vendas.</h2>
+<div class="big txt" data-in=".4">59%</div>
+<div class="tl"><div class="tlr"><div class="track"><div class="fill" data-w="59" data-in2=".2"></div></div></div></div>
+<div class="sub txt" data-in=".4">Cyber Monday: US$ 9,2 bi comprados pelo celular</div>`},
+{alt:1,html:`<h2 data-t>Visitas vindas de IA: +91%.</h2>
+<div class="sub txt">E elas compraram mais:</div>
+<div class="tl"><div class="tlr"><span class="txt">Outras</span><div class="track"><div class="fill" data-w="58" data-in2=".2"></div><b class="ftag txt">100</b></div></div>
+<div class="tlr"><span class="txt">Via IA</span><div class="track"><div class="fill" style="background:#08080A" data-w="100" data-in2=".4"></div><b class="ftag txt">172</b></div></div></div>
+<div class="ex txt">Taxa de conversão, outras visitas = 100</div>`},
+{html:`<div class="paper" data-paper>${PW.map((w,i)=>`<span class="txt ${i===PW.length-1?'last':''}" data-pw="${i}">${w}</span>`).join('')}</div>`,
+ fx(L,el){const f=L*30,pp=el.querySelector('[data-paper]');const p=clamp((f-1)/5);const o=p<1?1.35-.35*eo(p):1+ (f<14?.02*Math.sin((f-6)/8*Math.PI)*(f>=6?1:0):0);
+  pp.style.opacity=clamp(f/2);pp.style.transform=`scale(${o}) rotate(${f<14?-6+4.5*eo(clamp(f/14)):-1.5}deg)`;
+  el.querySelectorAll('[data-pw]').forEach(w=>{const at=10+(+w.dataset.pw)*4,q=clamp((f-at)/4);w.style.opacity=q;w.style.transform=q<1?`scale(${1.25-.25*eo(q)})`:'none'})}},
+{html:`<h2 data-t>Para dezembro, <span class="hl">em dólar:</span></h2>
+<div class="chk" data-in=".3"><u>✓</u><span class="txt">Página rápida no celular</span></div>
+<div class="chk" data-in=".5"><u>✓</u><span class="txt">Preço e prazo claros: a IA compara</span></div>
+<div class="chk" data-in=".7"><u>✓</u><span class="txt">Verba forte à noite, no pico</span></div>`},
+{html:`<div class="end">${LOGO}<h2 data-t>Quer essa leitura na sua conta?</h2><div class="pill" data-in=".5">Comenta RAIO-X</div><div class="en">Fonte: Adobe Analytics, 01/12/2026</div></div>`}
+]);</script>

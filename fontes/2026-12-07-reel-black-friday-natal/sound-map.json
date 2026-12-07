@@ -1,0 +1,187 @@
+{
+ "peca": "2026-12-07 12h reel Brasil black-friday-natal",
+ "fps": 30,
+ "frames": 900,
+ "cues": [
+  {
+   "frame": 0,
+   "type": "impact",
+   "hero": true,
+   "what": "gancho: O que a Black Friday ensinou ao tráfego pago"
+  },
+  {
+   "frame": 18,
+   "type": "glitch",
+   "hero": false,
+   "what": "glitch: tíquete R$ 549,83 vira R$ 519,79"
+  },
+  {
+   "frame": 135,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 1"
+  },
+  {
+   "frame": 141,
+   "type": "tick",
+   "hero": false,
+   "what": "barra pedidos 2025"
+  },
+  {
+   "frame": 146,
+   "type": "tick",
+   "hero": false,
+   "what": "barra pedidos 2026"
+  },
+  {
+   "frame": 151,
+   "type": "tick",
+   "hero": false,
+   "what": "barra tíquete 2025"
+  },
+  {
+   "frame": 156,
+   "type": "tick",
+   "hero": false,
+   "what": "barra tíquete 2026"
+  },
+  {
+   "frame": 160,
+   "type": "stamp",
+   "hero": true,
+   "what": "número principal: +10,5% pedidos, -5,5% tíquete"
+  },
+  {
+   "frame": 270,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 2"
+  },
+  {
+   "frame": 279,
+   "type": "click",
+   "hero": false,
+   "what": "linha custo por venda"
+  },
+  {
+   "frame": 285,
+   "type": "click",
+   "hero": false,
+   "what": "linha 10,9%"
+  },
+  {
+   "frame": 291,
+   "type": "click",
+   "hero": false,
+   "what": "linha 11,5%"
+  },
+  {
+   "frame": 405,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja"
+  },
+  {
+   "frame": 414,
+   "type": "pop",
+   "hero": false,
+   "what": "check 1"
+  },
+  {
+   "frame": 420,
+   "type": "pop",
+   "hero": false,
+   "what": "check 2"
+  },
+  {
+   "frame": 426,
+   "type": "pop",
+   "hero": false,
+   "what": "check 3"
+  },
+  {
+   "frame": 540,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 4"
+  },
+  {
+   "frame": 549,
+   "type": "click",
+   "hero": false,
+   "what": "chip 07/12"
+  },
+  {
+   "frame": 555,
+   "type": "click",
+   "hero": false,
+   "what": "chip 14/12"
+  },
+  {
+   "frame": 561,
+   "type": "click",
+   "hero": false,
+   "what": "chip 21/12"
+  },
+  {
+   "frame": 675,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 5"
+  },
+  {
+   "frame": 690,
+   "type": "thump",
+   "hero": false,
+   "what": "fonte pousa"
+  },
+  {
+   "frame": 810,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição logo"
+  },
+  {
+   "frame": 824,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 1 de RAIO-X"
+  },
+  {
+   "frame": 827,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 2 de RAIO-X"
+  },
+  {
+   "frame": 830,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 3 de RAIO-X"
+  },
+  {
+   "frame": 833,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 4 de RAIO-X"
+  },
+  {
+   "frame": 836,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 5 de RAIO-X"
+  },
+  {
+   "frame": 839,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 6 de RAIO-X"
+  },
+  {
+   "frame": 843,
+   "type": "stamp",
+   "hero": true,
+   "what": "CTA: Comenta RAIO-X"
+  }
+ ]
+}

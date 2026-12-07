@@ -53,8 +53,8 @@ De 29/11 a 06/12, a fila do Metricool já está ocupada pelos posts do Cristiano
 
 | Data | Hora | Tipo | Formato | Região | Assunto | Status |
 |---|---|---|---|---|---|---|
-| Seg 07/12 | 12h | Reel | Hub | Brasil | Notícia: Black Friday 2026 com mais pedidos (+10,5%) e tíquete médio menor (-5,5%). O que isso muda no seu anúncio de Natal (fonte: Neotrust/Confi) (palavra-chave: tráfego pago) | Planejado |
-| Seg 07/12 | 18h | Reel | Hub | EUA | Notícia: o que a temporada de fim de ano nos EUA mostrou até aqui, de Black Friday a Cyber Monday (com fonte) (palavra-chave: negócio nos EUA) | Planejado |
+| Seg 07/12 | 12h | Reel | Hub | Brasil | Notícia: Black Friday 2026 com mais pedidos (+10,5%) e tíquete médio menor (-5,5%). O que isso muda no seu anúncio de Natal (fonte: Neotrust/Confi) (palavra-chave: tráfego pago) | Agendado (efeitos glitch, charts, type) |
+| Seg 07/12 | 18h | Reel | Hub | EUA | Notícia: o que a temporada de fim de ano nos EUA mostrou até aqui, de Black Friday a Cyber Monday (com fonte: Adobe Analytics, Cyber Monday US$ 15,6 bi) (palavra-chave: negócio nos EUA) | Agendado (efeitos orbit, charts, papercut) |
 | Ter 08/12 | 12h | Reel | Help | Brasil | A Black Friday vendeu à noite (pico entre 19h e 20h): programe anúncio e atendimento para o horário que vende (fonte: Neotrust/Confi) (palavra-chave: anúncios no Instagram) | Planejado |
 | Ter 08/12 | 10h | Reel | Help | Portugal e Espanha | Natal em Portugal, Reis na Espanha: a campanha da Europa vai até 6 de janeiro (palavra-chave: negócio em Portugal, Espanha) | Planejado |
 | Qua 09/12 | 12h | Carrossel | Hub | Brasil | Notícia: o que a Meta ligou por padrão na sua conta em novembro (ofertas detectadas no site, medição de conversão no aparelho) e como conferir (palavra-chave: Meta Ads) | Planejado |
