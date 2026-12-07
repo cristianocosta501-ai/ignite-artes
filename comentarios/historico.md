@@ -81,3 +81,8 @@
 - Pistas fora da regra (posts não vistos, sem link direto e sem comentário pronto): Adrian Dekker publicou no LinkedIn o e-mail do Google sobre a retirada dos anúncios do Shopping na Itália em 16/12, citado pelo Search Engine Roundtable em 03/12/2026; data do post não conferida, achável no perfil dele. Ginny Marvin (Ads Liaison do Google) publicou o artigo "Optimizing low-volume lead gen for lead quality", citado no resumo do Search Engine Roundtable de 03/12; data não conferida: https://www.linkedin.com/pulse/optimizing-low-volume-lead-gen-quality-google-ads--ndlfc/
 - Décimo quinto dia útil seguido sem post (três semanas inteiras): a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
 - Lista de alvos sem alterações; nenhum nome novo nesta semana.
+
+## 2026-12-07 (segunda)
+- Nenhum post sugerido. Seis buscas (Meta Ads, Google Ads, mídia paga, CAC, atribuição, Black Friday, 12.12, Natal, nomes da lista e prefixos de ID das publicações de 05 a 07/12) só devolveram posts do LinkedIn de 2018 a meados de 2026. Nenhum post das últimas 48 horas apareceu, então não houve página do LinkedIn para abrir. Nada foi completado com post antigo.
+- Décimo sexto dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
+- Lista de alvos sem alterações; nenhum nome novo nesta semana.
