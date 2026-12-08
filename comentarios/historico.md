@@ -86,3 +86,9 @@
 - Nenhum post sugerido. Seis buscas (Meta Ads, Google Ads, mídia paga, CAC, atribuição, Black Friday, 12.12, Natal, nomes da lista e prefixos de ID das publicações de 05 a 07/12) só devolveram posts do LinkedIn de 2018 a meados de 2026. Nenhum post das últimas 48 horas apareceu, então não houve página do LinkedIn para abrir. Nada foi completado com post antigo.
 - Décimo sexto dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
 - Lista de alvos sem alterações; nenhum nome novo nesta semana.
+
+## 2026-12-08 (terça)
+- Nenhum post sugerido. Cinco buscas (Meta Ads, Google Ads, mídia paga, tráfego pago, retail media, Black Friday, Natal, 12.12, CAC, atribuição, nomes da lista e prefixos de ID das publicações de 06 a 08/12) só devolveram posts do LinkedIn de 2017 a meados de 2026 e páginas de perfil. Nenhum post das últimas 48 horas apareceu, então não houve página do LinkedIn para abrir. Nada foi completado com post antigo.
+- Pista fora da regra (post não aberto, fora das 48 horas, sem comentário pronto): a página Google Ads publicou "Coming soon to Ask Advisor: fix broken conversion activity", de 04/12/2026 segundo o resumo semanal da JXT Group, citado pelo PPC News Feed em 07/12. https://www.linkedin.com/posts/google-ads-_coming-soon-to-ask-advisor-fix-broken-conversion-activity-7534732865461313536-shHO
+- Décimo sétimo dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
+- Lista de alvos sem alterações; nenhum nome novo nesta semana.
