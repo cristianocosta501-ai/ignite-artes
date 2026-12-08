@@ -1,5 +1,5 @@
 {
-"fetchedAt": "2026-12-07T08:40:00Z",
+"fetchedAt": "2026-12-08T08:33:00Z",
 "source": "Metricool",
 "profile": "ignit.agency",
 "followers": 63,
@@ -567,6 +567,12 @@
 "followers": 63,
 "reach": 13,
 "views": 65
+},
+{
+"d": "2026-12-07",
+"followers": 63,
+"reach": 17,
+"views": 93
 }
 ],
 "posts": [
@@ -1018,8 +1024,8 @@
 "region": "Brasil",
 "title": "Desconto não conserta anúncio ruim",
 "url": "https://www.instagram.com/p/DgNgCS5ijV4/",
-"reach": 16,
-"views": 51,
+"reach": 17,
+"views": 55,
 "likes": 10,
 "comments": 1,
 "saves": 5,
@@ -1162,7 +1168,7 @@
 "title": "Por que o anúncio com mais curtida não é o que mais vende",
 "url": "https://www.instagram.com/p/DgYbwV3jc-j/",
 "reach": 13,
-"views": 34,
+"views": 35,
 "likes": 8,
 "comments": 0,
 "saves": 4,
@@ -1175,7 +1181,7 @@
 "title": "48 prompts de Claude para planejar, criar, anunciar e medir sua mídia",
 "url": "https://www.instagram.com/p/DgYOEvoCs9t/",
 "reach": 16,
-"views": 52,
+"views": 53,
 "likes": 9,
 "comments": 10,
 "saves": 4,
@@ -1188,7 +1194,7 @@
 "title": "Por que o custo por venda subiu",
 "url": "https://www.instagram.com/p/DgXyz_ZCDN9/",
 "reach": 14,
-"views": 47,
+"views": 48,
 "likes": 9,
 "comments": 0,
 "saves": 4,
@@ -1201,7 +1207,7 @@
 "title": "Por que o lead some depois do primeiro contato",
 "url": "https://www.instagram.com/reel/DgaDV-qMuoV/",
 "reach": 14,
-"views": 35,
+"views": 36,
 "likes": 10,
 "comments": 1,
 "saves": 4,
@@ -1214,7 +1220,7 @@
 "title": "Por que o mesmo anúncio funciona no Instagram e falha no Facebook",
 "url": "https://www.instagram.com/p/DgaX7TBiMcc/",
 "reach": 14,
-"views": 33,
+"views": 35,
 "likes": 7,
 "comments": 0,
 "saves": 4,
@@ -1227,7 +1233,7 @@
 "title": "Agência boa fala de venda antes de falar de alcance",
 "url": "https://www.instagram.com/p/DgbAfgECN8c/",
 "reach": 14,
-"views": 35,
+"views": 38,
 "likes": 7,
 "comments": 0,
 "saves": 3,
@@ -1240,7 +1246,7 @@
 "title": "O resultado vem mês que vem",
 "url": "https://www.instagram.com/reel/Dgcn88lN1-e/",
 "reach": 12,
-"views": 23,
+"views": 25,
 "likes": 9,
 "comments": 0,
 "saves": 4,
@@ -1253,7 +1259,7 @@
 "title": "Quando subir o anúncio de Natal",
 "url": "https://www.instagram.com/p/DgdlM7MivUq/",
 "reach": 16,
-"views": 47,
+"views": 49,
 "likes": 9,
 "comments": 0,
 "saves": 4,
@@ -1266,7 +1272,7 @@
 "title": "Como é a segunda-feira de relatórios na Ignite",
 "url": "https://www.instagram.com/p/Dgc8tL9CFVP/",
 "reach": 13,
-"views": 35,
+"views": 38,
 "likes": 8,
 "comments": 0,
 "saves": 3,
@@ -1283,7 +1289,7 @@
 "reach": 36,
 "saves": 4,
 "shares": 2,
-"views": 62
+"views": 64
 },
 {
 "date": "2026-12-03",
@@ -1296,7 +1302,7 @@
 "reach": 14,
 "saves": 3,
 "shares": 0,
-"views": 24
+"views": 26
 },
 {
 "date": "2026-12-03",
@@ -1309,7 +1315,7 @@
 "reach": 12,
 "saves": 3,
 "shares": 0,
-"views": 19
+"views": 21
 },
 {
 "date": "2026-12-04",
@@ -1317,8 +1323,8 @@
 "region": "Brasil",
 "title": "Por que o custo por lead caiu e as vendas também",
 "url": "https://www.instagram.com/reel/DghxeW3hEsb/",
-"reach": 12,
-"views": 22,
+"reach": 13,
+"views": 25,
 "likes": 7,
 "comments": 0,
 "saves": 4,
@@ -1330,8 +1336,8 @@
 "region": "Brasil",
 "title": "O que olhar no painel depois da Black Friday",
 "url": "https://www.instagram.com/p/DgiF6WTjXv_/",
-"reach": 12,
-"views": 38,
+"reach": 13,
+"views": 41,
 "likes": 8,
 "comments": 0,
 "saves": 4,
@@ -1343,9 +1349,9 @@
 "region": "Brasil",
 "title": "Por que o site lento derruba a venda em dezembro",
 "url": "https://www.instagram.com/p/DglTioGJbDz/",
-"reach": 10,
-"views": 31,
-"likes": 4,
+"reach": 13,
+"views": 35,
+"likes": 7,
 "comments": 0,
 "saves": 4,
 "shares": 0
@@ -1357,7 +1363,7 @@
 "title": "Tráfego pago com pouca verba: por onde começar",
 "url": "https://www.instagram.com/p/Dgkqaf4DVR0/",
 "reach": 15,
-"views": 36,
+"views": 41,
 "likes": 8,
 "comments": 0,
 "saves": 4,
@@ -1369,11 +1375,11 @@
 "region": "Brasil",
 "title": "Por que o anúncio que vendia parou de vender",
 "url": "https://www.instagram.com/reel/Dgm6ucqIlGq/",
-"reach": 6,
-"views": 10,
-"likes": 1,
+"reach": 11,
+"views": 17,
+"likes": 6,
 "comments": 0,
-"saves": 1,
+"saves": 4,
 "shares": 0
 },
 {
@@ -1382,11 +1388,11 @@
 "region": "Brasil",
 "title": "Por que a plataforma não sabe quem comprou",
 "url": "https://www.instagram.com/p/Dgn4WgLJfXG/",
-"reach": 4,
-"views": 14,
-"likes": 2,
+"reach": 11,
+"views": 24,
+"likes": 7,
 "comments": 0,
-"saves": 1,
+"saves": 3,
 "shares": 0
 },
 {
@@ -1395,28 +1401,61 @@
 "region": "Brasil",
 "title": "O que muda na conta de anúncios em dezembro",
 "url": "https://www.instagram.com/p/DgnPUfrpVKW/",
-"reach": 8,
-"views": 12,
-"likes": 1,
+"reach": 14,
+"views": 19,
+"likes": 6,
 "comments": 0,
-"saves": 1,
+"saves": 4,
+"shares": 0
+},
+{
+"date": "2026-12-07",
+"type": "Reel",
+"region": "Brasil",
+"title": "Tráfego pago no Natal: o que a Black Friday 2026 ensinou",
+"url": "https://www.instagram.com/reel/Dgp1_6khOTl/",
+"reach": 10,
+"views": 15,
+"likes": 6,
+"comments": 0,
+"saves": 3,
+"shares": 0
+},
+{
+"date": "2026-12-07",
+"type": "Reel",
+"region": "EUA",
+"title": "Negócio nos EUA: o Cyber Monday 2026 bateu recorde de vendas online",
+"url": "https://www.instagram.com/reel/DgqWiRTzgm0/",
+"reach": 11,
+"views": 13,
+"likes": 4,
+"comments": 0,
+"saves": 4,
 "shares": 0
 }
 ],
 "queue": [
 {
-"date": "2026-12-07",
+"date": "2026-12-08",
+"time": "10h",
+"type": "Reel",
+"region": "Portugal e Espanha",
+"title": "Negócio em Portugal e Espanha: dois Natais"
+},
+{
+"date": "2026-12-08",
 "time": "12h",
 "type": "Reel",
 "region": "Brasil",
-"title": "O que a Black Friday ensinou ao tráfego pago"
+"title": "Seus anúncios no Instagram dormem às 19h?"
 },
 {
-"date": "2026-12-07",
-"time": "18h",
-"type": "Reel",
+"date": "2026-12-09",
+"time": "13h",
+"type": "Carrossel",
 "region": "EUA",
-"title": "Negócio nos EUA: o Cyber Monday bateu recorde"
+"title": "Miami: sua agência precisa cobrar em dólar?"
 }
 ]
 }
