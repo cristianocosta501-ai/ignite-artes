@@ -1,0 +1,57 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=style.css>
+<style>
+.ob{position:relative;height:640px;margin-top:40px;perspective:1600px;display:flex;justify-content:center}
+.ph{position:relative;width:300px;height:600px;border-radius:44px;background:#050505;border:8px solid #2E2E2E;padding:12px;box-shadow:0 40px 120px rgba(0,0,0,.6)}
+.ph .scr{width:100%;height:100%;border-radius:32px;background:#141414;overflow:hidden;position:relative}
+.feed{position:absolute;left:14px;right:14px;top:0}
+.feed div{height:150px;border-radius:16px;background:#26262c;margin-bottom:14px}.feed div.o{background:#FA581A}
+.olab{position:absolute;left:50%;top:-30px;transform:translateX(-50%);background:#FA581A;color:#fff;font-size:52px;font-weight:900;padding:16px 36px;border-radius:99px;white-space:nowrap}
+.cal{margin-top:50px}
+.crow{display:flex;align-items:center;gap:20px;margin-top:34px}
+.crow .cn{width:250px;font-size:50px;font-weight:900}
+.day{background:#1c1c21;border:3px solid #34343a;border-radius:24px;padding:18px 26px;text-align:center;min-width:190px}
+.day b{display:block;font-size:64px;font-weight:900;line-height:1}.day small{display:block;font-size:32px;font-weight:700;color:#b9b9c0;margin-top:6px}
+.day.on{background:#FA581A;border-color:#FA581A}.day.on small{color:#fff}
+.src{font-size:32px;color:#9a9aa2;font-weight:500;margin-top:30px}.alt .src{color:#fff}
+.paper{align-self:center;width:860px;min-height:860px;background:#EFE8DA;border-radius:8px;box-shadow:0 30px 80px rgba(0,0,0,.55);padding:80px;display:flex;flex-wrap:wrap;align-content:center;gap:10px 34px}
+.paper span{font-size:140px;font-weight:900;line-height:1;letter-spacing:-.04em;color:#16130F;display:inline-block}
+.paper span.last{color:#D9480F}
+.paper .pfs{font-size:30px;font-weight:700;letter-spacing:0;color:#6b665e;margin-top:30px;width:100%}
+.tlr span:first-child{width:260px}
+.tlr{font-size:46px}
+.tdate{display:flex;justify-content:space-between;font-size:32px;color:#9a9aa2;font-weight:700;margin:16px 0 0 260px}
+.cur{display:inline-block;width:.5em;height:.9em;background:#fff;vertical-align:-0.08em;margin-left:4px}
+</style>
+<div id=root></div><script src=engine.js></script><script>
+const tiles=Array.from({length:16},(_,i)=>`<div class="${i%5===2?'o':''}"></div>`).join('');
+init([
+{html:`<h1 data-t><span class="hl">Negócio em Portugal</span> e Espanha: dois Natais.</h1>
+<div class="ob"><div class="ph" data-ph><div class="scr"><div class="feed" data-feed>${tiles}${tiles}</div></div><div class="olab txt" data-olab>Espanha: 6/1</div></div></div>`,
+ fx(L,el,t){const f=t*30,ph=el.querySelector('[data-ph]');const r=eo(f/12),s=eo(f/50);
+  ph.style.transform=`translateY(${(1-r)*700}px) rotateY(${-38*(1-s)}deg) rotateZ(${-8*(1-s)}deg)`;
+  let off=0;for(let i=0;i<Math.min(f,50);i++)off+=60*(1-eo(i/50));el.querySelector('[data-feed]').style.transform=`translateY(${-(off%1312)}px)`;el.querySelector('[data-feed]').style.filter=f<50?`blur(${6*(1-eo(f/50))}px)`:'none';
+  const lb=el.querySelector('[data-olab]'),p=clamp((f-28)/6);const sc=p<1?(p<.6?eo(p/.6)*1.15:1.15-.15*eo((p-.6)/.4)):1;lb.style.transform=`translateX(-50%) scale(${sc})`;lb.style.opacity=p>0?1:0}},
+{html:`<h2 data-t>Dois países, <span class="hl">duas datas de presente.</span></h2>
+<div class="cal"><div class="crow" data-in=".3"><span class="cn txt">Portugal</span><div class="day on"><b class="txt">25/12</b><small class="txt">Natal</small></div></div>
+<div class="crow" data-in=".5"><span class="cn txt">Espanha</span><div class="day"><b class="txt">25/12</b><small class="txt">Natal</small></div><div class="day on" data-st><b class="txt">6/1</b><small class="txt">Reis, feriado</small></div></div></div>
+<div class="src txt" data-in=".5">Fonte: BOE, festivos nacionais de 2027 (publicado em 13/10/2026)</div>`,
+ fx(L,el){const s=el.querySelector('[data-st]'),p=clamp((L-.7)/(5/30));s.style.opacity=p;s.style.transform=p<1?`scale(${1.5-.5*eo(p)}) rotate(${-5*(1-p)}deg)`:'rotate(-3deg)'}},
+{html:`<div class="paper" data-paper><span class="txt">Espanha:</span><span class="txt">presente</span><span class="txt">chega</span><span class="txt last">em 6/1.</span><div class="pfs txt">Dia de Reis, feriado nacional</div></div>`,
+ fx(L,el){const pp=el.querySelector('[data-paper]'),d=clamp((L)/(4/30));pp.style.transform=`scale(${1.3-.3*eo(d)}) rotate(${-5+3.5*eo(d)}deg)`;pp.style.opacity=clamp(L/(3/30));
+  [...pp.querySelectorAll('span')].forEach((w,i)=>{const a=(12+i*6)/30,p=eo((L-a)/(4/30));w.style.opacity=p;w.style.transform=p<1?`scale(${1.25-.25*p})`:'none'});
+  pp.querySelector('.pfs').style.opacity=eo((L-.9)/.25)}},
+{alt:1,html:`<h2 data-t>Uma campanha por país:</h2>
+<div class="chk" data-in=".3"><u>✓</u><span class="txt">Portugal: oferta até 24/12</span></div>
+<div class="chk" data-in=".5"><u>✓</u><span class="txt">Espanha: anúncio até 5/1</span></div>
+<div class="chk" data-in=".7"><u>✓</u><span class="txt">Verba própria em € para cada</span></div>`},
+{html:`<h2 data-t>Na conta de anúncios, <span class="hl">duas réguas.</span></h2>
+<div class="tl" style="margin-top:50px"><div class="tlr"><span class="txt">Portugal</span><div class="track"><div class="fill" data-w="68"></div></div></div>
+<div class="tlr"><span class="txt">Espanha</span><div class="track"><div class="fill" data-w="100"></div></div></div>
+<div class="tdate"><span class="txt">1/12</span><span class="txt">25/12</span><span class="txt">6/1</span></div></div>
+<div class="sub txt" data-in=".5">Em janeiro, a Espanha ainda compra presente.</div>`},
+{html:`<h2 data-t>Mesmo euro. <span class="hl">Calendário diferente.</span></h2>
+<div class="card" data-in=".5"><div class="row"><span class="txt">10h em São Paulo</span></div><div class="row" style="margin-top:20px"><span class="txt">Lisboa</span><span class="v txt">13h</span></div><div class="row" style="margin-top:20px"><span class="txt">Madrid</span><span class="v txt">14h</span></div></div>`},
+{html:`<div class="end">${LOGO}<h2 data-t>Quer o calendário certo na sua conta?</h2><div class="pill" data-pill>Comenta <span data-ty></span><i class="cur"></i></div><div class="hand">@ignit.agency</div></div>`,
+ fx(L,el){const p=el.querySelector('[data-pill]'),a=eo((L-.3)/.2);p.style.opacity=a;const W='RAIO-X',keys=[14,17,20,23,26,29];const f=Math.round(L*30);const n=keys.filter(k=>f>=k).length;el.querySelector('[data-ty]').textContent=W.slice(0,n);
+  el.querySelector('.cur').style.display=n<W.length?'inline-block':'none';const s=clamp((L-33/30)/(5/30));p.style.transform=L>=33/30&&s<1?`scale(${1.15-.15*eo(s)})`:'none'}}
+]);</script>

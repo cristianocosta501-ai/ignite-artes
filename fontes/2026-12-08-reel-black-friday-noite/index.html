@@ -1,0 +1,56 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=style.css>
+<style>
+.vt{position:relative;height:560px;margin-top:50px}
+.vr{position:absolute;left:50%;top:50%;width:880px;height:520px;margin:-260px 0 0 -440px;border:4px solid #34343a;border-radius:40px;transform-origin:50% 50%}
+.vr.on{border-color:#FA581A}
+.vcard{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-2deg);background:#F5F2EC;color:#16130F;border-radius:30px;padding:34px 50px;text-align:center;white-space:nowrap;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.vcard small{display:block;font-size:40px;font-weight:700;color:#55524c}
+.vcard b{display:block;font-size:150px;font-weight:900;letter-spacing:-.03em;line-height:1.05;color:#D9480F}
+.src{font-size:32px;color:#9a9aa2;font-weight:500;margin-top:24px}.alt .src{color:#fff}
+.pw{display:flex;gap:40px;align-items:center;margin-top:50px}
+.ph{flex:none;width:330px;height:660px;border-radius:46px;background:#050505;border:8px solid #2E2E2E;padding:14px;box-shadow:0 40px 120px rgba(0,0,0,.6)}
+.ph .scr{width:100%;height:100%;border-radius:34px;background:#141414;overflow:hidden;padding:18px}
+.ph .tile{height:150px;border-radius:18px;background:#24242a;margin-bottom:14px;padding:18px}.ph .tile.o{background:#FA581A}
+.ph .tile i{display:block;height:14px;border-radius:7px;background:#3a3a40;width:60%}.ph .tile.o i{background:#ffd9c2}
+.ph .tile i+i{width:38%;margin-top:12px}
+.ph .hr{font-size:30px;font-weight:900;color:#fff;margin-bottom:14px;text-align:center}
+.labs{display:flex;flex-direction:column;gap:28px;flex:1}
+.lab{background:#F5F2EC;color:#16130F;font-size:44px;font-weight:900;padding:22px 28px;border-radius:22px;line-height:1.08}
+.lab.hero{background:#FA581A;color:#fff}
+.lab small{display:block;font-size:30px;font-weight:700;opacity:.7}
+.gl2c{display:flex;justify-content:space-around;margin-top:60px}
+.cur{display:inline-block;width:.5em;height:.9em;background:#fff;vertical-align:-0.08em;margin-left:4px}
+.t9{font-size:30px;font-weight:700;color:#9a9aa2;margin-top:10px}
+</style>
+<div id=root></div><script src=engine.js></script><script>
+const rings=[1,2,3,4,5,6,7,8,9].map(i=>`<div class="vr ${i%3===1?'on':''}" data-r="${i}"></div>`).join('');
+init([
+{html:`<h1 data-t>Seus <span class="hl">anúncios no Instagram</span> dormem às 19h?</h1>
+<div class="vt">${rings}<div class="vcard"><small class="txt">Pico da Black Friday</small><b class="txt">19h</b></div></div>
+<div class="src txt">Fonte: Neotrust/Confi, e-commerce, 27/11/2026</div>`,
+ fx(L,el,t){const k=eio(t/1.0);el.querySelectorAll('[data-r]').forEach(r=>{const i=+r.dataset.r;const s=1/(1+i*(0.05+0.32*k))*(1.15+0.25*k);r.style.transform=`scale(${s})`;r.style.opacity=1-i*.08})}},
+{html:`<h2 data-t>A Black Friday <span class="hl">vendeu à noite.</span></h2>
+<div class="pw"><div class="ph"><div class="scr"><div class="hr txt">19:00</div><div class="tile"><i></i><i></i></div><div class="tile o"><i></i><i></i></div><div class="tile"><i></i><i></i></div></div></div>
+<div class="labs"><div class="lab" data-lb="0" style="rotate:-3deg"><span class="txt">R$ 357,7 mi</span><small class="txt">vendidos em 1 hora</small></div>
+<div class="lab" data-lb="1" style="rotate:2deg"><span class="txt">35,6% do dia</span><small class="txt">da noite à madrugada</small></div>
+<div class="lab hero" data-lb="2" style="rotate:-2deg"><span class="txt">Pico: 19h às 19h59</span></div></div></div>
+<div class="src txt">Fonte: Neotrust/Confi, via Times Brasil, 28/11/2026</div>`,
+ fx(L,el){const ph=el.querySelector('.ph'),e=eo(L/.4);ph.style.transform=e<1?`translateY(${(1-e)*260}px) rotate(${-6*(1-e)}deg)`:'rotate(-2deg)';ph.style.opacity=e;
+  el.querySelectorAll('[data-lb]').forEach(b=>{const d=.3+(+b.dataset.lb)*.3,p=clamp((L-d)/.25);const s=p<1?(p<.6?eo(p/.6)*1.12:1.12-.12*eo((p-.6)/.4)):1;b.style.transform=`scale(${s})`;b.style.opacity=p>0?1:0})}},
+{html:`<h2 data-t>Pico: 11h em 2025. <span class="hl">19h em 2026.</span></h2>
+<div class="gl2c"><div data-in=".3">${clockHTML(11,'2025','11h')}</div><div data-in=".6">${clockHTML(19,'2026','19h')}</div></div>
+<div class="src txt" data-in=".6">Fonte: Neotrust/Confi, via Times Brasil, 28/11/2026</div>`},
+{alt:1,html:`<h2 data-t>Antes da próxima data de venda:</h2>
+<div class="chk" data-in=".3"><u>✓</u><span class="txt">Verba que dura até a noite</span></div>
+<div class="chk" data-in=".5"><u>✓</u><span class="txt">Anúncio no ar depois das 18h</span></div>
+<div class="chk" data-in=".7"><u>✓</u><span class="txt">Resultado por hora do dia</span></div>`},
+{html:`<h2 data-t>Às 19h12, <span class="hl">alguém responde?</span></h2>
+<div class="bubble" data-in=".3"><span class="txt">Oi! Ainda tem o kit de Natal?</span><div class="t9 txt">19:12</div></div>
+<div class="bubble me" data-in=".7"><span class="txt">Tem sim! Te mando o link agora.</span><div class="t9 txt" style="color:#ffd9c2">19:13</div></div>
+<div class="ex txt" data-in=".7">Conversa ilustrativa</div>`},
+{html:`<h2 data-t>Vende à noite. <span class="hl">Atenda à noite.</span></h2>
+<div class="sub txt" data-in=".5">Pico das 19h às 19h59 · 35,6% da venda da noite à madrugada</div><div class="src txt" data-in=".5">Fonte: Neotrust/Confi, Black Friday 27/11/2026</div>`},
+{html:`<div class="end">${LOGO}<h2 data-t>Quer ver o horário que vende na sua conta?</h2><div class="pill" data-pill>Comenta <span data-ty></span><i class="cur"></i></div><div class="hand">@ignit.agency</div></div>`,
+ fx(L,el){const p=el.querySelector('[data-pill]'),a=eo((L-.3)/.2);p.style.opacity=a;const W='RAIO-X',keys=[14,17,20,23,26,29];const f=Math.round(L*30);const n=keys.filter(k=>f>=k).length;el.querySelector('[data-ty]').textContent=W.slice(0,n);
+  el.querySelector('.cur').style.display=n<W.length?'inline-block':'none';const s=clamp((L-33/30)/(5/30));p.style.transform=L>=33/30&&s<1?`scale(${1.15-.15*eo(s)})`:'none'}}
+]);</script>

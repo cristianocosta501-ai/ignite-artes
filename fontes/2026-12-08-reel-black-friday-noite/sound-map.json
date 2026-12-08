@@ -1,0 +1,157 @@
+{
+ "peca": "2026-12-08 12h reel Brasil black-friday-vendeu-a-noite",
+ "fps": 30,
+ "frames": 900,
+ "cues": [
+  {
+   "frame": 30,
+   "type": "riser",
+   "hero": true,
+   "what": "gancho: corredor no máximo (vertigo) com \"Seus anúncios no Instagram dormem às 19h?\""
+  },
+  {
+   "frame": 135,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 1"
+  },
+  {
+   "frame": 144,
+   "type": "click",
+   "hero": false,
+   "what": "rótulo R$ 357,7 mi"
+  },
+  {
+   "frame": 153,
+   "type": "click",
+   "hero": false,
+   "what": "rótulo 35,6%"
+  },
+  {
+   "frame": 162,
+   "type": "click",
+   "hero": true,
+   "what": "número principal: Pico 19h às 19h59"
+  },
+  {
+   "frame": 270,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 2"
+  },
+  {
+   "frame": 279,
+   "type": "tick",
+   "hero": false,
+   "what": "relógio 2025"
+  },
+  {
+   "frame": 288,
+   "type": "tick",
+   "hero": false,
+   "what": "relógio 2026"
+  },
+  {
+   "frame": 405,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 3"
+  },
+  {
+   "frame": 414,
+   "type": "pop",
+   "hero": false,
+   "what": "check 1"
+  },
+  {
+   "frame": 420,
+   "type": "pop",
+   "hero": false,
+   "what": "check 2"
+  },
+  {
+   "frame": 426,
+   "type": "pop",
+   "hero": false,
+   "what": "check 3"
+  },
+  {
+   "frame": 540,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 4"
+  },
+  {
+   "frame": 549,
+   "type": "receive",
+   "hero": false,
+   "what": "mensagem do cliente 19:12"
+  },
+  {
+   "frame": 561,
+   "type": "send",
+   "hero": false,
+   "what": "resposta 19:13"
+  },
+  {
+   "frame": 675,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 5"
+  },
+  {
+   "frame": 690,
+   "type": "thump",
+   "hero": false,
+   "what": "linha de dados e fonte"
+  },
+  {
+   "frame": 810,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição para o CTA"
+  },
+  {
+   "frame": 824,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 1 de RAIO-X"
+  },
+  {
+   "frame": 827,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 2 de RAIO-X"
+  },
+  {
+   "frame": 830,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 3 de RAIO-X"
+  },
+  {
+   "frame": 833,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 4 de RAIO-X"
+  },
+  {
+   "frame": 836,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 5 de RAIO-X"
+  },
+  {
+   "frame": 839,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 6 de RAIO-X"
+  },
+  {
+   "frame": 843,
+   "type": "stamp",
+   "hero": true,
+   "what": "CTA: Comenta RAIO-X"
+  }
+ ]
+}
