@@ -92,3 +92,9 @@
 - Pista fora da regra (post não aberto, fora das 48 horas, sem comentário pronto): a página Google Ads publicou "Coming soon to Ask Advisor: fix broken conversion activity", de 04/12/2026 segundo o resumo semanal da JXT Group, citado pelo PPC News Feed em 07/12. https://www.linkedin.com/posts/google-ads-_coming-soon-to-ask-advisor-fix-broken-conversion-activity-7534732865461313536-shHO
 - Décimo sétimo dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
 - Lista de alvos sem alterações; nenhum nome novo nesta semana.
+
+## 2026-12-09 (quarta)
+- Nenhum post sugerido. Cinco buscas (Meta Ads, Google Ads, mídia paga, ajuste de 2,9% do Google, CAC, atribuição, Natal, 12.12, criativo e prefixos de ID das publicações de 07 a 09/12) só devolveram posts do LinkedIn de 2023 a meados de 2026, páginas de perfil e blogs. A abertura de 6 páginas do LinkedIn (post do Google Search Central, Meio & Mensagem, E-Commerce Brasil, Google Ads, Rafael Kiso, Gustavo Esteves) falhou por permissão de leitura não concedida nesta execução. Nada foi completado com post antigo.
+- Pista fora da regra (post não aberto, sem comentário pronto): Google Search Central publicou em 08/12/2026 o aviso da atualização de spam de dezembro, link dado pelo Search Engine Roundtable no mesmo dia; data conferida pelo ID da publicação. Tema de SEO, em inglês. https://www.linkedin.com/feed/update/urn:li:activity:7536006569398779904/
+- Décimo oitavo dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
+- Lista de alvos sem alterações; nenhum nome novo nesta semana.
