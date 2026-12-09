@@ -1,5 +1,5 @@
 {
-"fetchedAt": "2026-12-08T08:33:00Z",
+"fetchedAt": "2026-12-09T08:30:00Z",
 "source": "Metricool",
 "profile": "ignit.agency",
 "followers": 63,
@@ -571,8 +571,14 @@
 {
 "d": "2026-12-07",
 "followers": 63,
-"reach": 17,
-"views": 93
+"reach": 19,
+"views": 100
+},
+{
+"d": "2026-12-08",
+"followers": 63,
+"reach": 11,
+"views": 50
 }
 ],
 "posts": [
@@ -1349,7 +1355,7 @@
 "region": "Brasil",
 "title": "Por que o site lento derruba a venda em dezembro",
 "url": "https://www.instagram.com/p/DglTioGJbDz/",
-"reach": 13,
+"reach": 14,
 "views": 35,
 "likes": 7,
 "comments": 0,
@@ -1362,7 +1368,7 @@
 "region": "Brasil",
 "title": "Tráfego pago com pouca verba: por onde começar",
 "url": "https://www.instagram.com/p/Dgkqaf4DVR0/",
-"reach": 15,
+"reach": 16,
 "views": 41,
 "likes": 8,
 "comments": 0,
@@ -1375,7 +1381,7 @@
 "region": "Brasil",
 "title": "Por que o anúncio que vendia parou de vender",
 "url": "https://www.instagram.com/reel/Dgm6ucqIlGq/",
-"reach": 11,
+"reach": 12,
 "views": 17,
 "likes": 6,
 "comments": 0,
@@ -1388,8 +1394,8 @@
 "region": "Brasil",
 "title": "Por que a plataforma não sabe quem comprou",
 "url": "https://www.instagram.com/p/Dgn4WgLJfXG/",
-"reach": 11,
-"views": 24,
+"reach": 13,
+"views": 26,
 "likes": 7,
 "comments": 0,
 "saves": 3,
@@ -1401,8 +1407,8 @@
 "region": "Brasil",
 "title": "O que muda na conta de anúncios em dezembro",
 "url": "https://www.instagram.com/p/DgnPUfrpVKW/",
-"reach": 14,
-"views": 19,
+"reach": 16,
+"views": 20,
 "likes": 6,
 "comments": 0,
 "saves": 4,
@@ -1414,11 +1420,11 @@
 "region": "Brasil",
 "title": "Tráfego pago no Natal: o que a Black Friday 2026 ensinou",
 "url": "https://www.instagram.com/reel/Dgp1_6khOTl/",
-"reach": 10,
-"views": 15,
-"likes": 6,
+"reach": 12,
+"views": 16,
+"likes": 7,
 "comments": 0,
-"saves": 3,
+"saves": 4,
 "shares": 0
 },
 {
@@ -1427,9 +1433,35 @@
 "region": "EUA",
 "title": "Negócio nos EUA: o Cyber Monday 2026 bateu recorde de vendas online",
 "url": "https://www.instagram.com/reel/DgqWiRTzgm0/",
+"reach": 12,
+"views": 17,
+"likes": 5,
+"comments": 0,
+"saves": 4,
+"shares": 0
+},
+{
+"date": "2026-12-08",
+"type": "Reel",
+"region": "Brasil",
+"title": "Seus anúncios no Instagram dormem às 19h?",
+"url": "https://www.instagram.com/reel/DgsSxgPuFqI/",
 "reach": 11,
+"views": 20,
+"likes": 6,
+"comments": 0,
+"saves": 3,
+"shares": 0
+},
+{
+"date": "2026-12-08",
+"type": "Reel",
+"region": "Portugal e Espanha",
+"title": "Negócio em Portugal e Espanha: dois Natais",
+"url": "https://www.instagram.com/reel/DgsEg0oP5gP/",
+"reach": 9,
 "views": 13,
-"likes": 4,
+"likes": 5,
 "comments": 0,
 "saves": 4,
 "shares": 0
@@ -1437,18 +1469,11 @@
 ],
 "queue": [
 {
-"date": "2026-12-08",
-"time": "10h",
-"type": "Reel",
-"region": "Portugal e Espanha",
-"title": "Negócio em Portugal e Espanha: dois Natais"
-},
-{
-"date": "2026-12-08",
+"date": "2026-12-09",
 "time": "12h",
-"type": "Reel",
+"type": "Carrossel",
 "region": "Brasil",
-"title": "Seus anúncios no Instagram dormem às 19h?"
+"title": "Meta Ads: o que pode ter ligado sem você saber"
 },
 {
 "date": "2026-12-09",
@@ -1456,6 +1481,20 @@
 "type": "Carrossel",
 "region": "EUA",
 "title": "Miami: sua agência precisa cobrar em dólar?"
+},
+{
+"date": "2026-12-09",
+"time": "19h",
+"type": "Reel",
+"region": "Austrália",
+"title": "Negócio na Austrália: o Natal é no verão"
+},
+{
+"date": "2026-12-10",
+"time": "13h",
+"type": "Reel",
+"region": "EUA",
+"title": "Venda em Boston. De qual anúncio veio?"
 }
 ]
 }
