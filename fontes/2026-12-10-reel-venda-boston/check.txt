@@ -1,0 +1,13 @@
+OK  frame    5 impact  HERÓI desvio -0.03 frames  gancho: "De qual anúncio veio?" sobre a venda de US$ 240 (exemplo)
+OK  frame  123 whoosh        desvio 0.04 frames  cena 2 entra: o painel responde "não sei"
+OK  frame  129 tick          desvio 0.0 frames  cartão (direct) / (none)
+OK  frame  243 whoosh        desvio 0.04 frames  cena 3 entra: 1. o link tem UTM?
+OK  frame  249 tick          desvio 0.0 frames  linha utm_source ausente
+OK  frame  363 whoosh        desvio 0.04 frames  cena 4 entra: 2. o checkout troca de domínio?
+OK  frame  369 tick          desvio 0.0 frames  seta e origem perdida
+OK  frame  483 whoosh        desvio 0.04 frames  cena 5 entra: 3. a origem chega no pedido?
+OK  frame  489 tick          desvio 0.0 frames  campos vazios no pedido
+OK  frame  603 whoosh        desvio 0.04 frames  cena clara: com os três certos, aparece
+OK  frame  715 whoosh        desvio 0.04 frames  transição para o CTA
+OK  frame  725 stamp   HERÓI desvio 0.02 frames  CTA: Comenta RAIO-X
+RESULTADO: 12/12 sons no frame (tolerância ±1)

@@ -1,0 +1,56 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=style.css>
+<style>
+.vt{position:relative;height:560px;margin-top:50px}
+.vr{position:absolute;left:50%;top:50%;width:880px;height:520px;margin:-260px 0 0 -440px;border:4px solid #34343a;border-radius:40px;transform-origin:50% 50%}
+.vr.on{border-color:#FA581A}
+.vcard{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-2deg);background:#F5F2EC;color:#16130F;border-radius:30px;padding:34px 50px;text-align:center;white-space:nowrap;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.vcard small{display:block;font-size:40px;font-weight:700;color:#55524c}
+.vcard b{display:block;font-size:150px;font-weight:900;letter-spacing:-.03em;line-height:1.05;color:#D9480F}
+.src{font-size:32px;color:#9a9aa2;font-weight:500;margin-top:24px}.alt .src{color:#fff}
+.tot{display:inline-block;align-self:flex-start;background:#FA581A;color:#fff;font-size:120px;font-weight:900;letter-spacing:-.03em;line-height:1;padding:22px 40px;border-radius:30px;margin-top:34px;transform-origin:20% 50%}
+.tot small{display:block;font-size:34px;font-weight:700;letter-spacing:0;margin-top:8px}
+.bc{margin-top:30px}
+.bc .ch{font-size:40px;margin-top:22px}.bc .ch span:first-child{width:270px}.bc .ch .vv{width:240px;font-size:40px;white-space:nowrap}.bc .ch .tr{height:56px}
+.bc .ch .tr div{width:0}
+.cal{margin-top:50px;display:flex;gap:30px}
+.day{flex:1;background:#1c1c21;border:3px solid #34343a;border-radius:28px;padding:30px 26px;text-align:center}
+.day em{display:block;font-style:normal;font-size:40px;font-weight:700;color:#b9b9c0}
+.day b{display:block;font-size:110px;font-weight:900;line-height:1.05}.day small{display:block;font-size:36px;font-weight:700;color:#b9b9c0;margin-top:6px}
+.day.on{background:#FA581A;border-color:#FA581A}.day.on small,.day.on em{color:#fff}
+.row .v{white-space:nowrap}
+.cur{display:inline-block;width:.5em;height:.9em;background:#fff;vertical-align:-0.08em;margin-left:4px}
+</style>
+<div id=root></div><script src=engine.js></script><script>
+const rings=[1,2,3,4,5,6,7,8,9].map(i=>`<div class="vr ${i%3===1?'on':''}" data-r="${i}"></div>`).join('');
+const BARS=[['Casa e lar',476],['Outros',221],['Moda',216],['Restaurantes',141],['Lojas de dep.',123]];
+init([
+{html:`<h1 data-t><span class="hl">Negócio na Austrália:</span> o Natal é no verão.</h1>
+<div class="vt">${rings}<div class="vcard"><small class="txt">A data que vende</small><b class="txt">26/12</b></div></div>
+<div class="src txt">Boxing Day · Fair Work Ombudsman, feriados de 2026</div>`,
+ fx(L,el,t){const k=eio(t/1.0);el.querySelectorAll('[data-r]').forEach(r=>{const i=+r.dataset.r;const s=1/(1+i*(0.05+0.32*k))*(1.15+0.25*k);r.style.transform=`scale(${s})`;r.style.opacity=1-i*.08})}},
+{html:`<h2 data-t>Boxing Day 2025, <span class="hl">em um dia só:</span></h2>
+<div class="tot" data-tot><span class="txt">A$ 1,6 bi</span><small class="txt">previsão de gasto no varejo</small></div>
+<div class="bc">${BARS.map(([n,v])=>`<div class="ch"><span class="txt">${n}</span><div class="tr"><div data-bw="${Math.round(v/476*100)}"></div></div><span class="vv txt">A$ ${v} mi</span></div>`).join('')}</div>
+<div class="src txt">Fonte: ARA e Roy Morgan, previsão de 24/12/2025</div>`,
+ fx(L,el){const f=L*30;[...el.querySelectorAll('[data-bw]')].forEach((b,i)=>{const a=8+i*4,p=clamp((f-a)/8);const e=p<1?(1-Math.pow(1-p,3))*(1+.08*Math.sin(p*Math.PI)):1;b.style.width=(+b.dataset.bw*e)+'%'});
+  const tt=el.querySelector('[data-tot]'),q=clamp((f-28)/4);tt.style.opacity=q>0?1:0;tt.style.transform=q<1?`scale(${1.35-.35*eo(q)}) rotate(${-4*(1-q)}deg)`:'none'}},
+{html:`<h2 data-t>Em 2026, o dia 26 <span class="hl">cai num sábado.</span></h2>
+<div class="cal"><div class="day on" data-in=".3"><em class="txt">sábado</em><b class="txt">26/12</b><small class="txt">Boxing Day</small></div>
+<div class="day" data-st><em class="txt">segunda</em><b class="txt">28/12</b><small class="txt">feriado extra</small></div></div>
+<div class="sub txt" data-in=".5">Três dias seguidos de compra em NSW e Victoria.</div>
+<div class="src txt" data-in=".5">Fonte: Fair Work Ombudsman, feriados de 2026</div>`,
+ fx(L,el){const s=el.querySelector('[data-st]'),p=clamp((L-21/30)/(5/30));s.style.opacity=p;s.style.transform=p<1?`scale(${1.4-.4*eo(p)}) rotate(${-5*(1-p)}deg)`:'none';if(p>=1){s.style.background='#FA581A';s.style.borderColor='#FA581A';s.querySelectorAll('em,small').forEach(e=>e.style.color='#fff')}else{s.style.background='';s.style.borderColor='';s.querySelectorAll('em,small').forEach(e=>e.style.color='')}}},
+{alt:1,html:`<h2 data-t>Antes do dia 26:</h2>
+<div class="chk" data-in=".3"><u>✓</u><span class="txt">Anúncio aprovado até 23/12</span></div>
+<div class="chk" data-in=".5"><u>✓</u><span class="txt">Oferta com data de fim</span></div>
+<div class="chk" data-in=".7"><u>✓</u><span class="txt">Verba em A$ até o dia 28</span></div>`},
+{html:`<h2 data-t>O dia 25 acaba. <span class="hl">O dia 26 vende.</span></h2>
+<div class="card" data-in=".5"><div class="row"><span class="txt">De 25 a 31/12</span><span class="v txt">A$ 3,8 bi</span></div><div class="sub txt" style="font-size:36px;margin-top:14px">previsão para 2025, ARA e Roy Morgan</div></div>
+<div class="sub txt" data-in=".5">O anúncio de Natal não para no dia 24.</div>`},
+{html:`<h2 data-t>Seu cliente acorda <span class="hl">com o anúncio no ar.</span></h2>
+<div class="card" data-in=".5"><div class="row"><span class="txt">19h em São Paulo</span></div><div class="row" style="margin-top:20px"><span class="txt">Sydney</span><span class="v txt">9h</span></div><div class="row" style="margin-top:20px"><span class="txt">Melbourne</span><span class="v txt">9h</span></div></div>
+<div class="sub txt" data-in=".5">Do dia seguinte, no horário de verão de lá.</div>`},
+{html:`<div class="end">${LOGO}<h2 data-t>Quer o Boxing Day na sua conta, em A$?</h2><div class="pill" data-pill>Comenta <span data-ty></span><i class="cur"></i></div><div class="hand">@ignit.agency</div></div>`,
+ fx(L,el){const p=el.querySelector('[data-pill]'),a=eo((L-.3)/.2);p.style.opacity=a;const W='RAIO-X',keys=[14,17,20,23,26,29];const f=Math.round(L*30);const n=keys.filter(k=>f>=k).length;el.querySelector('[data-ty]').textContent=W.slice(0,n);
+  el.querySelector('.cur').style.display=n<W.length?'inline-block':'none';const s=clamp((L-33/30)/(5/30));p.style.transform=L>=33/30&&s<1?`scale(${1.15-.15*eo(s)})`:'none'}}
+]);</script>

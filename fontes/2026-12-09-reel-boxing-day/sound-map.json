@@ -1,0 +1,169 @@
+{
+ "peca": "2026-12-09 19h reel Austrália boxing-day",
+ "fps": 30,
+ "frames": 900,
+ "cues": [
+  {
+   "frame": 30,
+   "type": "riser",
+   "hero": true,
+   "what": "gancho: corredor no máximo (vertigo) com \"Negócio na Austrália: o Natal é no verão.\""
+  },
+  {
+   "frame": 135,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 1"
+  },
+  {
+   "frame": 143,
+   "type": "tick",
+   "hero": false,
+   "what": "barra Casa e lar (charts)"
+  },
+  {
+   "frame": 147,
+   "type": "tick",
+   "hero": false,
+   "what": "barra Outros (charts)"
+  },
+  {
+   "frame": 151,
+   "type": "tick",
+   "hero": false,
+   "what": "barra Moda (charts)"
+  },
+  {
+   "frame": 155,
+   "type": "tick",
+   "hero": false,
+   "what": "barra Restaurantes (charts)"
+  },
+  {
+   "frame": 159,
+   "type": "tick",
+   "hero": false,
+   "what": "barra Lojas de dep. (charts)"
+  },
+  {
+   "frame": 163,
+   "type": "impact",
+   "hero": true,
+   "what": "número principal: A$ 1,6 bi no Boxing Day 2025"
+  },
+  {
+   "frame": 270,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 2"
+  },
+  {
+   "frame": 279,
+   "type": "tick",
+   "hero": false,
+   "what": "cartão sábado 26/12"
+  },
+  {
+   "frame": 291,
+   "type": "stamp",
+   "hero": false,
+   "what": "carimbo segunda 28/12 feriado extra"
+  },
+  {
+   "frame": 405,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 3"
+  },
+  {
+   "frame": 414,
+   "type": "pop",
+   "hero": false,
+   "what": "check 1"
+  },
+  {
+   "frame": 420,
+   "type": "pop",
+   "hero": false,
+   "what": "check 2"
+  },
+  {
+   "frame": 426,
+   "type": "pop",
+   "hero": false,
+   "what": "check 3"
+  },
+  {
+   "frame": 540,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 4"
+  },
+  {
+   "frame": 555,
+   "type": "thump",
+   "hero": false,
+   "what": "cartão A$ 3,8 bi"
+  },
+  {
+   "frame": 675,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 5"
+  },
+  {
+   "frame": 690,
+   "type": "thump",
+   "hero": false,
+   "what": "cartão de fuso"
+  },
+  {
+   "frame": 810,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição para o CTA"
+  },
+  {
+   "frame": 824,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 1 de RAIO-X (type)"
+  },
+  {
+   "frame": 827,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 2 de RAIO-X (type)"
+  },
+  {
+   "frame": 830,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 3 de RAIO-X (type)"
+  },
+  {
+   "frame": 833,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 4 de RAIO-X (type)"
+  },
+  {
+   "frame": 836,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 5 de RAIO-X (type)"
+  },
+  {
+   "frame": 839,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 6 de RAIO-X (type)"
+  },
+  {
+   "frame": 843,
+   "type": "stamp",
+   "hero": true,
+   "what": "CTA: Comenta RAIO-X"
+  }
+ ]
+}

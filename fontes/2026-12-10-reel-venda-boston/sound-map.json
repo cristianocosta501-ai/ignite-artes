@@ -1,0 +1,79 @@
+{
+ "peca": "2026-12-10 13h reel EUA venda-em-boston (retrofit)",
+ "fps": 30,
+ "frames": 900,
+ "cues": [
+  {
+   "frame": 5,
+   "type": "impact",
+   "hero": true,
+   "what": "gancho: \"De qual anúncio veio?\" sobre a venda de US$ 240 (exemplo)"
+  },
+  {
+   "frame": 123,
+   "type": "whoosh",
+   "hero": false,
+   "what": "cena 2 entra: o painel responde \"não sei\""
+  },
+  {
+   "frame": 129,
+   "type": "tick",
+   "hero": false,
+   "what": "cartão (direct) / (none)"
+  },
+  {
+   "frame": 243,
+   "type": "whoosh",
+   "hero": false,
+   "what": "cena 3 entra: 1. o link tem UTM?"
+  },
+  {
+   "frame": 249,
+   "type": "tick",
+   "hero": false,
+   "what": "linha utm_source ausente"
+  },
+  {
+   "frame": 363,
+   "type": "whoosh",
+   "hero": false,
+   "what": "cena 4 entra: 2. o checkout troca de domínio?"
+  },
+  {
+   "frame": 369,
+   "type": "tick",
+   "hero": false,
+   "what": "seta e origem perdida"
+  },
+  {
+   "frame": 483,
+   "type": "whoosh",
+   "hero": false,
+   "what": "cena 5 entra: 3. a origem chega no pedido?"
+  },
+  {
+   "frame": 489,
+   "type": "tick",
+   "hero": false,
+   "what": "campos vazios no pedido"
+  },
+  {
+   "frame": 603,
+   "type": "whoosh",
+   "hero": false,
+   "what": "cena clara: com os três certos, aparece"
+  },
+  {
+   "frame": 715,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição para o CTA"
+  },
+  {
+   "frame": 725,
+   "type": "stamp",
+   "hero": true,
+   "what": "CTA: Comenta RAIO-X"
+  }
+ ]
+}
