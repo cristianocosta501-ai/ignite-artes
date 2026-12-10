@@ -1,0 +1,193 @@
+{
+ "peca": "2026-12-10 12h reel Brasil 13º no bolso",
+ "fps": 30,
+ "frames": 900,
+ "cues": [
+  {
+   "frame": 18,
+   "type": "glitch",
+   "hero": true,
+   "what": "gancho: 20/12 vira 18/12 (glitch) com \"Como anunciar na semana do 13º no bolso.\""
+  },
+  {
+   "frame": 135,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 1"
+  },
+  {
+   "frame": 144,
+   "type": "tick",
+   "hero": false,
+   "what": "calendário entra"
+  },
+  {
+   "frame": 156,
+   "type": "stamp",
+   "hero": false,
+   "what": "carimbo sexta 18: 13º na conta"
+  },
+  {
+   "frame": 165,
+   "type": "click",
+   "hero": false,
+   "what": "risco no domingo 20"
+  },
+  {
+   "frame": 270,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 2"
+  },
+  {
+   "frame": 272,
+   "type": "tick",
+   "hero": false,
+   "what": "barra seg (charts)"
+  },
+  {
+   "frame": 276,
+   "type": "tick",
+   "hero": false,
+   "what": "barra ter (charts)"
+  },
+  {
+   "frame": 280,
+   "type": "tick",
+   "hero": false,
+   "what": "barra qua (charts)"
+  },
+  {
+   "frame": 284,
+   "type": "tick",
+   "hero": false,
+   "what": "barra qui (charts)"
+  },
+  {
+   "frame": 288,
+   "type": "tick",
+   "hero": false,
+   "what": "barra sex (charts)"
+  },
+  {
+   "frame": 292,
+   "type": "tick",
+   "hero": false,
+   "what": "barra sáb (charts)"
+  },
+  {
+   "frame": 296,
+   "type": "tick",
+   "hero": false,
+   "what": "barra dom (charts)"
+  },
+  {
+   "frame": 300,
+   "type": "impact",
+   "hero": true,
+   "what": "número principal: R$ 700 de sexta a domingo (exemplo)"
+  },
+  {
+   "frame": 405,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 3"
+  },
+  {
+   "frame": 414,
+   "type": "pop",
+   "hero": false,
+   "what": "check 1"
+  },
+  {
+   "frame": 420,
+   "type": "pop",
+   "hero": false,
+   "what": "check 2"
+  },
+  {
+   "frame": 426,
+   "type": "pop",
+   "hero": false,
+   "what": "check 3"
+  },
+  {
+   "frame": 540,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 4"
+  },
+  {
+   "frame": 552,
+   "type": "receive",
+   "hero": false,
+   "what": "mensagem do cliente"
+  },
+  {
+   "frame": 561,
+   "type": "send",
+   "hero": false,
+   "what": "resposta enviada"
+  },
+  {
+   "frame": 675,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 5"
+  },
+  {
+   "frame": 690,
+   "type": "thump",
+   "hero": false,
+   "what": "cartão custo por venda"
+  },
+  {
+   "frame": 810,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição para o CTA"
+  },
+  {
+   "frame": 824,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 1 de RAIO-X (type)"
+  },
+  {
+   "frame": 827,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 2 de RAIO-X (type)"
+  },
+  {
+   "frame": 830,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 3 de RAIO-X (type)"
+  },
+  {
+   "frame": 833,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 4 de RAIO-X (type)"
+  },
+  {
+   "frame": 836,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 5 de RAIO-X (type)"
+  },
+  {
+   "frame": 839,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 6 de RAIO-X (type)"
+  },
+  {
+   "frame": 843,
+   "type": "stamp",
+   "hero": true,
+   "what": "CTA: Comenta RAIO-X (palavra-chave do CTA)"
+  }
+ ]
+}

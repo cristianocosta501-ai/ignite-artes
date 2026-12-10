@@ -1,0 +1,32 @@
+OK  frame   18 glitch  HERÓI desvio -0.0 frames  gancho: 20/12 vira 18/12 (glitch) com "Como anunciar na semana do 13º no bolso."
+OK  frame  135 whoosh        desvio 0.04 frames  transição 1
+OK  frame  144 tick          desvio 0.0 frames  calendário entra
+OK  frame  156 stamp         desvio 0.02 frames  carimbo sexta 18: 13º na conta
+OK  frame  165 click         desvio 0.02 frames  risco no domingo 20
+OK  frame  270 whoosh        desvio 0.04 frames  transição 2
+OK  frame  272 tick          desvio 0.0 frames  barra seg (charts)
+OK  frame  276 tick          desvio 0.0 frames  barra ter (charts)
+OK  frame  280 tick          desvio 0.0 frames  barra qua (charts)
+OK  frame  284 tick          desvio 0.0 frames  barra qui (charts)
+OK  frame  288 tick          desvio 0.0 frames  barra sex (charts)
+OK  frame  292 tick          desvio 0.0 frames  barra sáb (charts)
+OK  frame  296 tick          desvio 0.0 frames  barra dom (charts)
+OK  frame  300 impact  HERÓI desvio -0.03 frames  número principal: R$ 700 de sexta a domingo (exemplo)
+OK  frame  405 whoosh        desvio 0.04 frames  transição 3
+OK  frame  414 pop           desvio -0.01 frames  check 1
+OK  frame  420 pop           desvio -0.01 frames  check 2
+OK  frame  426 pop           desvio -0.01 frames  check 3
+OK  frame  540 whoosh        desvio 0.04 frames  transição 4
+OK  frame  552 receive       desvio -0.0 frames  mensagem do cliente
+OK  frame  561 send          desvio 0.0 frames  resposta enviada
+OK  frame  675 whoosh        desvio 0.04 frames  transição 5
+OK  frame  690 thump         desvio -0.0 frames  cartão custo por venda
+OK  frame  810 whoosh        desvio 0.04 frames  transição para o CTA
+OK  frame  824 key           desvio 0.0 frames  tecla 1 de RAIO-X (type)
+OK  frame  827 key           desvio 0.0 frames  tecla 2 de RAIO-X (type)
+OK  frame  830 key           desvio 0.0 frames  tecla 3 de RAIO-X (type)
+OK  frame  833 key           desvio 0.0 frames  tecla 4 de RAIO-X (type)
+OK  frame  836 key           desvio 0.0 frames  tecla 5 de RAIO-X (type)
+OK  frame  839 key           desvio 0.0 frames  tecla 6 de RAIO-X (type)
+OK  frame  843 stamp   HERÓI desvio 0.02 frames  CTA: Comenta RAIO-X (palavra-chave do CTA)
+RESULTADO: 31/31 sons no frame (tolerância ±1)
