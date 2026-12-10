@@ -98,3 +98,9 @@
 - Pista fora da regra (post não aberto, sem comentário pronto): Google Search Central publicou em 08/12/2026 o aviso da atualização de spam de dezembro, link dado pelo Search Engine Roundtable no mesmo dia; data conferida pelo ID da publicação. Tema de SEO, em inglês. https://www.linkedin.com/feed/update/urn:li:activity:7536006569398779904/
 - Décimo oitavo dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
 - Lista de alvos sem alterações; nenhum nome novo nesta semana.
+
+## 2026-12-10 (quinta)
+- Nenhum post sugerido. Cinco buscas (Meta Ads, Google Ads, mídia paga, tráfego pago, retail media, CAC, atribuição, Natal, varejo e prefixos de ID das publicações de 09 e 10/12) só devolveram posts do LinkedIn de 2021 a meados de 2026 e páginas de perfil. A abertura de 6 páginas e perfis da lista (Meio & Mensagem, E-Commerce Brasil, Google Ads, Mercado & Consumo, Rafael Kiso, Gustavo Esteves) falhou por permissão de leitura não concedida nesta execução. Nada foi completado com post antigo.
+- Pista fora da regra (post não aberto, sem comentário pronto): Justin Jonkman publicou sobre o recurso "Automatic Image Improvements" do Google Merchant Center, link dado pelo Search Engine Roundtable em 09/12/2026; pelo ID, a publicação é de 08/12 por volta das 12h UTC, no limite das 48 horas. Em inglês. https://www.linkedin.com/posts/justin-jonkman-4b448461_googleads-googleshopping-merchantcenter-share-7536037050173526016-3CqB/
+- Décimo nono dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
+- Lista de alvos sem alterações; nenhum nome novo nesta semana.
