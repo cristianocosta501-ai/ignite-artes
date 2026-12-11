@@ -1,5 +1,5 @@
 {
-"fetchedAt": "2026-12-10T08:30:00Z",
+"fetchedAt": "2026-12-11T08:45:00Z",
 "source": "Metricool",
 "profile": "ignit.agency",
 "followers": 64,
@@ -583,8 +583,14 @@
 {
 "d": "2026-12-09",
 "followers": 64,
+"reach": 27,
+"views": 126
+},
+{
+"d": "2026-12-10",
+"followers": 64,
 "reach": 26,
-"views": 124
+"views": 136
 }
 ],
 "posts": [
@@ -1426,8 +1432,8 @@
 "region": "Brasil",
 "title": "Tráfego pago no Natal: o que a Black Friday 2026 ensinou",
 "url": "https://www.instagram.com/reel/Dgp1_6khOTl/",
-"reach": 12,
-"views": 19,
+"reach": 13,
+"views": 20,
 "likes": 7,
 "comments": 0,
 "saves": 4,
@@ -1440,7 +1446,7 @@
 "title": "Negócio nos EUA: o Cyber Monday 2026 bateu recorde de vendas online",
 "url": "https://www.instagram.com/reel/DgqWiRTzgm0/",
 "reach": 16,
-"views": 24,
+"views": 25,
 "likes": 8,
 "comments": 0,
 "saves": 4,
@@ -1452,8 +1458,8 @@
 "region": "Brasil",
 "title": "Seus anúncios no Instagram dormem às 19h?",
 "url": "https://www.instagram.com/reel/DgsSxgPuFqI/",
-"reach": 25,
-"views": 42,
+"reach": 32,
+"views": 53,
 "likes": 9,
 "comments": 0,
 "saves": 3,
@@ -1478,11 +1484,11 @@
 "region": "Austrália",
 "title": "Negócio na Austrália: o Natal é no verão",
 "url": "https://www.instagram.com/reel/Dgvm53xTDJq/",
-"reach": 9,
-"views": 17,
-"likes": 4,
+"reach": 21,
+"views": 42,
+"likes": 7,
 "comments": 0,
-"saves": 3,
+"saves": 4,
 "shares": 0
 },
 {
@@ -1492,7 +1498,7 @@
 "title": "Miami: sua agência precisa cobrar em dólar?",
 "url": "https://www.instagram.com/p/Dgu96DOm-bb/",
 "reach": 13,
-"views": 33,
+"views": 37,
 "likes": 9,
 "comments": 0,
 "saves": 4,
@@ -1504,28 +1510,54 @@
 "region": "Brasil",
 "title": "Meta Ads: o que pode ter ligado sem você saber",
 "url": "https://www.instagram.com/p/Dgu3mhpG-9G/",
-"reach": 11,
-"views": 30,
+"reach": 12,
+"views": 31,
 "likes": 9,
 "comments": 0,
 "saves": 5,
+"shares": 0
+},
+{
+"date": "2026-12-10",
+"type": "Reel",
+"region": "Brasil",
+"title": "Como anunciar na semana do 13º no bolso",
+"url": "https://www.instagram.com/reel/DgxcQNkBSy0/",
+"reach": 9,
+"views": 18,
+"likes": 6,
+"comments": 0,
+"saves": 3,
+"shares": 0
+},
+{
+"date": "2026-12-10",
+"type": "Reel",
+"region": "EUA",
+"title": "Venda em Boston. De qual anúncio veio?",
+"url": "https://www.instagram.com/reel/DgxjARzpQkz/",
+"reach": 9,
+"views": 11,
+"likes": 5,
+"comments": 0,
+"saves": 3,
 "shares": 0
 }
 ],
 "queue": [
 {
-"date": "2026-12-10",
+"date": "2026-12-11",
+"time": "10h",
+"type": "Reel",
+"region": "Portugal e Espanha",
+"title": "Negócio em euro: a sua fatura mudou de preço"
+},
+{
+"date": "2026-12-11",
 "time": "12h",
 "type": "Reel",
 "region": "Brasil",
-"title": "Como anunciar na semana do 13º no bolso"
-},
-{
-"date": "2026-12-10",
-"time": "13h",
-"type": "Reel",
-"region": "EUA",
-"title": "Venda em Boston. De qual anúncio veio?"
+"title": "Anúncios no Google: a busca muda em dezembro"
 }
 ]
 }
