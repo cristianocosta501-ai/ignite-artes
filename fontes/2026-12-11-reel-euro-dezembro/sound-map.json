@@ -1,0 +1,169 @@
+{
+ "peca": "2026-12-11 10h reel Portugal e Espanha euro em dezembro",
+ "fps": 30,
+ "frames": 900,
+ "cues": [
+  {
+   "frame": 33,
+   "type": "riser",
+   "hero": true,
+   "what": "gancho: dolly zoom (vertigo) trava no card € 1 = R$ 6,18"
+  },
+  {
+   "frame": 135,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 1"
+  },
+  {
+   "frame": 137,
+   "type": "tick",
+   "hero": false,
+   "what": "barra 1 (charts)"
+  },
+  {
+   "frame": 143,
+   "type": "tick",
+   "hero": false,
+   "what": "barra 3 (charts)"
+  },
+  {
+   "frame": 149,
+   "type": "tick",
+   "hero": false,
+   "what": "barra 5 (charts)"
+  },
+  {
+   "frame": 155,
+   "type": "tick",
+   "hero": false,
+   "what": "barra 7 (charts)"
+  },
+  {
+   "frame": 161,
+   "type": "tick",
+   "hero": false,
+   "what": "barra 9 (charts)"
+  },
+  {
+   "frame": 168,
+   "type": "impact",
+   "hero": true,
+   "what": "número principal: 4% de diferença em 6 dias"
+  },
+  {
+   "frame": 270,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 2"
+  },
+  {
+   "frame": 282,
+   "type": "thump",
+   "hero": false,
+   "what": "cartão fatura em euro"
+  },
+  {
+   "frame": 405,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 3"
+  },
+  {
+   "frame": 414,
+   "type": "pop",
+   "hero": false,
+   "what": "check 1"
+  },
+  {
+   "frame": 420,
+   "type": "pop",
+   "hero": false,
+   "what": "check 2"
+  },
+  {
+   "frame": 426,
+   "type": "pop",
+   "hero": false,
+   "what": "check 3"
+  },
+  {
+   "frame": 540,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 4"
+  },
+  {
+   "frame": 552,
+   "type": "click",
+   "hero": false,
+   "what": "cartão euro sobe"
+  },
+  {
+   "frame": 561,
+   "type": "click",
+   "hero": false,
+   "what": "cartão euro cai"
+  },
+  {
+   "frame": 675,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 5"
+  },
+  {
+   "frame": 687,
+   "type": "thump",
+   "hero": false,
+   "what": "cartão fusos"
+  },
+  {
+   "frame": 810,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 6"
+  },
+  {
+   "frame": 824,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 1 de CÂMBIO (type)"
+  },
+  {
+   "frame": 827,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 2 de CÂMBIO (type)"
+  },
+  {
+   "frame": 830,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 3 de CÂMBIO (type)"
+  },
+  {
+   "frame": 833,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 4 de CÂMBIO (type)"
+  },
+  {
+   "frame": 836,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 5 de CÂMBIO (type)"
+  },
+  {
+   "frame": 839,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 6 de CÂMBIO (type)"
+  },
+  {
+   "frame": 843,
+   "type": "stamp",
+   "hero": true,
+   "what": "CTA: Comenta CÂMBIO"
+  }
+ ]
+}

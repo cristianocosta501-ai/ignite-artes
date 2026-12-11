@@ -1,0 +1,33 @@
+OK  frame    4 whoosh        desvio 0.04 frames  celular sobe girando (orbit)
+OK  frame   14 impact  HERÓI desvio -0.03 frames  gancho: celular trava com a busca (orbit)
+OK  frame   30 tick          desvio -0.06 frames  etiqueta Atualização de dezembro
+OK  frame  135 whoosh        desvio 0.04 frames  transição 1
+OK  frame  144 tick          desvio 0.0 frames  linha 10 a 24/11
+OK  frame  150 tick          desvio 0.0 frames  linha 24/11
+OK  frame  156 tick          desvio 0.0 frames  linha 08/12
+OK  frame  270 whoosh        desvio 0.04 frames  transição 2
+OK  frame  282 click         desvio 0.0 frames  legenda do gráfico
+OK  frame  305 riser         desvio 0.26 frames  linhas do gráfico terminam
+OK  frame  405 whoosh        desvio 0.04 frames  transição 3
+OK  frame  409 thump         desvio -0.01 frames  papel bate (papercut)
+OK  frame  417 press         desvio 0.01 frames  palavra Orgânico (papercut)
+OK  frame  423 press         desvio 0.01 frames  palavra oscila. (papercut)
+OK  frame  429 press         desvio 0.01 frames  palavra Anúncio (papercut)
+OK  frame  435 press   HERÓI desvio 0.01 frames  palavra segura. (papercut) tese
+OK  frame  540 whoosh        desvio 0.04 frames  transição 4
+OK  frame  549 pop           desvio -0.01 frames  check 1
+OK  frame  555 pop           desvio -0.01 frames  check 2
+OK  frame  561 pop           desvio -0.01 frames  check 3
+OK  frame  675 whoosh        desvio 0.04 frames  transição 5
+OK  frame  684 click         desvio 0.0 frames  barra de busca
+OK  frame  690 tick          desvio 0.0 frames  resultado patrocinado
+OK  frame  696 tick          desvio 0.0 frames  perfil da empresa
+OK  frame  810 whoosh        desvio 0.04 frames  transição 6
+OK  frame  824 key           desvio 0.0 frames  tecla 1 de RAIO-X (type)
+OK  frame  827 key           desvio 0.0 frames  tecla 2 de RAIO-X (type)
+OK  frame  830 key           desvio 0.0 frames  tecla 3 de RAIO-X (type)
+OK  frame  833 key           desvio 0.0 frames  tecla 4 de RAIO-X (type)
+OK  frame  836 key           desvio 0.0 frames  tecla 5 de RAIO-X (type)
+OK  frame  839 key           desvio 0.0 frames  tecla 6 de RAIO-X (type)
+OK  frame  843 stamp   HERÓI desvio 0.02 frames  CTA: Comenta RAIO-X
+RESULTADO: 32/32 sons no frame (tolerância ±1)

@@ -1,0 +1,199 @@
+{
+ "peca": "2026-12-11 12h reel Brasil anúncios no Google e a atualização de dezembro",
+ "fps": 30,
+ "frames": 900,
+ "cues": [
+  {
+   "frame": 4,
+   "type": "whoosh",
+   "hero": false,
+   "what": "celular sobe girando (orbit)"
+  },
+  {
+   "frame": 14,
+   "type": "impact",
+   "hero": true,
+   "what": "gancho: celular trava com a busca (orbit)"
+  },
+  {
+   "frame": 30,
+   "type": "tick",
+   "hero": false,
+   "what": "etiqueta Atualização de dezembro"
+  },
+  {
+   "frame": 135,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 1"
+  },
+  {
+   "frame": 144,
+   "type": "tick",
+   "hero": false,
+   "what": "linha 10 a 24/11"
+  },
+  {
+   "frame": 150,
+   "type": "tick",
+   "hero": false,
+   "what": "linha 24/11"
+  },
+  {
+   "frame": 156,
+   "type": "tick",
+   "hero": false,
+   "what": "linha 08/12"
+  },
+  {
+   "frame": 270,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 2"
+  },
+  {
+   "frame": 282,
+   "type": "click",
+   "hero": false,
+   "what": "legenda do gráfico"
+  },
+  {
+   "frame": 305,
+   "type": "riser",
+   "hero": false,
+   "what": "linhas do gráfico terminam"
+  },
+  {
+   "frame": 405,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 3"
+  },
+  {
+   "frame": 409,
+   "type": "thump",
+   "hero": false,
+   "what": "papel bate (papercut)"
+  },
+  {
+   "frame": 417,
+   "type": "press",
+   "hero": false,
+   "what": "palavra Orgânico (papercut)"
+  },
+  {
+   "frame": 423,
+   "type": "press",
+   "hero": false,
+   "what": "palavra oscila. (papercut)"
+  },
+  {
+   "frame": 429,
+   "type": "press",
+   "hero": false,
+   "what": "palavra Anúncio (papercut)"
+  },
+  {
+   "frame": 435,
+   "type": "press",
+   "hero": true,
+   "what": "palavra segura. (papercut) tese"
+  },
+  {
+   "frame": 540,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 4"
+  },
+  {
+   "frame": 549,
+   "type": "pop",
+   "hero": false,
+   "what": "check 1"
+  },
+  {
+   "frame": 555,
+   "type": "pop",
+   "hero": false,
+   "what": "check 2"
+  },
+  {
+   "frame": 561,
+   "type": "pop",
+   "hero": false,
+   "what": "check 3"
+  },
+  {
+   "frame": 675,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 5"
+  },
+  {
+   "frame": 684,
+   "type": "click",
+   "hero": false,
+   "what": "barra de busca"
+  },
+  {
+   "frame": 690,
+   "type": "tick",
+   "hero": false,
+   "what": "resultado patrocinado"
+  },
+  {
+   "frame": 696,
+   "type": "tick",
+   "hero": false,
+   "what": "perfil da empresa"
+  },
+  {
+   "frame": 810,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 6"
+  },
+  {
+   "frame": 824,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 1 de RAIO-X (type)"
+  },
+  {
+   "frame": 827,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 2 de RAIO-X (type)"
+  },
+  {
+   "frame": 830,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 3 de RAIO-X (type)"
+  },
+  {
+   "frame": 833,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 4 de RAIO-X (type)"
+  },
+  {
+   "frame": 836,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 5 de RAIO-X (type)"
+  },
+  {
+   "frame": 839,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 6 de RAIO-X (type)"
+  },
+  {
+   "frame": 843,
+   "type": "stamp",
+   "hero": true,
+   "what": "CTA: Comenta RAIO-X"
+  }
+ ]
+}

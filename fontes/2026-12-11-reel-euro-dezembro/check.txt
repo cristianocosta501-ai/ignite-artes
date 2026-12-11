@@ -1,0 +1,28 @@
+OK  frame   33 riser   HERÓI desvio 0.26 frames  gancho: dolly zoom (vertigo) trava no card € 1 = R$ 6,18
+OK  frame  135 whoosh        desvio 0.04 frames  transição 1
+OK  frame  137 tick          desvio 0.0 frames  barra 1 (charts)
+OK  frame  143 tick          desvio 0.0 frames  barra 3 (charts)
+OK  frame  149 tick          desvio 0.0 frames  barra 5 (charts)
+OK  frame  155 tick          desvio 0.0 frames  barra 7 (charts)
+OK  frame  161 tick          desvio 0.0 frames  barra 9 (charts)
+OK  frame  168 impact  HERÓI desvio -0.03 frames  número principal: 4% de diferença em 6 dias
+OK  frame  270 whoosh        desvio 0.04 frames  transição 2
+OK  frame  282 thump         desvio -0.0 frames  cartão fatura em euro
+OK  frame  405 whoosh        desvio 0.04 frames  transição 3
+OK  frame  414 pop           desvio -0.01 frames  check 1
+OK  frame  420 pop           desvio -0.01 frames  check 2
+OK  frame  426 pop           desvio -0.01 frames  check 3
+OK  frame  540 whoosh        desvio 0.04 frames  transição 4
+OK  frame  552 click         desvio 0.0 frames  cartão euro sobe
+OK  frame  561 click         desvio 0.0 frames  cartão euro cai
+OK  frame  675 whoosh        desvio 0.04 frames  transição 5
+OK  frame  687 thump         desvio -0.0 frames  cartão fusos
+OK  frame  810 whoosh        desvio 0.04 frames  transição 6
+OK  frame  824 key           desvio 0.0 frames  tecla 1 de CÂMBIO (type)
+OK  frame  827 key           desvio 0.0 frames  tecla 2 de CÂMBIO (type)
+OK  frame  830 key           desvio 0.0 frames  tecla 3 de CÂMBIO (type)
+OK  frame  833 key           desvio 0.0 frames  tecla 4 de CÂMBIO (type)
+OK  frame  836 key           desvio 0.0 frames  tecla 5 de CÂMBIO (type)
+OK  frame  839 key           desvio 0.0 frames  tecla 6 de CÂMBIO (type)
+OK  frame  843 stamp   HERÓI desvio 0.02 frames  CTA: Comenta CÂMBIO
+RESULTADO: 27/27 sons no frame (tolerância ±1)
