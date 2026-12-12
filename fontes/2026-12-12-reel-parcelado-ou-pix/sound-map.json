@@ -1,0 +1,169 @@
+{
+ "peca": "2026-12-12 12h reel Brasil parcelado ou Pix no anúncio de Natal (marketing para pequenas empresas)",
+ "fps": 30,
+ "frames": 900,
+ "cues": [
+  {
+   "frame": 18,
+   "type": "glitch",
+   "hero": true,
+   "what": "gancho: R$ 300 vira 10x de R$ 30 ou Pix (glitch) com \"Marketing para pequenas empresas: como o preço aparece?\""
+  },
+  {
+   "frame": 135,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 1"
+  },
+  {
+   "frame": 144,
+   "type": "impact",
+   "hero": true,
+   "what": "número principal: 44% esperam receber no cartão parcelado"
+  },
+  {
+   "frame": 160,
+   "type": "tick",
+   "hero": false,
+   "what": "barra Pix 28,8%"
+  },
+  {
+   "frame": 164,
+   "type": "tick",
+   "hero": false,
+   "what": "barra crédito à vista 14,4%"
+  },
+  {
+   "frame": 270,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 2"
+  },
+  {
+   "frame": 279,
+   "type": "tick",
+   "hero": false,
+   "what": "cartão Parcelado 31,9%"
+  },
+  {
+   "frame": 285,
+   "type": "click",
+   "hero": false,
+   "what": "cartão Pix 28,4%"
+  },
+  {
+   "frame": 291,
+   "type": "tick",
+   "hero": false,
+   "what": "linha débito"
+  },
+  {
+   "frame": 405,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 3"
+  },
+  {
+   "frame": 414,
+   "type": "receive",
+   "hero": false,
+   "what": "pergunta: dá para parcelar?"
+  },
+  {
+   "frame": 423,
+   "type": "receive",
+   "hero": false,
+   "what": "pergunta: e no Pix?"
+  },
+  {
+   "frame": 540,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 4 e celular entra (phone)"
+  },
+  {
+   "frame": 550,
+   "type": "click",
+   "hero": false,
+   "what": "rótulo 10x de R$ 30 (phone)"
+  },
+  {
+   "frame": 559,
+   "type": "click",
+   "hero": false,
+   "what": "rótulo R$ 285 no Pix (phone)"
+  },
+  {
+   "frame": 568,
+   "type": "click",
+   "hero": false,
+   "what": "rótulo retira na loja (phone)"
+  },
+  {
+   "frame": 675,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 5"
+  },
+  {
+   "frame": 684,
+   "type": "thump",
+   "hero": false,
+   "what": "calendário de dezembro"
+  },
+  {
+   "frame": 690,
+   "type": "pop",
+   "hero": false,
+   "what": "60% pico na 2ª quinzena"
+  },
+  {
+   "frame": 810,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição para o CTA"
+  },
+  {
+   "frame": 824,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 1 de RAIO-X (type)"
+  },
+  {
+   "frame": 827,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 2 de RAIO-X (type)"
+  },
+  {
+   "frame": 830,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 3 de RAIO-X (type)"
+  },
+  {
+   "frame": 833,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 4 de RAIO-X (type)"
+  },
+  {
+   "frame": 836,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 5 de RAIO-X (type)"
+  },
+  {
+   "frame": 839,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 6 de RAIO-X (type)"
+  },
+  {
+   "frame": 843,
+   "type": "stamp",
+   "hero": true,
+   "what": "CTA: Comenta RAIO-X"
+  }
+ ]
+}

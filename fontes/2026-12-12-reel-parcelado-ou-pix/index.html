@@ -1,0 +1,81 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=style.css>
+<style>
+.src{font-size:32px;color:#9a9aa2;font-weight:500;margin-top:26px}.alt .src{color:#fff}
+.tag{align-self:center;margin-top:70px;width:880px;background:#F5F2EC;color:#16130F;border-radius:36px;overflow:hidden;box-shadow:0 30px 90px rgba(0,0,0,.65);text-align:center}
+.tag .top{background:#FA581A;color:#fff;font-size:40px;font-weight:900;letter-spacing:.06em;padding:22px 0}
+.tag .lab{font-size:40px;font-weight:700;color:#55524c;margin-top:30px}
+.tag .num{font-size:120px;font-weight:900;letter-spacing:-.04em;line-height:1.05;color:#D9480F;margin-top:6px;white-space:nowrap}
+.tag .dw{font-size:46px;font-weight:900;padding:6px 0 40px}
+.pb{margin-top:40px}
+.pr{margin-top:34px}.pr .nm{display:flex;justify-content:space-between;font-size:46px;font-weight:700}.pr .nm b{font-weight:900;color:#FF7A45;font-size:56px}
+.pr .tr{height:58px;background:#222228;border-radius:16px;margin-top:12px;overflow:hidden}.pr .tr div{height:100%;width:0;background:#6b3a22;border-radius:16px}.pr.top .tr div{background:#FA581A}
+.vs{display:flex;align-items:center;gap:24px;margin-top:50px}
+.vc{flex:1;background:#1c1c21;border:3px solid #34343a;border-radius:30px;padding:36px 20px;text-align:center}
+.vc em{display:block;font-style:normal;font-size:42px;font-weight:700;color:#cfcfd4}.vc b{display:block;font-size:108px;font-weight:900;letter-spacing:-.03em;line-height:1.05;margin-top:8px}
+.vc.on{background:#FA581A;border-color:#FA581A}.vc.on em{color:#fff}
+.eq{font-size:80px;font-weight:900;color:#FF7A45}
+.db{font-size:42px;font-weight:700;color:#cfcfd4;margin-top:26px}
+.alt .bubble{background:#08080A}.alt .bubble.me{background:#fff;color:#16130F}
+.ph{align-self:center;margin-top:40px;position:relative}
+.phb{width:360px;height:690px;border-radius:52px;background:#050505;border:10px solid #2E2E2E;box-shadow:0 40px 120px rgba(0,0,0,.6);overflow:hidden;position:relative}
+.scr{position:absolute;inset:12px;border-radius:40px;overflow:hidden;background:#141416}
+.feed{position:absolute;left:14px;right:14px;top:0}
+.res{height:150px;margin-bottom:14px;border-radius:20px;background:#232328;padding:20px}
+.res i{display:block;height:14px;border-radius:7px;background:#3d3d44;width:70%}.res i+i{width:45%;margin-top:12px}
+.res.ad{background:#FA581A}.res.ad i{background:#ffd2bd}
+.plab{position:absolute;white-space:nowrap;font-size:48px;font-weight:900;padding:18px 28px;border-radius:18px;background:#F5F2EC;color:#16130F}
+.plab.hot{background:#FA581A;color:#fff}
+.ring{position:absolute;left:50%;top:50%;width:440px;height:440px;margin:-220px 0 0 -220px;border-radius:50%;border:3px solid #FA581A}
+.calg{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:36px}
+.calg div{height:74px;border-radius:14px;background:#1c1c21;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:700;color:#9a9aa2}
+.calg div.q{background:#FA581A;color:#fff}.calg div.e{background:transparent}.calg div.h{background:transparent;color:#9a9aa2;font-size:28px;height:40px}
+.big60{display:flex;align-items:center;gap:28px;margin-top:34px}.big60 b{font-size:150px;font-weight:900;letter-spacing:-.04em;line-height:1;color:#FF7A45}.big60 span{font-size:44px;font-weight:700;line-height:1.15}
+.cur{display:inline-block;width:.5em;height:.9em;background:#fff;vertical-align:-0.08em;margin-left:4px}
+</style>
+<div id=root></div><script src=engine.js></script><script>
+const FEED=Array.from({length:12},(_,i)=>`<div class="res ${i%4===1?'ad':''}"><i></i><i></i></div>`).join('');
+const PAY=[['Cartão parcelado','44%',100],['Pix','28,8%',65],['Crédito à vista','14,4%',33]];
+let CAL=['seg','ter','qua','qui','sex','sáb','dom'].map(d=>`<div class="h txt">${d}</div>`).join('')+'<div class="e"></div>';
+for(let d=1;d<=31;d++)CAL+=`<div class="${d>=16?'q':''}">${d}</div>`;
+init([
+{html:`<h1 data-t>Marketing para pequenas empresas: <span class="hl">como o preço aparece?</span></h1>
+<div class="tag" data-pg><div class="top txt">ANÚNCIO DE NATAL</div><div class="lab txt">no anúncio está escrito</div><div class="num" data-n>R$ 300</div><div class="dw" data-dw>e só</div></div>
+<div class="ex txt">exemplo ilustrativo</div>`,
+ fx(L,el,t){const f=t*30,pg=el.querySelector('[data-pg]'),n=el.querySelector('[data-n]'),dw=el.querySelector('[data-dw]');
+  const after=f>=22;n.textContent=after?'10x de R$ 30':'R$ 300';dw.textContent=after?'ou R$ 285 no Pix':'e só';
+  if(f>=18&&f<26){const k=(f-18)/8,a=Math.sin(k*Math.PI);const j=((Math.floor(f)*7919)%9-4)*8*(.4+a);
+   pg.style.transform=`translateX(${j}px)`;n.style.textShadow=`${18*(.4+a)}px 0 #FF2A2A, ${-18*(.4+a)}px 0 #2A6BFF`;pg.style.clipPath=`inset(${(Math.floor(f)%3)*6}% 0 0 0)`}
+  else{pg.style.transform='none';n.style.textShadow='none';pg.style.clipPath='none'}}},
+{html:`<h2 data-t>Como o lojista <span class="hl">espera receber no Natal:</span></h2>
+<div class="pb">${PAY.map(([n,v,w],i)=>`<div class="pr ${i===0?'top':''}" data-pr><div class="nm"><span class="txt">${n}</span><b class="txt">${v}</b></div><div class="tr"><div data-bw="${w}"></div></div></div>`).join('')}</div>
+<div class="src txt">Fecomércio MG, empresários de Minas Gerais, Natal 2026, via NC News (27/11/2026)</div>`,
+ fx(L,el){const f=L*30,at=[9,25,29];el.querySelectorAll('[data-pr]').forEach((r,i)=>{const p=clamp((f-at[i])/6);r.style.opacity=f>=at[i]?1:0;
+  const b=r.querySelector('[data-bw]');const e=p<1?(1-Math.pow(1-p,3))*(1+.08*Math.sin(p*Math.PI)):1;b.style.width=(+b.dataset.bw*e)+'%';
+  r.style.transform=p<1&&f>=at[i]?`scale(${1.06-.06*eo(p)})`:'none'})}},
+{html:`<h2 data-t>E o cliente <span class="hl">quase empata.</span></h2>
+<div class="vs"><div class="vc on" data-in=".3"><em class="txt">Parcelado</em><b class="txt">31,9%</b></div><div class="eq txt" data-in=".3">≈</div><div class="vc" data-in=".5"><em class="txt">Pix</em><b class="txt">28,4%</b></div></div>
+<div class="db txt" data-in=".7">Débito: 24,5%</div>
+<div class="src txt" data-in=".7">Fecomércio MG, consumidores de Belo Horizonte, via Diário do Comércio (09/12/2026)</div>`},
+{alt:1,html:`<h2 data-t>Sem as duas no anúncio, <span class="hl">vira pergunta.</span></h2>
+<div class="bubble txt" data-in=".3">Dá para parcelar?</div>
+<div class="bubble txt" data-in=".6">E no Pix tem desconto?</div>
+<div class="sub txt" data-in=".8">Cada pergunta é um cliente esperando resposta.</div>
+<div class="ex txt" data-in=".8">conversa ilustrativa</div>`},
+{html:`<h2 data-t>No anúncio, <span class="hl">as duas formas.</span></h2>
+<div class="ph"><div class="ring" data-rg></div><div class="ring" data-rg></div><div class="phb" data-phb><div class="scr"><div class="feed" data-feed>${FEED}${FEED}</div></div></div>
+<div class="plab txt" data-pl style="left:-290px;top:70px">10x de R$ 30</div>
+<div class="plab txt" data-pl style="left:250px;top:300px">R$ 285 no Pix</div>
+<div class="plab hot txt" data-pl style="left:-300px;top:530px">Retira na loja</div></div>
+<div class="ex txt">anúncio ilustrativo</div>`,
+ fx(L,el){const f=L*30,b=el.querySelector('[data-phb]'),e=eo(f/12);b.style.transform=e<1?`translateY(${(1-e)*400}px) rotateY(${8*(1-e)}deg)`:'none';b.style.opacity=e;
+  let off=0;for(let i=0;i<Math.min(f,34);i++)off+=40*(1-i/34);el.querySelector('[data-feed]').style.transform=`translateY(${-(off%1640)}px)`;
+  el.querySelectorAll('[data-rg]').forEach((r,k)=>{const live=clamp((34-f)/8);const tt=((Math.min(f,34)/30+k/2)%1);r.style.transform=`scale(${1+tt*1.6})`;r.style.opacity=(1-tt)*.5*live});
+  const at=[10,19,28];el.querySelectorAll('[data-pl]').forEach((p,i)=>{const s=clamp((f-at[i])/5);const k=s<1?(1-Math.pow(1-s,3))*(1+.15*Math.sin(s*Math.PI)):1;p.style.opacity=s>0?1:0;p.style.transform=s<1?`scale(${k})`:'none'})}},
+{html:`<h2 data-t>O pico vem agora: <span class="hl">2ª quinzena.</span></h2>
+<div class="calg" data-in=".3">${CAL}</div>
+<div class="big60" data-in=".5"><b class="txt">60%</b><span class="txt">dos lojistas de MG esperam o pico de 16 a 31/12</span></div>
+<div class="src txt" data-in=".5">Fecomércio MG, Natal 2026, via NC News (27/11/2026)</div>`},
+{html:`<div class="end">${LOGO}<h2 data-t>Quer o preço certo no seu anúncio de Natal?</h2><div class="pill" data-pill>Comenta <span data-ty></span><i class="cur"></i></div><div class="hand">@ignit.agency</div></div>`,
+ fx(L,el){const p=el.querySelector('[data-pill]'),a=eo((L-.3)/.2);p.style.opacity=a;const W='RAIO-X',keys=[14,17,20,23,26,29];const f=Math.round(L*30);const n=keys.filter(k=>f>=k).length;el.querySelector('[data-ty]').textContent=W.slice(0,n);
+  el.querySelector('.cur').style.display=n<W.length?'inline-block':'none';const s=clamp((L-33/30)/(5/30));p.style.transform=L>=33/30&&s<1?`scale(${1.15-.15*eo(s)})`:'none'}}
+]);</script>

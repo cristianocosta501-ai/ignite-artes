@@ -1,0 +1,28 @@
+OK  frame   18 glitch  HERÓI desvio -0.0 frames  gancho: R$ 300 vira 10x de R$ 30 ou Pix (glitch) com "Marketing para pequenas empresas: como o preço aparece?"
+OK  frame  135 whoosh        desvio 0.04 frames  transição 1
+OK  frame  144 impact  HERÓI desvio -0.03 frames  número principal: 44% esperam receber no cartão parcelado
+OK  frame  160 tick          desvio -0.06 frames  barra Pix 28,8%
+OK  frame  164 tick          desvio -0.01 frames  barra crédito à vista 14,4%
+OK  frame  270 whoosh        desvio 0.04 frames  transição 2
+OK  frame  279 tick          desvio 0.0 frames  cartão Parcelado 31,9%
+OK  frame  285 click         desvio 0.0 frames  cartão Pix 28,4%
+OK  frame  291 tick          desvio 0.0 frames  linha débito
+OK  frame  405 whoosh        desvio 0.04 frames  transição 3
+OK  frame  414 receive       desvio -0.0 frames  pergunta: dá para parcelar?
+OK  frame  423 receive       desvio -0.0 frames  pergunta: e no Pix?
+OK  frame  540 whoosh        desvio 0.04 frames  transição 4 e celular entra (phone)
+OK  frame  550 click         desvio 0.0 frames  rótulo 10x de R$ 30 (phone)
+OK  frame  559 click         desvio 0.0 frames  rótulo R$ 285 no Pix (phone)
+OK  frame  568 click         desvio 0.0 frames  rótulo retira na loja (phone)
+OK  frame  675 whoosh        desvio 0.04 frames  transição 5
+OK  frame  684 thump         desvio -0.0 frames  calendário de dezembro
+OK  frame  690 pop           desvio -0.01 frames  60% pico na 2ª quinzena
+OK  frame  810 whoosh        desvio 0.04 frames  transição para o CTA
+OK  frame  824 key           desvio 0.0 frames  tecla 1 de RAIO-X (type)
+OK  frame  827 key           desvio 0.0 frames  tecla 2 de RAIO-X (type)
+OK  frame  830 key           desvio 0.0 frames  tecla 3 de RAIO-X (type)
+OK  frame  833 key           desvio 0.0 frames  tecla 4 de RAIO-X (type)
+OK  frame  836 key           desvio 0.0 frames  tecla 5 de RAIO-X (type)
+OK  frame  839 key           desvio 0.0 frames  tecla 6 de RAIO-X (type)
+OK  frame  843 stamp   HERÓI desvio 0.02 frames  CTA: Comenta RAIO-X
+RESULTADO: 27/27 sons no frame (tolerância ±1)

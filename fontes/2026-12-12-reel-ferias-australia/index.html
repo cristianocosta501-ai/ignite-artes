@@ -1,0 +1,74 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=style.css>
+<style>
+.src{font-size:32px;color:#9a9aa2;font-weight:500;margin-top:26px}.alt .src{color:#fff}
+.ph{align-self:center;margin-top:60px;position:relative;perspective:1600px}
+.phb{width:380px;height:720px;border-radius:52px;background:#050505;border:10px solid #2E2E2E;box-shadow:0 40px 120px rgba(0,0,0,.6);overflow:hidden;position:relative}
+.scr{position:absolute;inset:12px;border-radius:40px;overflow:hidden;background:#141416}
+.feed{position:absolute;left:16px;right:16px;top:0}
+.res{height:150px;margin-bottom:16px;border-radius:20px;background:#232328;padding:20px}
+.res i{display:block;height:14px;border-radius:7px;background:#3d3d44;width:70%}.res i+i{width:45%;margin-top:12px}
+.res.ad{background:#FA581A}.res.ad i{background:#ffd2bd}
+.lab{position:absolute;left:50%;top:-36px;transform:translateX(-50%);background:#FA581A;color:#fff;font-size:40px;font-weight:900;padding:14px 30px;border-radius:99px;white-space:nowrap}
+.win{margin-top:34px;height:690px;overflow:hidden;position:relative;border-radius:24px}
+.cg{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;transform-origin:50% 50%}
+.cg div{height:70px;border-radius:12px;background:#1c1c21;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:700;color:#9a9aa2;white-space:nowrap}
+.cg div.h{background:transparent;height:34px;font-size:26px}
+.cg div.f{background:#FA581A;color:#fff}.cg div.n{background:#7a3a1c;color:#fff}.cg div.m{font-weight:900;color:#fff}
+.cg div.fo{outline:5px solid #fff;outline-offset:-5px}
+.lg{display:flex;gap:16px;margin-top:20px;flex-wrap:wrap}.lg span{font-size:32px;font-weight:700;padding:10px 22px;border-radius:99px}
+.lg .a{background:#FA581A}.lg .b{background:#7a3a1c}
+.tl2 .r{display:flex;gap:26px;align-items:flex-start;margin-top:40px}
+.tl2 b{flex:none;width:300px;white-space:nowrap;font-size:46px;font-weight:900;color:#FF7A45}.tl2 span{font-size:46px;font-weight:700;line-height:1.15}
+.pr{margin-top:34px}.pr .nm{display:flex;justify-content:space-between;font-size:44px;font-weight:700}.pr .nm b{font-weight:900;color:#FF7A45;font-size:54px}
+.pr .tr{height:58px;background:#222228;border-radius:16px;margin-top:12px;overflow:hidden}.pr .tr div{height:100%;width:0;background:#FA581A;border-radius:16px}
+.tot{margin-top:34px;font-size:46px;font-weight:700}.tot b{color:#FF7A45;font-weight:900}
+.alt .chk u{background:#08080A}
+.cur{display:inline-block;width:.5em;height:.9em;background:#fff;vertical-align:-0.08em;margin-left:4px}
+</style>
+<div id=root></div><script src=engine.js></script><script>
+const FEED=Array.from({length:14},(_,i)=>`<div class="res ${i%4===0?'ad':''}"><i></i><i></i></div>`).join('');
+// semanas de seg 14/12/2026 a dom 07/02/2027
+let CG=['seg','ter','qua','qui','sex','sáb','dom'].map(d=>`<div class="h">${d}</div>`).join('');
+{const d0=new Date(Date.UTC(2026,11,14));for(let i=0;i<56;i++){const d=new Date(d0.getTime()+i*864e5);const dd=d.getUTCDate(),mm=d.getUTCMonth();
+ const k=Date.UTC(d.getUTCFullYear(),mm,dd);const A=Date.UTC(2026,11,18),B=Date.UTC(2027,0,27),C=Date.UTC(2027,1,2);
+ const cls=(k>=A&&k<=B?'f':k>B&&k<=C?'n':'')+(k===A?' fo':'')+(dd===1?' m':'');const lab=dd===1?(mm===0?'1 jan':'1 fev'):dd;
+ CG+=`<div class="${cls}" ${k===A?'data-fo':''}>${lab}</div>`}}
+const PH=[['18/12 a 3/1','A$ 1.200',100],['4/1 a 24/1','A$ 800',67],['25/1 a 3/2','A$ 1.000',83]];
+init([
+{html:`<h1 data-t>Negócio na Austrália: <span class="hl">o cliente sai de férias.</span></h1>
+<div class="ph"><div class="phb" data-phb><div class="scr"><div class="feed" data-feed>${FEED}${FEED}</div></div></div><div class="lab txt" data-lab>Férias de verão</div></div>`,
+ fx(L,el,t){const f=t*30,r=eo(f/14),b=el.querySelector('[data-phb]');
+  const y=(1-r)*1100,ry=-38*(1-eo(f/14)),rz=-8*(1-eo(f/14));const sh=f>=14&&f<21?((f%2?1:-1)*6*(1-(f-14)/7)):0;
+  b.style.transform=f<21?`translate(${sh}px,${y}px) rotateY(${ry}deg) rotateZ(${rz}deg)`:'none';
+  let off=0;for(let i=0;i<Math.min(f,26);i++)off+=70*(1-i/26);el.querySelector('[data-feed]').style.transform=`translateY(${-(off%2600)}px)`;
+  const sp=clamp(26-f,0,26)/26*6;el.querySelector('[data-feed]').style.filter=sp>.2?`blur(${sp}px)`:'none';
+  const lb=el.querySelector('[data-lab]'),q=clamp((f-30)/3);lb.style.opacity=q>0?1:0;lb.style.transform=`translateX(-50%) scale(${q<1?1.3-.3*eo(q):1})`}},
+{html:`<h2 data-t>Seis a sete semanas <span class="hl">sem aula.</span></h2>
+<div class="win"><div class="cg" data-cg>${CG}</div></div>
+<div class="lg"><span class="a txt">NSW e Victoria sem aula</span><span class="b txt">só NSW</span></div>
+<div class="src txt">Sem aula: NSW (leste) de 18/12 a 2/2, Victoria de 19/12 a 27/1. Fontes: NSW Department of Education e Governo de Victoria (calendários 2026 e 2027)</div>`,
+ fx(L,el){const f=L*30,g=el.querySelector('[data-cg]'),fo=el.querySelector('[data-fo]');const t=eio(f/36);
+  const cx=fo.offsetLeft+fo.offsetWidth/2,cy=fo.offsetTop+fo.offsetHeight/2,gw=g.offsetWidth,gh=g.offsetHeight;
+  const s=3.2+(1-3.2)*t;g.style.transform=t<1?`scale(${s}) translate(${(gw/2-cx)*(1-t)}px,${(gh/2-cy)*(1-t)+(690-gh)/2*(1-t)}px)`:'none'}},
+{html:`<h2 data-t>A procura muda <span class="hl">em três fases.</span></h2>
+<div class="tl2"><div class="r" data-in=".3"><b class="txt">18/12 a 3/1</b><span class="txt">Presente, festa e viagem</span></div>
+<div class="r" data-in=".5"><b class="txt">4/1 a 24/1</b><span class="txt">Férias: lazer e serviço em casa</span></div>
+<div class="r" data-in=".7"><b class="txt">25/1 a 3/2</b><span class="txt">Volta às aulas e à rotina</span></div></div>
+<div class="ex txt" data-in=".7">fases ilustrativas</div>`},
+{alt:1,html:`<h2 data-t>Um anúncio <span class="hl">por fase.</span></h2>
+<div class="chk" data-in=".3"><u>✓</u><span class="txt">Férias: oferta no ar até 27/1</span></div>
+<div class="chk" data-in=".5"><u>✓</u><span class="txt">Volta às aulas: anúncio pronto antes de 28/1</span></div>
+<div class="chk" data-in=".7"><u>✓</u><span class="txt">Lead respondido mesmo nas férias</span></div>`},
+{html:`<h2 data-t>Verba em A$ <span class="hl">por fase:</span></h2>
+<div>${PH.map(([n,v,w])=>`<div class="pr" data-pr><div class="nm"><span class="txt">${n}</span><b class="txt">${v}</b></div><div class="tr"><div data-bw="${w}"></div></div></div>`).join('')}</div>
+<div class="tot txt">Total: <b>A$ 3.000</b> no verão</div>
+<div class="ex txt">exemplo ilustrativo</div>`,
+ fx(L,el){const f=L*30,at=[9,15,21];el.querySelectorAll('[data-pr]').forEach((r,i)=>{const p=clamp((f-at[i])/6);r.style.opacity=f>=at[i]?1:0;
+  const b=r.querySelector('[data-bw]');const e=p<1?(1-Math.pow(1-p,3))*(1+.08*Math.sin(p*Math.PI)):1;b.style.width=(+b.dataset.bw*e)+'%'})}},
+{html:`<h2 data-t>19h em São Paulo, <span class="hl">9h em Sydney.</span></h2>
+<div class="grid2" data-in=".3">${clockHTML(19,'São Paulo','19h')}${clockHTML(9,'Sydney e Melbourne','9h do dia seguinte')}</div>
+<div class="sub txt" data-in=".5">Mesmo nas férias, o lead é respondido no horário de lá.</div>`},
+{html:`<div class="end">${LOGO}<h2 data-t>Quer o verão planejado na sua conta?</h2><div class="pill" data-pill>Comenta <span data-ty></span><i class="cur"></i></div><div class="hand">@ignit.agency</div></div>`,
+ fx(L,el){const p=el.querySelector('[data-pill]'),a=eo((L-.3)/.2);p.style.opacity=a;const W='RAIO-X',keys=[14,17,20,23,26,29];const f=Math.round(L*30);const n=keys.filter(k=>f>=k).length;el.querySelector('[data-ty]').textContent=W.slice(0,n);
+  el.querySelector('.cur').style.display=n<W.length?'inline-block':'none';const s=clamp((L-33/30)/(5/30));p.style.transform=L>=33/30&&s<1?`scale(${1.15-.15*eo(s)})`:'none'}}
+]);</script>
