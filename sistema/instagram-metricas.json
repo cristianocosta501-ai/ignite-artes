@@ -1,1563 +1,1595 @@
 {
-"fetchedAt": "2026-12-11T08:45:00Z",
-"source": "Metricool",
-"profile": "ignit.agency",
-"followers": 64,
-"daily": [
-{
-"d": "2026-09-04",
-"followers": 54,
-"reach": 0,
-"views": 4
-},
-{
-"d": "2026-09-05",
-"followers": 56,
-"reach": 1,
-"views": 1
-},
-{
-"d": "2026-09-06",
-"followers": 56,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-07",
-"followers": 56,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-08",
-"followers": 56,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-09",
-"followers": 56,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-10",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-11",
-"followers": 55,
-"reach": 0,
-"views": 1
-},
-{
-"d": "2026-09-12",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-13",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-14",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-15",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-16",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-17",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-18",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-19",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-20",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-21",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-22",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-23",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-24",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-25",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-26",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-27",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-28",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-29",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-09-30",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-10-01",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-10-02",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-10-03",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-10-04",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-10-05",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-10-06",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-10-07",
-"followers": 55,
-"reach": 12,
-"views": 19
-},
-{
-"d": "2026-10-08",
-"followers": 55,
-"reach": 2,
-"views": 2
-},
-{
-"d": "2026-10-09",
-"followers": 55,
-"reach": 8,
-"views": 20
-},
-{
-"d": "2026-10-10",
-"followers": 55,
-"reach": 2,
-"views": 9
-},
-{
-"d": "2026-10-11",
-"followers": 55,
-"reach": 2,
-"views": 4
-},
-{
-"d": "2026-10-12",
-"followers": 55,
-"reach": 7,
-"views": 11
-},
-{
-"d": "2026-10-13",
-"followers": 55,
-"reach": 3,
-"views": 7
-},
-{
-"d": "2026-10-14",
-"followers": 55,
-"reach": 8,
-"views": 24
-},
-{
-"d": "2026-10-15",
-"followers": 55,
-"reach": 5,
-"views": 9
-},
-{
-"d": "2026-10-16",
-"followers": 55,
-"reach": 9,
-"views": 13
-},
-{
-"d": "2026-10-17",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-10-18",
-"followers": 55,
-"reach": 1,
-"views": 4
-},
-{
-"d": "2026-10-19",
-"followers": 55,
-"reach": 102,
-"views": 169
-},
-{
-"d": "2026-10-20",
-"followers": 55,
-"reach": 10,
-"views": 25
-},
-{
-"d": "2026-10-21",
-"followers": 55,
-"reach": 8,
-"views": 17
-},
-{
-"d": "2026-10-22",
-"followers": 55,
-"reach": 1,
-"views": 2
-},
-{
-"d": "2026-10-23",
-"followers": 55,
-"reach": 9,
-"views": 35
-},
-{
-"d": "2026-10-24",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-10-25",
-"followers": 55,
-"reach": 1,
-"views": 1
-},
-{
-"d": "2026-10-26",
-"followers": 55,
-"reach": 10,
-"views": 20
-},
-{
-"d": "2026-10-27",
-"followers": 55,
-"reach": 2,
-"views": 3
-},
-{
-"d": "2026-10-28",
-"followers": 55,
-"reach": 9,
-"views": 29
-},
-{
-"d": "2026-10-29",
-"followers": 55,
-"reach": 5,
-"views": 9
-},
-{
-"d": "2026-10-30",
-"followers": 55,
-"reach": 1,
-"views": 4
-},
-{
-"d": "2026-10-31",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-11-01",
-"followers": 55,
-"reach": 0,
-"views": 0
-},
-{
-"d": "2026-11-02",
-"followers": 55,
-"reach": 2,
-"views": 3
-},
-{
-"d": "2026-11-03",
-"followers": 55,
-"reach": 1,
-"views": 1
-},
-{
-"d": "2026-11-04",
-"followers": 55,
-"reach": 0,
-"views": 1
-},
-{
-"d": "2026-11-05",
-"followers": 55,
-"reach": 1,
-"views": 2
-},
-{
-"d": "2026-11-06",
-"followers": 56,
-"reach": 22,
-"views": 92
-},
-{
-"d": "2026-11-07",
-"followers": 56,
-"reach": 20,
-"views": 64
-},
-{
-"d": "2026-11-08",
-"followers": 56,
-"reach": 47,
-"views": 174
-},
-{
-"d": "2026-11-09",
-"followers": 56,
-"reach": 93,
-"views": 249
-},
-{
-"d": "2026-11-10",
-"followers": 55,
-"reach": 28,
-"views": 82
-},
-{
-"d": "2026-11-11",
-"followers": 55,
-"reach": 100,
-"views": 194
-},
-{
-"d": "2026-11-12",
-"followers": 55,
-"reach": 61,
-"views": 239
-},
-{
-"d": "2026-11-13",
-"followers": 55,
-"reach": 17,
-"views": 106
-},
-{
-"d": "2026-11-14",
-"followers": 56,
-"reach": 19,
-"views": 206
-},
-{
-"d": "2026-11-15",
-"followers": 56,
-"reach": 7,
-"views": 45
-},
-{
-"d": "2026-11-16",
-"followers": 57,
-"reach": 89,
-"views": 229
-},
-{
-"d": "2026-11-17",
-"followers": 58,
-"reach": 37,
-"views": 85
-},
-{
-"d": "2026-11-18",
-"followers": 58,
-"reach": 18,
-"views": 63
-},
-{
-"d": "2026-11-19",
-"followers": 58,
-"reach": 1,
-"views": 4
-},
-{
-"d": "2026-11-20",
-"followers": 58,
-"reach": 1,
-"views": 4
-},
-{
-"d": "2026-11-21",
-"followers": 58,
-"reach": 2,
-"views": 5
-},
-{
-"d": "2026-11-22",
-"followers": 58,
-"reach": 2,
-"views": 7
-},
-{
-"d": "2026-11-23",
-"followers": 58,
-"reach": 82,
-"views": 182
-},
-{
-"d": "2026-11-24",
-"followers": 58,
-"reach": 77,
-"views": 118
-},
-{
-"d": "2026-11-25",
-"followers": 58,
-"reach": 10,
-"views": 40
-},
-{
-"d": "2026-11-26",
-"followers": 59,
-"reach": 41,
-"views": 218
-},
-{
-"d": "2026-11-27",
-"followers": 59,
-"reach": 58,
-"views": 121
-},
-{
-"d": "2026-11-28",
-"followers": 59,
-"reach": 75,
-"views": 323
-},
-{
-"d": "2026-11-29",
-"followers": 59,
-"reach": 86,
-"views": 298
-},
-{
-"d": "2026-11-30",
-"followers": 61,
-"reach": 86,
-"views": 216
-},
-{
-"d": "2026-12-01",
-"followers": 62,
-"reach": 54,
-"views": 160
-},
-{
-"d": "2026-12-02",
-"followers": 62,
-"reach": 20,
-"views": 96
-},
-{
-"d": "2026-12-03",
-"followers": 62,
-"reach": 34,
-"views": 147
-},
-{
-"d": "2026-12-04",
-"followers": 63,
-"reach": 14,
-"views": 136
-},
-{
-"d": "2026-12-05",
-"followers": 63,
-"reach": 13,
-"views": 87
-},
-{
-"d": "2026-12-06",
-"followers": 63,
-"reach": 13,
-"views": 65
-},
-{
-"d": "2026-12-07",
-"followers": 63,
-"reach": 19,
-"views": 100
-},
-{
-"d": "2026-12-08",
-"followers": 63,
-"reach": 11,
-"views": 50
-},
-{
-"d": "2026-12-09",
-"followers": 64,
-"reach": 27,
-"views": 126
-},
-{
-"d": "2026-12-10",
-"followers": 64,
-"reach": 26,
-"views": 136
-}
-],
-"posts": [
-{
-"date": "2026-10-28",
-"type": "Carrossel",
-"region": "EUA",
-"title": "ROAS bonito no painel e caixa vazio no banco?",
-"url": "https://www.instagram.com/p/DfCfVv1ieED/",
-"reach": 21,
-"views": 57,
-"likes": 9,
-"comments": 2,
-"saves": 2,
-"shares": 0
-},
-{
-"date": "2026-11-06",
-"type": "Reel",
-"region": "Geral",
-"title": "Mil cliques parecem muito. Até você perguntar quantos viraram venda",
-"url": "https://www.instagram.com/reel/DfahzCblR9Z/",
-"reach": 19,
-"views": 29,
-"likes": 9,
-"comments": 0,
-"saves": 6,
-"shares": 0
-},
-{
-"date": "2026-11-06",
-"type": "Reel",
-"region": "Geral",
-"title": "Agência no Brasil e você em outro fuso",
-"url": "https://www.instagram.com/reel/DfZrJAsDxq4/",
-"reach": 30,
-"views": 67,
-"likes": 12,
-"comments": 0,
-"saves": 5,
-"shares": 0
-},
-{
-"date": "2026-11-07",
-"type": "Reel",
-"region": "EUA",
-"title": "Agência nos EUA ou no Brasil: compare em dólar",
-"url": "https://www.instagram.com/reel/DfdGl6_Atmt/",
-"reach": 52,
-"views": 84,
-"likes": 8,
-"comments": 0,
-"saves": 5,
-"shares": 1
-},
-{
-"date": "2026-11-07",
-"type": "Reel",
-"region": "Geral",
-"title": "Por dentro de um painel de mídia (dados fictícios)",
-"url": "https://www.instagram.com/reel/DfcPrE0CiuC/",
-"reach": 27,
-"views": 58,
-"likes": 12,
-"comments": 0,
-"saves": 7,
-"shares": 0
-},
-{
-"date": "2026-11-08",
-"type": "Reel",
-"region": "Austrália",
-"title": "Sydney e Melbourne: quando separar a campanha",
-"url": "https://www.instagram.com/reel/DffyOowAn1G/",
-"reach": 23,
-"views": 47,
-"likes": 7,
-"comments": 0,
-"saves": 3,
-"shares": 0
-},
-{
-"date": "2026-11-08",
-"type": "Reel",
-"region": "Portugal e Espanha",
-"title": "Portugal e Espanha não são um mercado",
-"url": "https://www.instagram.com/reel/Dfe0gEnmeaT/",
-"reach": 22,
-"views": 41,
-"likes": 9,
-"comments": 0,
-"saves": 6,
-"shares": 0
-},
-{
-"date": "2026-11-09",
-"type": "Reel",
-"region": "EUA",
-"title": "Quanto custa marketing em Miami e Orlando",
-"url": "https://www.instagram.com/reel/DfiQLWZCdFb/",
-"reach": 22,
-"views": 49,
-"likes": 11,
-"comments": 0,
-"saves": 5,
-"shares": 0
-},
-{
-"date": "2026-11-09",
-"type": "Reel",
-"region": "Brasil",
-"title": "Lead sem resposta no WhatsApp: como medir",
-"url": "https://www.instagram.com/reel/DfhnVhmDYIu/",
-"reach": 102,
-"views": 124,
-"likes": 13,
-"comments": 7,
-"saves": 5,
-"shares": 1
-},
-{
-"date": "2026-11-10",
-"type": "Reel",
-"region": "Austrália",
-"title": "Câmbio da semana: dólar australiano",
-"url": "https://www.instagram.com/reel/Dfk71EaOdYW/",
-"reach": 18,
-"views": 31,
-"likes": 7,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-11-10",
-"type": "Reel",
-"region": "Portugal e Espanha",
-"title": "Câmbio da semana: euro",
-"url": "https://www.instagram.com/reel/Dfj-NAfqYt5/",
-"reach": 17,
-"views": 36,
-"likes": 8,
-"comments": 1,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-11-11",
-"type": "Reel",
-"region": "Brasil",
-"title": "Se esse vídeo apareceu pra você, não foi coincidência",
-"url": "https://www.instagram.com/reel/DfngkykxpCn/",
-"reach": 17,
-"views": 40,
-"likes": 11,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-11-11",
-"type": "Carrossel",
-"region": "Brasil",
-"title": "Escalar verba sem queimar dinheiro: 6 checagens",
-"url": "https://www.instagram.com/p/Dfm4OVwCNLx/",
-"reach": 21,
-"views": 61,
-"likes": 13,
-"comments": 0,
-"saves": 5,
-"shares": 0
-},
-{
-"date": "2026-11-11",
-"type": "Carrossel",
-"region": "Geral",
-"title": "5 perguntas antes de contratar agência no Brasil",
-"url": "https://www.instagram.com/p/DfmjSCzDVjj/",
-"reach": 133,
-"views": 187,
-"likes": 13,
-"comments": 1,
-"saves": 6,
-"shares": 1
-},
-{
-"date": "2026-11-12",
-"type": "Reel",
-"region": "EUA",
-"title": "Agência nos EUA x time no Brasil: custo por venda",
-"url": "https://www.instagram.com/reel/DfqFeWmBx7R/",
-"reach": 18,
-"views": 30,
-"likes": 10,
-"comments": 1,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-11-12",
-"type": "Reel",
-"region": "Brasil",
-"title": "Três frases que todo dono de negócio já disse",
-"url": "https://www.instagram.com/reel/DfpHxPrSHio/",
-"reach": 42,
-"views": 71,
-"likes": 13,
-"comments": 1,
-"saves": 5,
-"shares": 1
-},
-{
-"date": "2026-11-12",
-"type": "Carrossel",
-"region": "Brasil",
-"title": "Pixel e API de Conversões: venda contada duas vezes",
-"url": "https://www.instagram.com/p/Dfpc3zdDYj2/",
-"reach": 18,
-"views": 51,
-"likes": 10,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-11-13",
-"type": "Reel",
-"region": "Portugal e Espanha",
-"title": "Agência local em Portugal e Espanha x time no Brasil",
-"url": "https://www.instagram.com/reel/DfsqNveBT6U/",
-"reach": 21,
-"views": 44,
-"likes": 8,
-"comments": 0,
-"saves": 3,
-"shares": 0
-},
-{
-"date": "2026-11-13",
-"type": "Reel",
-"region": "Brasil",
-"title": "O algoritmo mudou? O que está no seu controle",
-"url": "https://www.instagram.com/reel/DfrsoDloVnB/",
-"reach": 21,
-"views": 37,
-"likes": 13,
-"comments": 2,
-"saves": 5,
-"shares": 0
-},
-{
-"date": "2026-11-13",
-"type": "Carrossel",
-"region": "Brasil",
-"title": "Branding para baixar o custo por lead",
-"url": "https://www.instagram.com/p/DfsBlOrCFCz/",
-"reach": 22,
-"views": 67,
-"likes": 11,
-"comments": 0,
-"saves": 5,
-"shares": 0
-},
-{
-"date": "2026-11-14",
-"type": "Reel",
-"region": "Austrália",
-"title": "Agência local na Austrália x time no Brasil",
-"url": "https://www.instagram.com/reel/DfvO4K5JR5a/",
-"reach": 19,
-"views": 26,
-"likes": 12,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-11-14",
-"type": "Reel",
-"region": "EUA",
-"title": "Agência nos EUA: mesmo padrão, 4 a 5x menos",
-"url": "https://www.instagram.com/reel/DfuRMj0oKH-/",
-"reach": 20,
-"views": 48,
-"likes": 11,
-"comments": 1,
-"saves": 5,
-"shares": 0
-},
-{
-"date": "2026-11-14",
-"type": "Carrossel",
-"region": "Geral",
-"title": "Auditoria de conta de anúncios: o RAIO-X",
-"url": "https://www.instagram.com/p/DfumTz4itYq/",
-"reach": 22,
-"views": 67,
-"likes": 10,
-"comments": 0,
-"saves": 5,
-"shares": 0
-},
-{
-"date": "2026-11-16",
-"type": "Reel",
-"region": "Geral",
-"title": "Posso ver seu trabalho? Claro.",
-"url": "https://www.instagram.com/reel/Df0Yc3ZoXme/",
-"reach": 40,
-"views": 73,
-"likes": 12,
-"comments": 0,
-"saves": 7,
-"shares": 1
-},
-{
-"date": "2026-11-16",
-"type": "Reel",
-"region": "Geral",
-"title": "Você cuida do negócio em Orlando, Lisboa ou Sydney",
-"url": "https://www.instagram.com/reel/Dfza108sBiY/",
-"reach": 107,
-"views": 168,
-"likes": 11,
-"comments": 1,
-"saves": 6,
-"shares": 3
-},
-{
-"date": "2026-11-16",
-"type": "Carrossel",
-"region": "EUA",
-"title": "Anúncios para brasileiros nos EUA ou para o público americano?",
-"url": "https://www.instagram.com/p/DfzvrauiLtw/",
-"reach": 21,
-"views": 44,
-"likes": 14,
-"comments": 0,
-"saves": 6,
-"shares": 0
-},
-{
-"date": "2026-11-18",
-"type": "Reel",
-"region": "EUA",
-"title": "Câmbio da semana: o dólar e a sua fatura",
-"url": "https://www.instagram.com/reel/Df5bRSTxwSE/",
-"reach": 21,
-"views": 37,
-"likes": 13,
-"comments": 0,
-"saves": 7,
-"shares": 0
-},
-{
-"date": "2026-11-18",
-"type": "Reel",
-"region": "Brasil",
-"title": "Custo por venda: a conta em 3 passos",
-"url": "https://www.instagram.com/reel/Df4y3FuAXE-/",
-"reach": 19,
-"views": 30,
-"likes": 12,
-"comments": 0,
-"saves": 7,
-"shares": 0
-},
-{
-"date": "2026-11-23",
-"type": "Reel",
-"region": "Brasil",
-"title": "Por que meu anúncio parou de vender do nada?",
-"url": "https://www.instagram.com/reel/DgGaY9mBsCU/",
-"reach": 144,
-"views": 214,
-"likes": 14,
-"comments": 0,
-"saves": 6,
-"shares": 3
-},
-{
-"date": "2026-11-23",
-"type": "Reel",
-"region": "Brasil",
-"title": "Tráfego pago por dentro: um dia de operação",
-"url": "https://www.instagram.com/reel/DgFqxNipN7p/",
-"reach": 27,
-"views": 52,
-"likes": 13,
-"comments": 0,
-"saves": 7,
-"shares": 0
-},
-{
-"date": "2026-11-25",
-"type": "Reel",
-"region": "Portugal e Espanha",
-"title": "Atendimento em português no contrato (Portugal e Espanha)",
-"url": "https://www.instagram.com/reel/DgLI06GIGPE/",
-"reach": 20,
-"views": 39,
-"likes": 10,
-"comments": 1,
-"saves": 5,
-"shares": 0
-},
-{
-"date": "2026-11-25",
-"type": "Carrossel",
-"region": "Brasil",
-"title": "Time de marketing interno ou agência: a conta em reais",
-"url": "https://www.instagram.com/p/DgLdOfQFSUG/",
-"reach": 17,
-"views": 51,
-"likes": 12,
-"comments": 0,
-"saves": 6,
-"shares": 0
-},
-{
-"date": "2026-11-26",
-"type": "Reel",
-"region": "Brasil",
-"title": "Por que o painel mostra venda que o caixa não vê",
-"url": "https://www.instagram.com/reel/DgNLEekB8hK/",
-"reach": 45,
-"views": 86,
-"likes": 11,
-"comments": 0,
-"saves": 5,
-"shares": 1
-},
-{
-"date": "2026-11-26",
-"type": "Post",
-"region": "Brasil",
-"title": "Por que mais verba piorou o resultado",
-"url": "https://www.instagram.com/p/DgOIjDECnAx/",
-"reach": 19,
-"views": 47,
-"likes": 10,
-"comments": 0,
-"saves": 6,
-"shares": 0
-},
-{
-"date": "2026-11-26",
-"type": "Carrossel",
-"region": "Brasil",
-"title": "Desconto não conserta anúncio ruim",
-"url": "https://www.instagram.com/p/DgNgCS5ijV4/",
-"reach": 17,
-"views": 55,
-"likes": 10,
-"comments": 1,
-"saves": 5,
-"shares": 0
-},
-{
-"date": "2026-11-27",
-"type": "Reel",
-"region": "Brasil",
-"title": "Por que o custo por clique sobe na Black Friday",
-"url": "https://www.instagram.com/reel/DgPv-p2hV3a/",
-"reach": 63,
-"views": 94,
-"likes": 12,
-"comments": 0,
-"saves": 6,
-"shares": 1
-},
-{
-"date": "2026-11-27",
-"type": "Post",
-"region": "Brasil",
-"title": "Relatório bonito não é resultado",
-"url": "https://www.instagram.com/p/DgQta0giJ-y/",
-"reach": 19,
-"views": 39,
-"likes": 12,
-"comments": 2,
-"saves": 7,
-"shares": 0
-},
-{
-"date": "2026-11-27",
-"type": "Carrossel",
-"region": "Brasil",
-"title": "Relatório de tráfego pago: o que o painel precisa mostrar primeiro",
-"url": "https://www.instagram.com/p/DgQEwHfiNuv/",
-"reach": 16,
-"views": 51,
-"likes": 11,
-"comments": 0,
-"saves": 6,
-"shares": 0
-},
-{
-"date": "2026-11-28",
-"type": "Reel",
-"region": "Brasil",
-"title": "O que olhar antes de aumentar a verba de anúncio",
-"url": "https://www.instagram.com/reel/DgSUiNUBrCs/",
-"reach": 81,
-"views": 115,
-"likes": 11,
-"comments": 0,
-"saves": 8,
-"shares": 1
-},
-{
-"date": "2026-11-28",
-"type": "Post",
-"region": "Brasil",
-"title": "Trocar de agência não conserta rastreio",
-"url": "https://www.instagram.com/p/DgTSJZMipKY/",
-"reach": 18,
-"views": 47,
-"likes": 13,
-"comments": 0,
-"saves": 7,
-"shares": 0
-},
-{
-"date": "2026-11-28",
-"type": "Carrossel",
-"region": "Brasil",
-"title": "Perguntas para fazer a quem cuida dos seus anúncios",
-"url": "https://www.instagram.com/p/DgSpMOtCFeM/",
-"reach": 18,
-"views": 63,
-"likes": 13,
-"comments": 0,
-"saves": 7,
-"shares": 0
-},
-{
-"date": "2026-11-29",
-"type": "Reel",
-"region": "Brasil",
-"title": "Por que o anúncio mais curtido vendeu menos",
-"url": "https://www.instagram.com/reel/DgU5OnGivBK/",
-"reach": 15,
-"views": 40,
-"likes": 11,
-"comments": 0,
-"saves": 6,
-"shares": 0
-},
-{
-"date": "2026-11-29",
-"type": "Post",
-"region": "Brasil",
-"title": "Quem vende no fim de ano começou a anunciar em outubro",
-"url": "https://www.instagram.com/p/DgV231XiMCR/",
-"reach": 21,
-"views": 50,
-"likes": 10,
-"comments": 0,
-"saves": 6,
-"shares": 0
-},
-{
-"date": "2026-11-29",
-"type": "Post",
-"region": "Brasil",
-"title": "Como ler o resultado da Black Friday",
-"url": "https://www.instagram.com/p/DgVN9_-Dc2M/",
-"reach": 18,
-"views": 48,
-"likes": 10,
-"comments": 0,
-"saves": 7,
-"shares": 0
-},
-{
-"date": "2026-11-30",
-"type": "Reel",
-"region": "Brasil",
-"title": "Por que o cliente clica no anúncio e não chama no WhatsApp",
-"url": "https://www.instagram.com/reel/DgXeaz3zwJg/",
-"reach": 13,
-"views": 25,
-"likes": 10,
-"comments": 1,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-11-30",
-"type": "Post",
-"region": "Brasil",
-"title": "Por que o anúncio com mais curtida não é o que mais vende",
-"url": "https://www.instagram.com/p/DgYbwV3jc-j/",
-"reach": 13,
-"views": 35,
-"likes": 8,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-11-30",
-"type": "Post",
-"region": "Brasil",
-"title": "48 prompts de Claude para planejar, criar, anunciar e medir sua mídia",
-"url": "https://www.instagram.com/p/DgYOEvoCs9t/",
-"reach": 16,
-"views": 53,
-"likes": 9,
-"comments": 10,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-11-30",
-"type": "Carrossel",
-"region": "Brasil",
-"title": "Por que o custo por venda subiu",
-"url": "https://www.instagram.com/p/DgXyz_ZCDN9/",
-"reach": 14,
-"views": 48,
-"likes": 9,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-12-01",
-"type": "Reel",
-"region": "Brasil",
-"title": "Por que o lead some depois do primeiro contato",
-"url": "https://www.instagram.com/reel/DgaDV-qMuoV/",
-"reach": 14,
-"views": 36,
-"likes": 10,
-"comments": 1,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-12-01",
-"type": "Post",
-"region": "Brasil",
-"title": "Por que o mesmo anúncio funciona no Instagram e falha no Facebook",
-"url": "https://www.instagram.com/p/DgaX7TBiMcc/",
-"reach": 14,
-"views": 35,
-"likes": 7,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-12-01",
-"type": "Post",
-"region": "Brasil",
-"title": "Agência boa fala de venda antes de falar de alcance",
-"url": "https://www.instagram.com/p/DgbAfgECN8c/",
-"reach": 14,
-"views": 38,
-"likes": 7,
-"comments": 0,
-"saves": 3,
-"shares": 0
-},
-{
-"date": "2026-12-02",
-"type": "Reel",
-"region": "Brasil",
-"title": "O resultado vem mês que vem",
-"url": "https://www.instagram.com/reel/Dgcn88lN1-e/",
-"reach": 12,
-"views": 25,
-"likes": 9,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-12-02",
-"type": "Post",
-"region": "Brasil",
-"title": "Quando subir o anúncio de Natal",
-"url": "https://www.instagram.com/p/DgdlM7MivUq/",
-"reach": 16,
-"views": 49,
-"likes": 9,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-12-02",
-"type": "Carrossel",
-"region": "Brasil",
-"title": "Como é a segunda-feira de relatórios na Ignite",
-"url": "https://www.instagram.com/p/Dgc8tL9CFVP/",
-"reach": 13,
-"views": 38,
-"likes": 8,
-"comments": 0,
-"saves": 3,
-"shares": 0
-},
-{
-"date": "2026-12-03",
-"type": "Reel",
-"region": "Brasil",
-"title": "Por que desligar o anúncio quando a agenda enche é um erro",
-"url": "https://www.instagram.com/reel/DgfMzJaBnuL/",
-"comments": 0,
-"likes": 7,
-"reach": 36,
-"saves": 4,
-"shares": 2,
-"views": 64
-},
-{
-"date": "2026-12-03",
-"type": "Post",
-"region": "Brasil",
-"title": "Por que o público semelhante parou de trazer venda",
-"url": "https://www.instagram.com/p/DgfhFLRCGtd/",
-"comments": 0,
-"likes": 6,
-"reach": 14,
-"saves": 3,
-"shares": 0,
-"views": 26
-},
-{
-"date": "2026-12-03",
-"type": "Post",
-"region": "Brasil",
-"title": "Desconto todo mês ensina o cliente a esperar",
-"url": "https://www.instagram.com/p/DggKEy_CA3w/",
-"comments": 0,
-"likes": 8,
-"reach": 12,
-"saves": 3,
-"shares": 0,
-"views": 21
-},
-{
-"date": "2026-12-04",
-"type": "Reel",
-"region": "Brasil",
-"title": "Por que o custo por lead caiu e as vendas também",
-"url": "https://www.instagram.com/reel/DghxeW3hEsb/",
-"reach": 13,
-"views": 25,
-"likes": 7,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-12-04",
-"type": "Carrossel",
-"region": "Brasil",
-"title": "O que olhar no painel depois da Black Friday",
-"url": "https://www.instagram.com/p/DgiF6WTjXv_/",
-"reach": 13,
-"views": 41,
-"likes": 8,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-12-05",
-"type": "Post",
-"region": "Brasil",
-"title": "Por que o site lento derruba a venda em dezembro",
-"url": "https://www.instagram.com/p/DglTioGJbDz/",
-"reach": 14,
-"views": 35,
-"likes": 7,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-12-05",
-"type": "Carrossel",
-"region": "Brasil",
-"title": "Tráfego pago com pouca verba: por onde começar",
-"url": "https://www.instagram.com/p/Dgkqaf4DVR0/",
-"reach": 16,
-"views": 41,
-"likes": 8,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-12-06",
-"type": "Reel",
-"region": "Brasil",
-"title": "Por que o anúncio que vendia parou de vender",
-"url": "https://www.instagram.com/reel/Dgm6ucqIlGq/",
-"reach": 12,
-"views": 17,
-"likes": 6,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-12-06",
-"type": "Post",
-"region": "Brasil",
-"title": "Por que a plataforma não sabe quem comprou",
-"url": "https://www.instagram.com/p/Dgn4WgLJfXG/",
-"reach": 14,
-"views": 29,
-"likes": 7,
-"comments": 0,
-"saves": 3,
-"shares": 0
-},
-{
-"date": "2026-12-06",
-"type": "Post",
-"region": "Brasil",
-"title": "O que muda na conta de anúncios em dezembro",
-"url": "https://www.instagram.com/p/DgnPUfrpVKW/",
-"reach": 17,
-"views": 23,
-"likes": 6,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-12-07",
-"type": "Reel",
-"region": "Brasil",
-"title": "Tráfego pago no Natal: o que a Black Friday 2026 ensinou",
-"url": "https://www.instagram.com/reel/Dgp1_6khOTl/",
-"reach": 13,
-"views": 20,
-"likes": 7,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-12-07",
-"type": "Reel",
-"region": "EUA",
-"title": "Negócio nos EUA: o Cyber Monday 2026 bateu recorde de vendas online",
-"url": "https://www.instagram.com/reel/DgqWiRTzgm0/",
-"reach": 16,
-"views": 25,
-"likes": 8,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-12-08",
-"type": "Reel",
-"region": "Brasil",
-"title": "Seus anúncios no Instagram dormem às 19h?",
-"url": "https://www.instagram.com/reel/DgsSxgPuFqI/",
-"reach": 32,
-"views": 53,
-"likes": 9,
-"comments": 0,
-"saves": 3,
-"shares": 0
-},
-{
-"date": "2026-12-08",
-"type": "Reel",
-"region": "Portugal e Espanha",
-"title": "Negócio em Portugal e Espanha: dois Natais",
-"url": "https://www.instagram.com/reel/DgsEg0oP5gP/",
-"reach": 12,
-"views": 18,
-"likes": 8,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-12-09",
-"type": "Reel",
-"region": "Austrália",
-"title": "Negócio na Austrália: o Natal é no verão",
-"url": "https://www.instagram.com/reel/Dgvm53xTDJq/",
-"reach": 21,
-"views": 42,
-"likes": 7,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-12-09",
-"type": "Carrossel",
-"region": "EUA",
-"title": "Miami: sua agência precisa cobrar em dólar?",
-"url": "https://www.instagram.com/p/Dgu96DOm-bb/",
-"reach": 13,
-"views": 37,
-"likes": 9,
-"comments": 0,
-"saves": 4,
-"shares": 0
-},
-{
-"date": "2026-12-09",
-"type": "Carrossel",
-"region": "Brasil",
-"title": "Meta Ads: o que pode ter ligado sem você saber",
-"url": "https://www.instagram.com/p/Dgu3mhpG-9G/",
-"reach": 12,
-"views": 31,
-"likes": 9,
-"comments": 0,
-"saves": 5,
-"shares": 0
-},
-{
-"date": "2026-12-10",
-"type": "Reel",
-"region": "Brasil",
-"title": "Como anunciar na semana do 13º no bolso",
-"url": "https://www.instagram.com/reel/DgxcQNkBSy0/",
-"reach": 9,
-"views": 18,
-"likes": 6,
-"comments": 0,
-"saves": 3,
-"shares": 0
-},
-{
-"date": "2026-12-10",
-"type": "Reel",
-"region": "EUA",
-"title": "Venda em Boston. De qual anúncio veio?",
-"url": "https://www.instagram.com/reel/DgxjARzpQkz/",
-"reach": 9,
-"views": 11,
-"likes": 5,
-"comments": 0,
-"saves": 3,
-"shares": 0
-}
-],
-"queue": [
-{
-"date": "2026-12-11",
-"time": "10h",
-"type": "Reel",
-"region": "Portugal e Espanha",
-"title": "Negócio em euro: a sua fatura mudou de preço"
-},
-{
-"date": "2026-12-11",
-"time": "12h",
-"type": "Reel",
-"region": "Brasil",
-"title": "Anúncios no Google: a busca muda em dezembro"
-}
-]
+ "fetchedAt": "2026-12-12T08:32:00Z",
+ "source": "Metricool",
+ "profile": "ignit.agency",
+ "followers": 64,
+ "daily": [
+  {
+   "d": "2026-09-04",
+   "followers": 54,
+   "reach": 0,
+   "views": 4
+  },
+  {
+   "d": "2026-09-05",
+   "followers": 56,
+   "reach": 1,
+   "views": 1
+  },
+  {
+   "d": "2026-09-06",
+   "followers": 56,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-07",
+   "followers": 56,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-08",
+   "followers": 56,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-09",
+   "followers": 56,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-10",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-11",
+   "followers": 55,
+   "reach": 0,
+   "views": 1
+  },
+  {
+   "d": "2026-09-12",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-13",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-14",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-15",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-16",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-17",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-18",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-19",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-20",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-21",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-22",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-23",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-24",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-25",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-26",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-27",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-28",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-29",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-09-30",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-10-01",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-10-02",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-10-03",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-10-04",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-10-05",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-10-06",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-10-07",
+   "followers": 55,
+   "reach": 12,
+   "views": 19
+  },
+  {
+   "d": "2026-10-08",
+   "followers": 55,
+   "reach": 2,
+   "views": 2
+  },
+  {
+   "d": "2026-10-09",
+   "followers": 55,
+   "reach": 8,
+   "views": 20
+  },
+  {
+   "d": "2026-10-10",
+   "followers": 55,
+   "reach": 2,
+   "views": 9
+  },
+  {
+   "d": "2026-10-11",
+   "followers": 55,
+   "reach": 2,
+   "views": 4
+  },
+  {
+   "d": "2026-10-12",
+   "followers": 55,
+   "reach": 7,
+   "views": 11
+  },
+  {
+   "d": "2026-10-13",
+   "followers": 55,
+   "reach": 3,
+   "views": 7
+  },
+  {
+   "d": "2026-10-14",
+   "followers": 55,
+   "reach": 8,
+   "views": 24
+  },
+  {
+   "d": "2026-10-15",
+   "followers": 55,
+   "reach": 5,
+   "views": 9
+  },
+  {
+   "d": "2026-10-16",
+   "followers": 55,
+   "reach": 9,
+   "views": 13
+  },
+  {
+   "d": "2026-10-17",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-10-18",
+   "followers": 55,
+   "reach": 1,
+   "views": 4
+  },
+  {
+   "d": "2026-10-19",
+   "followers": 55,
+   "reach": 102,
+   "views": 169
+  },
+  {
+   "d": "2026-10-20",
+   "followers": 55,
+   "reach": 10,
+   "views": 25
+  },
+  {
+   "d": "2026-10-21",
+   "followers": 55,
+   "reach": 8,
+   "views": 17
+  },
+  {
+   "d": "2026-10-22",
+   "followers": 55,
+   "reach": 1,
+   "views": 2
+  },
+  {
+   "d": "2026-10-23",
+   "followers": 55,
+   "reach": 9,
+   "views": 35
+  },
+  {
+   "d": "2026-10-24",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-10-25",
+   "followers": 55,
+   "reach": 1,
+   "views": 1
+  },
+  {
+   "d": "2026-10-26",
+   "followers": 55,
+   "reach": 10,
+   "views": 20
+  },
+  {
+   "d": "2026-10-27",
+   "followers": 55,
+   "reach": 2,
+   "views": 3
+  },
+  {
+   "d": "2026-10-28",
+   "followers": 55,
+   "reach": 9,
+   "views": 29
+  },
+  {
+   "d": "2026-10-29",
+   "followers": 55,
+   "reach": 5,
+   "views": 9
+  },
+  {
+   "d": "2026-10-30",
+   "followers": 55,
+   "reach": 1,
+   "views": 4
+  },
+  {
+   "d": "2026-10-31",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-11-01",
+   "followers": 55,
+   "reach": 0,
+   "views": 0
+  },
+  {
+   "d": "2026-11-02",
+   "followers": 55,
+   "reach": 2,
+   "views": 3
+  },
+  {
+   "d": "2026-11-03",
+   "followers": 55,
+   "reach": 1,
+   "views": 1
+  },
+  {
+   "d": "2026-11-04",
+   "followers": 55,
+   "reach": 0,
+   "views": 1
+  },
+  {
+   "d": "2026-11-05",
+   "followers": 55,
+   "reach": 1,
+   "views": 2
+  },
+  {
+   "d": "2026-11-06",
+   "followers": 56,
+   "reach": 22,
+   "views": 92
+  },
+  {
+   "d": "2026-11-07",
+   "followers": 56,
+   "reach": 20,
+   "views": 64
+  },
+  {
+   "d": "2026-11-08",
+   "followers": 56,
+   "reach": 47,
+   "views": 174
+  },
+  {
+   "d": "2026-11-09",
+   "followers": 56,
+   "reach": 93,
+   "views": 249
+  },
+  {
+   "d": "2026-11-10",
+   "followers": 55,
+   "reach": 28,
+   "views": 82
+  },
+  {
+   "d": "2026-11-11",
+   "followers": 55,
+   "reach": 100,
+   "views": 194
+  },
+  {
+   "d": "2026-11-12",
+   "followers": 55,
+   "reach": 61,
+   "views": 239
+  },
+  {
+   "d": "2026-11-13",
+   "followers": 55,
+   "reach": 17,
+   "views": 106
+  },
+  {
+   "d": "2026-11-14",
+   "followers": 56,
+   "reach": 19,
+   "views": 206
+  },
+  {
+   "d": "2026-11-15",
+   "followers": 56,
+   "reach": 7,
+   "views": 45
+  },
+  {
+   "d": "2026-11-16",
+   "followers": 57,
+   "reach": 89,
+   "views": 229
+  },
+  {
+   "d": "2026-11-17",
+   "followers": 58,
+   "reach": 37,
+   "views": 85
+  },
+  {
+   "d": "2026-11-18",
+   "followers": 58,
+   "reach": 18,
+   "views": 63
+  },
+  {
+   "d": "2026-11-19",
+   "followers": 58,
+   "reach": 1,
+   "views": 4
+  },
+  {
+   "d": "2026-11-20",
+   "followers": 58,
+   "reach": 1,
+   "views": 4
+  },
+  {
+   "d": "2026-11-21",
+   "followers": 58,
+   "reach": 2,
+   "views": 5
+  },
+  {
+   "d": "2026-11-22",
+   "followers": 58,
+   "reach": 2,
+   "views": 7
+  },
+  {
+   "d": "2026-11-23",
+   "followers": 58,
+   "reach": 82,
+   "views": 182
+  },
+  {
+   "d": "2026-11-24",
+   "followers": 58,
+   "reach": 77,
+   "views": 118
+  },
+  {
+   "d": "2026-11-25",
+   "followers": 58,
+   "reach": 10,
+   "views": 40
+  },
+  {
+   "d": "2026-11-26",
+   "followers": 59,
+   "reach": 41,
+   "views": 218
+  },
+  {
+   "d": "2026-11-27",
+   "followers": 59,
+   "reach": 58,
+   "views": 121
+  },
+  {
+   "d": "2026-11-28",
+   "followers": 59,
+   "reach": 75,
+   "views": 323
+  },
+  {
+   "d": "2026-11-29",
+   "followers": 59,
+   "reach": 86,
+   "views": 298
+  },
+  {
+   "d": "2026-11-30",
+   "followers": 61,
+   "reach": 86,
+   "views": 216
+  },
+  {
+   "d": "2026-12-01",
+   "followers": 62,
+   "reach": 54,
+   "views": 160
+  },
+  {
+   "d": "2026-12-02",
+   "followers": 62,
+   "reach": 20,
+   "views": 96
+  },
+  {
+   "d": "2026-12-03",
+   "followers": 62,
+   "reach": 34,
+   "views": 147
+  },
+  {
+   "d": "2026-12-04",
+   "followers": 63,
+   "reach": 14,
+   "views": 136
+  },
+  {
+   "d": "2026-12-05",
+   "followers": 63,
+   "reach": 13,
+   "views": 87
+  },
+  {
+   "d": "2026-12-06",
+   "followers": 63,
+   "reach": 13,
+   "views": 65
+  },
+  {
+   "d": "2026-12-07",
+   "followers": 63,
+   "reach": 19,
+   "views": 100
+  },
+  {
+   "d": "2026-12-08",
+   "followers": 63,
+   "reach": 11,
+   "views": 50
+  },
+  {
+   "d": "2026-12-09",
+   "followers": 64,
+   "reach": 27,
+   "views": 126
+  },
+  {
+   "d": "2026-12-10",
+   "followers": 64,
+   "reach": 27,
+   "views": 144
+  },
+  {
+   "d": "2026-12-11",
+   "followers": 64,
+   "reach": 19,
+   "views": 88
+  }
+ ],
+ "posts": [
+  {
+   "date": "2026-10-28",
+   "type": "Carrossel",
+   "region": "EUA",
+   "title": "ROAS bonito no painel e caixa vazio no banco?",
+   "url": "https://www.instagram.com/p/DfCfVv1ieED/",
+   "reach": 21,
+   "views": 57,
+   "likes": 9,
+   "comments": 2,
+   "saves": 2,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-06",
+   "type": "Reel",
+   "region": "Geral",
+   "title": "Mil cliques parecem muito. Até você perguntar quantos viraram venda",
+   "url": "https://www.instagram.com/reel/DfahzCblR9Z/",
+   "reach": 19,
+   "views": 29,
+   "likes": 9,
+   "comments": 0,
+   "saves": 6,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-06",
+   "type": "Reel",
+   "region": "Geral",
+   "title": "Agência no Brasil e você em outro fuso",
+   "url": "https://www.instagram.com/reel/DfZrJAsDxq4/",
+   "reach": 30,
+   "views": 67,
+   "likes": 12,
+   "comments": 0,
+   "saves": 5,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-07",
+   "type": "Reel",
+   "region": "EUA",
+   "title": "Agência nos EUA ou no Brasil: compare em dólar",
+   "url": "https://www.instagram.com/reel/DfdGl6_Atmt/",
+   "reach": 52,
+   "views": 84,
+   "likes": 8,
+   "comments": 0,
+   "saves": 5,
+   "shares": 1
+  },
+  {
+   "date": "2026-11-07",
+   "type": "Reel",
+   "region": "Geral",
+   "title": "Por dentro de um painel de mídia (dados fictícios)",
+   "url": "https://www.instagram.com/reel/DfcPrE0CiuC/",
+   "reach": 27,
+   "views": 58,
+   "likes": 12,
+   "comments": 0,
+   "saves": 7,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-08",
+   "type": "Reel",
+   "region": "Austrália",
+   "title": "Sydney e Melbourne: quando separar a campanha",
+   "url": "https://www.instagram.com/reel/DffyOowAn1G/",
+   "reach": 23,
+   "views": 47,
+   "likes": 7,
+   "comments": 0,
+   "saves": 3,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-08",
+   "type": "Reel",
+   "region": "Portugal e Espanha",
+   "title": "Portugal e Espanha não são um mercado",
+   "url": "https://www.instagram.com/reel/Dfe0gEnmeaT/",
+   "reach": 22,
+   "views": 41,
+   "likes": 9,
+   "comments": 0,
+   "saves": 6,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-09",
+   "type": "Reel",
+   "region": "EUA",
+   "title": "Quanto custa marketing em Miami e Orlando",
+   "url": "https://www.instagram.com/reel/DfiQLWZCdFb/",
+   "reach": 22,
+   "views": 49,
+   "likes": 11,
+   "comments": 0,
+   "saves": 5,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-09",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "Lead sem resposta no WhatsApp: como medir",
+   "url": "https://www.instagram.com/reel/DfhnVhmDYIu/",
+   "reach": 102,
+   "views": 124,
+   "likes": 13,
+   "comments": 7,
+   "saves": 5,
+   "shares": 1
+  },
+  {
+   "date": "2026-11-10",
+   "type": "Reel",
+   "region": "Austrália",
+   "title": "Câmbio da semana: dólar australiano",
+   "url": "https://www.instagram.com/reel/Dfk71EaOdYW/",
+   "reach": 18,
+   "views": 31,
+   "likes": 7,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-10",
+   "type": "Reel",
+   "region": "Portugal e Espanha",
+   "title": "Câmbio da semana: euro",
+   "url": "https://www.instagram.com/reel/Dfj-NAfqYt5/",
+   "reach": 17,
+   "views": 36,
+   "likes": 8,
+   "comments": 1,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-11",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "Se esse vídeo apareceu pra você, não foi coincidência",
+   "url": "https://www.instagram.com/reel/DfngkykxpCn/",
+   "reach": 17,
+   "views": 40,
+   "likes": 11,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-11",
+   "type": "Carrossel",
+   "region": "Brasil",
+   "title": "Escalar verba sem queimar dinheiro: 6 checagens",
+   "url": "https://www.instagram.com/p/Dfm4OVwCNLx/",
+   "reach": 21,
+   "views": 61,
+   "likes": 13,
+   "comments": 0,
+   "saves": 5,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-11",
+   "type": "Carrossel",
+   "region": "Geral",
+   "title": "5 perguntas antes de contratar agência no Brasil",
+   "url": "https://www.instagram.com/p/DfmjSCzDVjj/",
+   "reach": 133,
+   "views": 187,
+   "likes": 13,
+   "comments": 1,
+   "saves": 6,
+   "shares": 1
+  },
+  {
+   "date": "2026-11-12",
+   "type": "Reel",
+   "region": "EUA",
+   "title": "Agência nos EUA x time no Brasil: custo por venda",
+   "url": "https://www.instagram.com/reel/DfqFeWmBx7R/",
+   "reach": 18,
+   "views": 30,
+   "likes": 10,
+   "comments": 1,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-12",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "Três frases que todo dono de negócio já disse",
+   "url": "https://www.instagram.com/reel/DfpHxPrSHio/",
+   "reach": 42,
+   "views": 71,
+   "likes": 13,
+   "comments": 1,
+   "saves": 5,
+   "shares": 1
+  },
+  {
+   "date": "2026-11-12",
+   "type": "Carrossel",
+   "region": "Brasil",
+   "title": "Pixel e API de Conversões: venda contada duas vezes",
+   "url": "https://www.instagram.com/p/Dfpc3zdDYj2/",
+   "reach": 18,
+   "views": 51,
+   "likes": 10,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-13",
+   "type": "Reel",
+   "region": "Portugal e Espanha",
+   "title": "Agência local em Portugal e Espanha x time no Brasil",
+   "url": "https://www.instagram.com/reel/DfsqNveBT6U/",
+   "reach": 21,
+   "views": 44,
+   "likes": 8,
+   "comments": 0,
+   "saves": 3,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-13",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "O algoritmo mudou? O que está no seu controle",
+   "url": "https://www.instagram.com/reel/DfrsoDloVnB/",
+   "reach": 21,
+   "views": 37,
+   "likes": 13,
+   "comments": 2,
+   "saves": 5,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-13",
+   "type": "Carrossel",
+   "region": "Brasil",
+   "title": "Branding para baixar o custo por lead",
+   "url": "https://www.instagram.com/p/DfsBlOrCFCz/",
+   "reach": 22,
+   "views": 67,
+   "likes": 11,
+   "comments": 0,
+   "saves": 5,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-14",
+   "type": "Reel",
+   "region": "Austrália",
+   "title": "Agência local na Austrália x time no Brasil",
+   "url": "https://www.instagram.com/reel/DfvO4K5JR5a/",
+   "reach": 19,
+   "views": 26,
+   "likes": 12,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-14",
+   "type": "Reel",
+   "region": "EUA",
+   "title": "Agência nos EUA: mesmo padrão, 4 a 5x menos",
+   "url": "https://www.instagram.com/reel/DfuRMj0oKH-/",
+   "reach": 20,
+   "views": 48,
+   "likes": 11,
+   "comments": 1,
+   "saves": 5,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-14",
+   "type": "Carrossel",
+   "region": "Geral",
+   "title": "Auditoria de conta de anúncios: o RAIO-X",
+   "url": "https://www.instagram.com/p/DfumTz4itYq/",
+   "reach": 22,
+   "views": 67,
+   "likes": 10,
+   "comments": 0,
+   "saves": 5,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-16",
+   "type": "Reel",
+   "region": "Geral",
+   "title": "Posso ver seu trabalho? Claro.",
+   "url": "https://www.instagram.com/reel/Df0Yc3ZoXme/",
+   "reach": 41,
+   "views": 74,
+   "likes": 12,
+   "comments": 0,
+   "saves": 7,
+   "shares": 1
+  },
+  {
+   "date": "2026-11-16",
+   "type": "Reel",
+   "region": "Geral",
+   "title": "Você cuida do negócio em Orlando, Lisboa ou Sydney",
+   "url": "https://www.instagram.com/reel/Dfza108sBiY/",
+   "reach": 107,
+   "views": 168,
+   "likes": 11,
+   "comments": 1,
+   "saves": 6,
+   "shares": 3
+  },
+  {
+   "date": "2026-11-16",
+   "type": "Carrossel",
+   "region": "EUA",
+   "title": "Anúncios para brasileiros nos EUA ou para o público americano?",
+   "url": "https://www.instagram.com/p/DfzvrauiLtw/",
+   "reach": 21,
+   "views": 44,
+   "likes": 14,
+   "comments": 0,
+   "saves": 6,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-18",
+   "type": "Reel",
+   "region": "EUA",
+   "title": "Câmbio da semana: o dólar e a sua fatura",
+   "url": "https://www.instagram.com/reel/Df5bRSTxwSE/",
+   "reach": 21,
+   "views": 37,
+   "likes": 13,
+   "comments": 0,
+   "saves": 7,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-18",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "Custo por venda: a conta em 3 passos",
+   "url": "https://www.instagram.com/reel/Df4y3FuAXE-/",
+   "reach": 19,
+   "views": 30,
+   "likes": 12,
+   "comments": 0,
+   "saves": 7,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-23",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "Por que meu anúncio parou de vender do nada?",
+   "url": "https://www.instagram.com/reel/DgGaY9mBsCU/",
+   "reach": 145,
+   "views": 215,
+   "likes": 14,
+   "comments": 0,
+   "saves": 6,
+   "shares": 3
+  },
+  {
+   "date": "2026-11-23",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "Tráfego pago por dentro: um dia de operação",
+   "url": "https://www.instagram.com/reel/DgFqxNipN7p/",
+   "reach": 27,
+   "views": 52,
+   "likes": 13,
+   "comments": 0,
+   "saves": 7,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-25",
+   "type": "Reel",
+   "region": "Portugal e Espanha",
+   "title": "Atendimento em português no contrato (Portugal e Espanha)",
+   "url": "https://www.instagram.com/reel/DgLI06GIGPE/",
+   "reach": 20,
+   "views": 39,
+   "likes": 10,
+   "comments": 1,
+   "saves": 5,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-25",
+   "type": "Carrossel",
+   "region": "Brasil",
+   "title": "Time de marketing interno ou agência: a conta em reais",
+   "url": "https://www.instagram.com/p/DgLdOfQFSUG/",
+   "reach": 17,
+   "views": 51,
+   "likes": 12,
+   "comments": 0,
+   "saves": 6,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-26",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "Por que o painel mostra venda que o caixa não vê",
+   "url": "https://www.instagram.com/reel/DgNLEekB8hK/",
+   "reach": 45,
+   "views": 86,
+   "likes": 11,
+   "comments": 0,
+   "saves": 5,
+   "shares": 1
+  },
+  {
+   "date": "2026-11-26",
+   "type": "Post",
+   "region": "Brasil",
+   "title": "Por que mais verba piorou o resultado",
+   "url": "https://www.instagram.com/p/DgOIjDECnAx/",
+   "reach": 19,
+   "views": 47,
+   "likes": 10,
+   "comments": 0,
+   "saves": 6,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-26",
+   "type": "Carrossel",
+   "region": "Brasil",
+   "title": "Desconto não conserta anúncio ruim",
+   "url": "https://www.instagram.com/p/DgNgCS5ijV4/",
+   "reach": 17,
+   "views": 55,
+   "likes": 10,
+   "comments": 1,
+   "saves": 5,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-27",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "Por que o custo por clique sobe na Black Friday",
+   "url": "https://www.instagram.com/reel/DgPv-p2hV3a/",
+   "reach": 63,
+   "views": 94,
+   "likes": 12,
+   "comments": 0,
+   "saves": 6,
+   "shares": 1
+  },
+  {
+   "date": "2026-11-27",
+   "type": "Post",
+   "region": "Brasil",
+   "title": "Relatório bonito não é resultado",
+   "url": "https://www.instagram.com/p/DgQta0giJ-y/",
+   "reach": 19,
+   "views": 39,
+   "likes": 12,
+   "comments": 2,
+   "saves": 7,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-27",
+   "type": "Carrossel",
+   "region": "Brasil",
+   "title": "Relatório de tráfego pago: o que o painel precisa mostrar primeiro",
+   "url": "https://www.instagram.com/p/DgQEwHfiNuv/",
+   "reach": 16,
+   "views": 51,
+   "likes": 11,
+   "comments": 0,
+   "saves": 6,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-28",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "O que olhar antes de aumentar a verba de anúncio",
+   "url": "https://www.instagram.com/reel/DgSUiNUBrCs/",
+   "reach": 81,
+   "views": 115,
+   "likes": 11,
+   "comments": 0,
+   "saves": 8,
+   "shares": 1
+  },
+  {
+   "date": "2026-11-28",
+   "type": "Post",
+   "region": "Brasil",
+   "title": "Trocar de agência não conserta rastreio",
+   "url": "https://www.instagram.com/p/DgTSJZMipKY/",
+   "reach": 18,
+   "views": 47,
+   "likes": 13,
+   "comments": 0,
+   "saves": 7,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-28",
+   "type": "Carrossel",
+   "region": "Brasil",
+   "title": "Perguntas para fazer a quem cuida dos seus anúncios",
+   "url": "https://www.instagram.com/p/DgSpMOtCFeM/",
+   "reach": 18,
+   "views": 63,
+   "likes": 13,
+   "comments": 0,
+   "saves": 7,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-29",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "Por que o anúncio mais curtido vendeu menos",
+   "url": "https://www.instagram.com/reel/DgU5OnGivBK/",
+   "reach": 15,
+   "views": 40,
+   "likes": 11,
+   "comments": 0,
+   "saves": 6,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-29",
+   "type": "Post",
+   "region": "Brasil",
+   "title": "Quem vende no fim de ano começou a anunciar em outubro",
+   "url": "https://www.instagram.com/p/DgV231XiMCR/",
+   "reach": 21,
+   "views": 50,
+   "likes": 10,
+   "comments": 0,
+   "saves": 6,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-29",
+   "type": "Post",
+   "region": "Brasil",
+   "title": "Como ler o resultado da Black Friday",
+   "url": "https://www.instagram.com/p/DgVN9_-Dc2M/",
+   "reach": 18,
+   "views": 48,
+   "likes": 10,
+   "comments": 0,
+   "saves": 7,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-30",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "Por que o cliente clica no anúncio e não chama no WhatsApp",
+   "url": "https://www.instagram.com/reel/DgXeaz3zwJg/",
+   "reach": 14,
+   "views": 26,
+   "likes": 10,
+   "comments": 1,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-30",
+   "type": "Post",
+   "region": "Brasil",
+   "title": "Por que o anúncio com mais curtida não é o que mais vende",
+   "url": "https://www.instagram.com/p/DgYbwV3jc-j/",
+   "reach": 13,
+   "views": 35,
+   "likes": 8,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-30",
+   "type": "Post",
+   "region": "Brasil",
+   "title": "48 prompts de Claude para planejar, criar, anunciar e medir sua mídia",
+   "url": "https://www.instagram.com/p/DgYOEvoCs9t/",
+   "reach": 16,
+   "views": 53,
+   "likes": 9,
+   "comments": 10,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-11-30",
+   "type": "Carrossel",
+   "region": "Brasil",
+   "title": "Por que o custo por venda subiu",
+   "url": "https://www.instagram.com/p/DgXyz_ZCDN9/",
+   "reach": 14,
+   "views": 48,
+   "likes": 9,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-01",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "Por que o lead some depois do primeiro contato",
+   "url": "https://www.instagram.com/reel/DgaDV-qMuoV/",
+   "reach": 14,
+   "views": 36,
+   "likes": 10,
+   "comments": 1,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-01",
+   "type": "Post",
+   "region": "Brasil",
+   "title": "Por que o mesmo anúncio funciona no Instagram e falha no Facebook",
+   "url": "https://www.instagram.com/p/DgaX7TBiMcc/",
+   "reach": 14,
+   "views": 35,
+   "likes": 7,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-01",
+   "type": "Post",
+   "region": "Brasil",
+   "title": "Agência boa fala de venda antes de falar de alcance",
+   "url": "https://www.instagram.com/p/DgbAfgECN8c/",
+   "reach": 14,
+   "views": 38,
+   "likes": 7,
+   "comments": 0,
+   "saves": 3,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-02",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "O resultado vem mês que vem",
+   "url": "https://www.instagram.com/reel/Dgcn88lN1-e/",
+   "reach": 12,
+   "views": 25,
+   "likes": 9,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-02",
+   "type": "Post",
+   "region": "Brasil",
+   "title": "Quando subir o anúncio de Natal",
+   "url": "https://www.instagram.com/p/DgdlM7MivUq/",
+   "reach": 16,
+   "views": 49,
+   "likes": 9,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-02",
+   "type": "Carrossel",
+   "region": "Brasil",
+   "title": "Como é a segunda-feira de relatórios na Ignite",
+   "url": "https://www.instagram.com/p/Dgc8tL9CFVP/",
+   "reach": 13,
+   "views": 38,
+   "likes": 8,
+   "comments": 0,
+   "saves": 3,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-03",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "Por que desligar o anúncio quando a agenda enche é um erro",
+   "url": "https://www.instagram.com/reel/DgfMzJaBnuL/",
+   "comments": 0,
+   "likes": 7,
+   "reach": 36,
+   "saves": 4,
+   "shares": 2,
+   "views": 64
+  },
+  {
+   "date": "2026-12-03",
+   "type": "Post",
+   "region": "Brasil",
+   "title": "Por que o público semelhante parou de trazer venda",
+   "url": "https://www.instagram.com/p/DgfhFLRCGtd/",
+   "comments": 0,
+   "likes": 6,
+   "reach": 14,
+   "saves": 3,
+   "shares": 0,
+   "views": 26
+  },
+  {
+   "date": "2026-12-03",
+   "type": "Post",
+   "region": "Brasil",
+   "title": "Desconto todo mês ensina o cliente a esperar",
+   "url": "https://www.instagram.com/p/DggKEy_CA3w/",
+   "comments": 0,
+   "likes": 8,
+   "reach": 12,
+   "saves": 3,
+   "shares": 0,
+   "views": 21
+  },
+  {
+   "date": "2026-12-04",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "Por que o custo por lead caiu e as vendas também",
+   "url": "https://www.instagram.com/reel/DghxeW3hEsb/",
+   "reach": 13,
+   "views": 25,
+   "likes": 7,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-04",
+   "type": "Carrossel",
+   "region": "Brasil",
+   "title": "O que olhar no painel depois da Black Friday",
+   "url": "https://www.instagram.com/p/DgiF6WTjXv_/",
+   "reach": 13,
+   "views": 41,
+   "likes": 8,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-05",
+   "type": "Post",
+   "region": "Brasil",
+   "title": "Por que o site lento derruba a venda em dezembro",
+   "url": "https://www.instagram.com/p/DglTioGJbDz/",
+   "reach": 14,
+   "views": 35,
+   "likes": 7,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-05",
+   "type": "Carrossel",
+   "region": "Brasil",
+   "title": "Tráfego pago com pouca verba: por onde começar",
+   "url": "https://www.instagram.com/p/Dgkqaf4DVR0/",
+   "reach": 16,
+   "views": 41,
+   "likes": 8,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-06",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "Por que o anúncio que vendia parou de vender",
+   "url": "https://www.instagram.com/reel/Dgm6ucqIlGq/",
+   "reach": 12,
+   "views": 17,
+   "likes": 6,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-06",
+   "type": "Post",
+   "region": "Brasil",
+   "title": "Por que a plataforma não sabe quem comprou",
+   "url": "https://www.instagram.com/p/Dgn4WgLJfXG/",
+   "reach": 14,
+   "views": 32,
+   "likes": 8,
+   "comments": 0,
+   "saves": 3,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-06",
+   "type": "Post",
+   "region": "Brasil",
+   "title": "O que muda na conta de anúncios em dezembro",
+   "url": "https://www.instagram.com/p/DgnPUfrpVKW/",
+   "reach": 17,
+   "views": 23,
+   "likes": 6,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-07",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "Tráfego pago no Natal: o que a Black Friday 2026 ensinou",
+   "url": "https://www.instagram.com/reel/Dgp1_6khOTl/",
+   "reach": 14,
+   "views": 21,
+   "likes": 7,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-07",
+   "type": "Reel",
+   "region": "EUA",
+   "title": "Negócio nos EUA: o Cyber Monday 2026 bateu recorde de vendas online",
+   "url": "https://www.instagram.com/reel/DgqWiRTzgm0/",
+   "reach": 16,
+   "views": 25,
+   "likes": 8,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-08",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "Seus anúncios no Instagram dormem às 19h?",
+   "url": "https://www.instagram.com/reel/DgsSxgPuFqI/",
+   "reach": 35,
+   "views": 59,
+   "likes": 9,
+   "comments": 0,
+   "saves": 3,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-08",
+   "type": "Reel",
+   "region": "Portugal e Espanha",
+   "title": "Negócio em Portugal e Espanha: dois Natais",
+   "url": "https://www.instagram.com/reel/DgsEg0oP5gP/",
+   "reach": 13,
+   "views": 19,
+   "likes": 8,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-09",
+   "type": "Reel",
+   "region": "Austrália",
+   "title": "Negócio na Austrália: o Natal é no verão",
+   "url": "https://www.instagram.com/reel/Dgvm53xTDJq/",
+   "reach": 23,
+   "views": 49,
+   "likes": 8,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-09",
+   "type": "Carrossel",
+   "region": "EUA",
+   "title": "Miami: sua agência precisa cobrar em dólar?",
+   "url": "https://www.instagram.com/p/Dgu96DOm-bb/",
+   "reach": 14,
+   "views": 42,
+   "likes": 9,
+   "comments": 0,
+   "saves": 4,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-09",
+   "type": "Carrossel",
+   "region": "Brasil",
+   "title": "Meta Ads: o que pode ter ligado sem você saber",
+   "url": "https://www.instagram.com/p/Dgu3mhpG-9G/",
+   "reach": 13,
+   "views": 37,
+   "likes": 9,
+   "comments": 0,
+   "saves": 5,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-10",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "Como anunciar na semana do 13º no bolso",
+   "url": "https://www.instagram.com/reel/DgxcQNkBSy0/",
+   "reach": 10,
+   "views": 21,
+   "likes": 7,
+   "comments": 0,
+   "saves": 3,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-10",
+   "type": "Reel",
+   "region": "EUA",
+   "title": "Venda em Boston. De qual anúncio veio?",
+   "url": "https://www.instagram.com/reel/DgxjARzpQkz/",
+   "reach": 10,
+   "views": 13,
+   "likes": 6,
+   "comments": 0,
+   "saves": 3,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-11",
+   "type": "Reel",
+   "region": "Portugal e Espanha",
+   "title": "Negócio em euro: a sua fatura mudou de preço",
+   "url": "https://www.instagram.com/reel/DgzzI6Mh1MC/",
+   "reach": 11,
+   "views": 18,
+   "likes": 8,
+   "comments": 3,
+   "saves": 3,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-11",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "Anúncios no Google: a busca muda em dezembro",
+   "url": "https://www.instagram.com/reel/Dg0BYdRKxiI/",
+   "reach": 7,
+   "views": 15,
+   "likes": 2,
+   "comments": 0,
+   "saves": 2,
+   "shares": 0
+  }
+ ],
+ "queue": [
+  {
+   "date": "2026-12-12",
+   "time": "12h",
+   "type": "Reel",
+   "region": "Brasil",
+   "title": "Marketing para pequenas empresas: parcelado ou Pix no anúncio de Natal"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "19h",
+   "type": "Reel",
+   "region": "Austrália",
+   "title": "Negócio na Austrália: o cliente sai de férias"
+  }
+ ]
 }
