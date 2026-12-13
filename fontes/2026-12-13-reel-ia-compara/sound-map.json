@@ -1,0 +1,163 @@
+{
+ "peca": "2026-12-13 12h reel Brasil IA que compara compras (tráfego pago)",
+ "fps": 30,
+ "frames": 900,
+ "cues": [
+  {
+   "frame": 33,
+   "type": "riser",
+   "hero": true,
+   "what": "gancho e número principal: dolly zoom (vertigo) trava no card 43,9%"
+  },
+  {
+   "frame": 135,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 1 e celular entra (phone)"
+  },
+  {
+   "frame": 145,
+   "type": "click",
+   "hero": false,
+   "what": "rótulo Limite de preço (phone)"
+  },
+  {
+   "frame": 154,
+   "type": "click",
+   "hero": false,
+   "what": "rótulo Pagamento (phone)"
+  },
+  {
+   "frame": 163,
+   "type": "click",
+   "hero": false,
+   "what": "rótulo Entrega (phone)"
+  },
+  {
+   "frame": 270,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 2"
+  },
+  {
+   "frame": 279,
+   "type": "tick",
+   "hero": false,
+   "what": "barra Classes A e B 49,5%"
+  },
+  {
+   "frame": 285,
+   "type": "tick",
+   "hero": false,
+   "what": "barra Classe C 42,1%"
+  },
+  {
+   "frame": 291,
+   "type": "tick",
+   "hero": false,
+   "what": "barra Classes D e E 43,1%"
+  },
+  {
+   "frame": 405,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 3"
+  },
+  {
+   "frame": 414,
+   "type": "pop",
+   "hero": false,
+   "what": "check 1"
+  },
+  {
+   "frame": 420,
+   "type": "pop",
+   "hero": false,
+   "what": "check 2"
+  },
+  {
+   "frame": 426,
+   "type": "pop",
+   "hero": false,
+   "what": "check 3"
+  },
+  {
+   "frame": 540,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 4"
+  },
+  {
+   "frame": 552,
+   "type": "click",
+   "hero": false,
+   "what": "cartão página completa"
+  },
+  {
+   "frame": 561,
+   "type": "click",
+   "hero": false,
+   "what": "cartão preço sob consulta"
+  },
+  {
+   "frame": 675,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 5"
+  },
+  {
+   "frame": 687,
+   "type": "thump",
+   "hero": false,
+   "what": "cartão anúncio, página, WhatsApp"
+  },
+  {
+   "frame": 810,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição para o CTA"
+  },
+  {
+   "frame": 824,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 1 de RAIO-X (type)"
+  },
+  {
+   "frame": 827,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 2 de RAIO-X (type)"
+  },
+  {
+   "frame": 830,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 3 de RAIO-X (type)"
+  },
+  {
+   "frame": 833,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 4 de RAIO-X (type)"
+  },
+  {
+   "frame": 836,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 5 de RAIO-X (type)"
+  },
+  {
+   "frame": 839,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 6 de RAIO-X (type)"
+  },
+  {
+   "frame": 843,
+   "type": "stamp",
+   "hero": true,
+   "what": "CTA: Comenta RAIO-X"
+  }
+ ]
+}

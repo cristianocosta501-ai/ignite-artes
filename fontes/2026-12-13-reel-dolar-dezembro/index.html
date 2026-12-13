@@ -1,0 +1,58 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=style.css>
+<style>
+.src{font-size:32px;color:#9a9aa2;font-weight:500;margin-top:26px}.alt .src{color:#fff}
+.ph{align-self:center;margin-top:90px;position:relative;perspective:1600px}
+.phb{width:360px;height:640px;border-radius:52px;background:#050505;border:10px solid #2E2E2E;box-shadow:0 40px 120px rgba(0,0,0,.6);overflow:hidden;position:relative}
+.scr{position:absolute;inset:12px;border-radius:40px;overflow:hidden;background:#141416}
+.feed{position:absolute;left:16px;right:16px;top:0}
+.res{height:150px;margin-bottom:16px;border-radius:20px;background:#232328;padding:20px}
+.res i{display:block;height:14px;border-radius:7px;background:#3d3d44;width:70%}.res i+i{width:45%;margin-top:12px}
+.res.ad{background:#FA581A}.res.ad i{background:#ffd2bd}
+.lab{position:absolute;left:50%;top:-44px;transform:translateX(-50%);background:#F5F2EC;color:#16130F;font-size:60px;font-weight:900;padding:18px 40px;border-radius:99px;white-space:nowrap;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.bc{margin-top:26px}
+.bc .ch{font-size:38px;margin-top:14px}.bc .ch span:first-child{width:130px}.bc .ch .vv{width:190px;font-size:38px;white-space:nowrap;text-align:right}.bc .ch .tr{height:46px}
+.bc .ch .tr div{width:0;background:#6b3a22}.bc .ch.top .tr div{background:#FA581A}
+.peak{display:inline-block;align-self:flex-start;white-space:nowrap;background:#FA581A;color:#fff;font-size:58px;font-weight:900;padding:16px 32px;border-radius:24px;margin-top:22px;transform-origin:20% 50%}
+.row .v{white-space:nowrap}
+.res2{display:inline-block;align-self:flex-start;background:#F5F2EC;color:#16130F;font-size:56px;font-weight:900;padding:18px 34px;border-radius:24px;margin-top:30px;transform:rotate(-2deg)}
+.alt .chk u{background:#08080A}
+.cur{display:inline-block;width:.5em;height:.9em;background:#fff;vertical-align:-0.08em;margin-left:4px}
+</style>
+<div id=root></div><script src=engine.js></script><script>
+const FEED=Array.from({length:14},(_,i)=>`<div class="res ${i%4===0?'ad':''}"><i></i><i></i></div>`).join('');
+const D=[['30/11',5.5501],['01/12',5.5686],['02/12',5.5912],['03/12',5.6065],['04/12',5.6934],['07/12',5.6706],['08/12',5.7726],['09/12',5.6853],['10/12',5.7344],['11/12',5.7407]];
+init([
+{html:`<h1 data-t>Negócio nos EUA: <span class="hl">em dólar, a sua fatura mudou.</span></h1>
+<div class="ph"><div class="phb" data-phb><div class="scr"><div class="feed" data-feed>${FEED}${FEED}</div></div></div><div class="lab txt" data-lab>US$ 1 = R$ 5,74</div></div>
+<div class="src txt" style="align-self:center">PTAX de 11/12/2026 · Banco Central do Brasil</div>`,
+ fx(L,el,t){const f=t*30,r=eo(f/14),b=el.querySelector('[data-phb]');
+  const y=(1-r)*1100,ry=-38*(1-eo(f/14)),rz=-8*(1-eo(f/14));const sh=f>=14&&f<21?((f%2?1:-1)*6*(1-(f-14)/7)):0;
+  b.style.transform=f<21?`translate(${sh}px,${y}px) rotateY(${ry}deg) rotateZ(${rz}deg)`:'none';
+  let off=0;for(let i=0;i<Math.min(f,26);i++)off+=70*(1-i/26);el.querySelector('[data-feed]').style.transform=`translateY(${-(off%2600)}px)`;
+  const sp=clamp(26-f,0,26)/26*6;el.querySelector('[data-feed]').style.filter=sp>.2?`blur(${sp}px)`:'none';
+  const lb=el.querySelector('[data-lab]'),q=clamp((f-30)/3);lb.style.opacity=q>0?1:0;lb.style.transform=`translateX(-50%) scale(${q<1?1.3-.3*eo(q):1})`}},
+{html:`<h2 data-t>O dólar em dezembro, <span class="hl">dia a dia:</span></h2>
+<div class="bc">${D.map(([n,v],i)=>`<div class="ch ${i===9?'top':''}"><span class="txt">${n}</span><div class="tr"><div data-bw="${Math.round((v-5.4)/(5.8-5.4)*100)}"></div></div><span class="vv txt">R$ ${v.toFixed(2).replace('.',',')}</span></div>`).join('')}</div>
+<div class="peak" data-pk><span class="txt">+3,4% de 30/11 a 11/12</span></div>
+<div class="src txt">PTAX de venda · Banco Central do Brasil · eixo a partir de R$ 5,40</div>`,
+ fx(L,el){const f=L*30;[...el.querySelectorAll('[data-bw]')].forEach((b,i)=>{const a=2+i*3,p=clamp((f-a)/6);const e=p<1?(1-Math.pow(1-p,3))*(1+.08*Math.sin(p*Math.PI)):1;b.style.width=(+b.dataset.bw*e)+'%'});
+  const k=el.querySelector('[data-pk]'),q=clamp((f-33)/3);k.style.opacity=q>0?1:0;k.style.transform=q<1?`scale(${1.35-.35*eo(q)}) rotate(${-4*(1-q)}deg)`:'none'}},
+{html:`<h2 data-t>A mesma fatura <span class="hl">de R$ 5.000, em dólar:</span></h2>
+<div class="card" data-in=".4"><div class="row"><span class="txt">30/11 (R$ 5,55)</span><span class="v txt">US$ 901</span></div><div class="row" style="margin-top:22px"><span class="txt">11/12 (R$ 5,74)</span><span class="v txt">US$ 871</span></div></div>
+<div class="sub txt" data-in=".4">US$ 30 de diferença em 11 dias.</div>
+<div class="ex txt" data-in=".4">fatura de exemplo ilustrativo</div>`},
+{alt:1,html:`<h2 data-t>A conta de todo mês:</h2>
+<div class="chk" data-in=".3"><u>✓</u><span class="txt">Fatura da agência em real</span></div>
+<div class="chk" data-in=".5"><u>✓</u><span class="txt">Câmbio do dia do pagamento</span></div>
+<div class="chk" data-in=".7"><u>✓</u><span class="txt">Custo por venda em dólar</span></div>`},
+{html:`<h2 data-t>Câmbio sobe e cai. <span class="hl">Decida pela venda.</span></h2>
+<div class="card" data-in=".4"><div class="row"><span class="txt">Lucro por venda</span><span class="v txt">US$ 60</span></div><div class="row" style="margin-top:22px"><span class="txt">Custo por venda</span><span class="v txt">US$ 45</span></div></div>
+<div class="res2 txt" data-in=".7">Sobram US$ 15 por venda</div>
+<div class="ex txt" data-in=".7">exemplo ilustrativo</div>`},
+{html:`<h2 data-t>Time no Brasil, <span class="hl">no seu fuso.</span></h2>
+<div class="grid2" data-in=".3">${clockHTML(18,'São Paulo','18h')}${clockHTML(16,'Miami e Orlando','16h')}</div>
+<div class="sub txt" data-in=".5">Relatório em português, com custo em dólar.</div>`},
+{html:`<div class="end">${LOGO}<h2 data-t>Quer essa conta em dólar no seu caso?</h2><div class="pill" data-pill>Comenta <span data-ty></span><i class="cur"></i></div><div class="hand">@ignit.agency</div></div>`,
+ fx(L,el){const p=el.querySelector('[data-pill]'),a=eo((L-.3)/.2);p.style.opacity=a;const W='CÂMBIO',keys=[14,17,20,23,26,29];const f=Math.round(L*30);const n=keys.filter(k=>f>=k).length;el.querySelector('[data-ty]').textContent=W.slice(0,n);
+  el.querySelector('.cur').style.display=n<W.length?'inline-block':'none';const s=clamp((L-33/30)/(5/30));p.style.transform=L>=33/30&&s<1?`scale(${1.15-.15*eo(s)})`:'none'}}
+]);</script>
