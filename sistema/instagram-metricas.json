@@ -1,5 +1,5 @@
 {
-"fetchedAt": "2026-12-12T08:32:00Z",
+"fetchedAt": "2026-12-13T08:30:00Z",
 "source": "Metricool",
 "profile": "ignit.agency",
 "followers": 64,
@@ -595,8 +595,14 @@
 {
 "d": "2026-12-11",
 "followers": 64,
-"reach": 19,
-"views": 88
+"reach": 20,
+"views": 91
+},
+{
+"d": "2026-12-12",
+"followers": 64,
+"reach": 17,
+"views": 43
 }
 ],
 "posts": [
@@ -983,8 +989,8 @@
 "region": "Brasil",
 "title": "Tráfego pago por dentro: um dia de operação",
 "url": "https://www.instagram.com/reel/DgFqxNipN7p/",
-"reach": 27,
-"views": 52,
+"reach": 28,
+"views": 54,
 "likes": 13,
 "comments": 0,
 "saves": 7,
@@ -1412,8 +1418,8 @@
 "region": "Brasil",
 "title": "Por que a plataforma não sabe quem comprou",
 "url": "https://www.instagram.com/p/Dgn4WgLJfXG/",
-"reach": 14,
-"views": 32,
+"reach": 15,
+"views": 33,
 "likes": 8,
 "comments": 0,
 "saves": 3,
@@ -1464,8 +1470,8 @@
 "region": "Brasil",
 "title": "Seus anúncios no Instagram dormem às 19h?",
 "url": "https://www.instagram.com/reel/DgsSxgPuFqI/",
-"reach": 35,
-"views": 59,
+"reach": 39,
+"views": 64,
 "likes": 9,
 "comments": 0,
 "saves": 3,
@@ -1516,8 +1522,8 @@
 "region": "Brasil",
 "title": "Meta Ads: o que pode ter ligado sem você saber",
 "url": "https://www.instagram.com/p/Dgu3mhpG-9G/",
-"reach": 13,
-"views": 37,
+"reach": 14,
+"views": 42,
 "likes": 9,
 "comments": 0,
 "saves": 5,
@@ -1529,8 +1535,8 @@
 "region": "Brasil",
 "title": "Como anunciar na semana do 13º no bolso",
 "url": "https://www.instagram.com/reel/DgxcQNkBSy0/",
-"reach": 10,
-"views": 21,
+"reach": 11,
+"views": 22,
 "likes": 7,
 "comments": 0,
 "saves": 3,
@@ -1542,8 +1548,8 @@
 "region": "EUA",
 "title": "Venda em Boston. De qual anúncio veio?",
 "url": "https://www.instagram.com/reel/DgxjARzpQkz/",
-"reach": 10,
-"views": 13,
+"reach": 11,
+"views": 14,
 "likes": 6,
 "comments": 0,
 "saves": 3,
@@ -1555,11 +1561,11 @@
 "region": "Portugal e Espanha",
 "title": "Negócio em euro: a sua fatura mudou de preço",
 "url": "https://www.instagram.com/reel/DgzzI6Mh1MC/",
-"reach": 11,
-"views": 18,
+"reach": 13,
+"views": 19,
 "likes": 8,
 "comments": 3,
-"saves": 3,
+"saves": 4,
 "shares": 0
 },
 {
@@ -1568,28 +1574,54 @@
 "region": "Brasil",
 "title": "Anúncios no Google: a busca muda em dezembro",
 "url": "https://www.instagram.com/reel/Dg0BYdRKxiI/",
-"reach": 7,
-"views": 15,
-"likes": 2,
+"reach": 10,
+"views": 24,
+"likes": 6,
 "comments": 0,
-"saves": 2,
+"saves": 3,
+"shares": 0
+},
+{
+"date": "2026-12-12",
+"type": "Reel",
+"region": "Austrália",
+"title": "Negócio na Austrália: o cliente sai de férias",
+"url": "https://www.instagram.com/reel/Dg3VHyju4re/",
+"reach": 3,
+"views": 6,
+"likes": 1,
+"comments": 0,
+"saves": 1,
+"shares": 0
+},
+{
+"date": "2026-12-12",
+"type": "Reel",
+"region": "Brasil",
+"title": "Marketing para pequenas empresas: parcelado ou Pix no anúncio de Natal",
+"url": "https://www.instagram.com/reel/Dg2lIsLPXQB/",
+"reach": 8,
+"views": 13,
+"likes": 5,
+"comments": 0,
+"saves": 3,
 "shares": 0
 }
 ],
 "queue": [
 {
-"date": "2026-12-12",
+"date": "2026-12-13",
 "time": "12h",
 "type": "Reel",
 "region": "Brasil",
-"title": "Marketing para pequenas empresas: parcelado ou Pix no anúncio de Natal"
+"title": "Tráfego pago em 2026: a IA vai comparar a sua loja"
 },
 {
-"date": "2026-12-12",
-"time": "19h",
+"date": "2026-12-13",
+"time": "18h",
 "type": "Reel",
-"region": "Austrália",
-"title": "Negócio na Austrália: o cliente sai de férias"
+"region": "EUA",
+"title": "Negócio nos EUA: em dólar, a sua fatura mudou"
 }
 ]
 }
