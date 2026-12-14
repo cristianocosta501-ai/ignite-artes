@@ -110,3 +110,8 @@
 - Pista fora da regra (post não aberto, fora dos temas, sem comentário pronto): Oleg Shchegolev, cofundador da Semrush, publicou uma despedida da empresa, link dado pelo resumo do Search Engine Roundtable de 10/12/2026; pelo ID, a publicação é de 09/12. Em inglês. https://www.linkedin.com/posts/oleg-shchegolev_semrush-thank-you-it-was-an-unbelievable-share-7536432159042158592-jP2M/
 - Vigésimo dia útil seguido sem post (quatro semanas inteiras): a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
 - Lista de alvos sem alterações; nenhum nome novo nesta semana.
+
+## 2026-12-14 (segunda)
+- Nenhum post sugerido. Quatro buscas (Meta Ads, Google Ads, mídia paga, tráfego pago, Natal, varejo, CAC, atribuição, criativo, Cide-Digital e prefixos de ID das publicações de 12 a 14/12) só devolveram posts do LinkedIn de 2017 a meados de 2026, páginas de perfil e artigos antigos. A abertura da página do Meio & Mensagem no LinkedIn falhou por permissão de leitura não concedida nesta execução. Nada foi completado com post antigo.
+- Vigésimo primeiro dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
+- Lista de alvos sem alterações; nenhum nome novo nesta semana.
