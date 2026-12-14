@@ -1,5 +1,5 @@
 {
-"fetchedAt": "2026-12-13T08:30:00Z",
+"fetchedAt": "2026-12-14T08:35:00Z",
 "source": "Metricool",
 "profile": "ignit.agency",
 "followers": 64,
@@ -603,6 +603,12 @@
 "followers": 64,
 "reach": 17,
 "views": 43
+},
+{
+"d": "2026-12-13",
+"followers": 63,
+"reach": 12,
+"views": 55
 }
 ],
 "posts": [
@@ -1470,8 +1476,8 @@
 "region": "Brasil",
 "title": "Seus anúncios no Instagram dormem às 19h?",
 "url": "https://www.instagram.com/reel/DgsSxgPuFqI/",
-"reach": 39,
-"views": 64,
+"reach": 40,
+"views": 65,
 "likes": 9,
 "comments": 0,
 "saves": 3,
@@ -1497,7 +1503,7 @@
 "title": "Negócio na Austrália: o Natal é no verão",
 "url": "https://www.instagram.com/reel/Dgvm53xTDJq/",
 "reach": 23,
-"views": 49,
+"views": 51,
 "likes": 8,
 "comments": 0,
 "saves": 4,
@@ -1535,8 +1541,8 @@
 "region": "Brasil",
 "title": "Como anunciar na semana do 13º no bolso",
 "url": "https://www.instagram.com/reel/DgxcQNkBSy0/",
-"reach": 11,
-"views": 22,
+"reach": 12,
+"views": 23,
 "likes": 7,
 "comments": 0,
 "saves": 3,
@@ -1548,8 +1554,8 @@
 "region": "EUA",
 "title": "Venda em Boston. De qual anúncio veio?",
 "url": "https://www.instagram.com/reel/DgxjARzpQkz/",
-"reach": 11,
-"views": 14,
+"reach": 12,
+"views": 16,
 "likes": 6,
 "comments": 0,
 "saves": 3,
@@ -1562,7 +1568,7 @@
 "title": "Negócio em euro: a sua fatura mudou de preço",
 "url": "https://www.instagram.com/reel/DgzzI6Mh1MC/",
 "reach": 13,
-"views": 19,
+"views": 20,
 "likes": 8,
 "comments": 3,
 "saves": 4,
@@ -1574,8 +1580,8 @@
 "region": "Brasil",
 "title": "Anúncios no Google: a busca muda em dezembro",
 "url": "https://www.instagram.com/reel/Dg0BYdRKxiI/",
-"reach": 10,
-"views": 24,
+"reach": 11,
+"views": 28,
 "likes": 6,
 "comments": 0,
 "saves": 3,
@@ -1587,11 +1593,11 @@
 "region": "Austrália",
 "title": "Negócio na Austrália: o cliente sai de férias",
 "url": "https://www.instagram.com/reel/Dg3VHyju4re/",
-"reach": 3,
-"views": 6,
-"likes": 1,
+"reach": 11,
+"views": 23,
+"likes": 4,
 "comments": 0,
-"saves": 1,
+"saves": 3,
 "shares": 0
 },
 {
@@ -1606,22 +1612,48 @@
 "comments": 0,
 "saves": 3,
 "shares": 0
+},
+{
+"date": "2026-12-13",
+"type": "Reel",
+"region": "Brasil",
+"title": "Tráfego pago em 2026: a IA vai comparar a sua loja",
+"url": "https://www.instagram.com/reel/Dg5KiwtTeL6/",
+"reach": 7,
+"views": 14,
+"likes": 2,
+"comments": 0,
+"saves": 1,
+"shares": 0
+},
+{
+"date": "2026-12-13",
+"type": "Reel",
+"region": "EUA",
+"title": "Negócio nos EUA: em dólar, a sua fatura mudou",
+"url": "https://www.instagram.com/reel/Dg5zDBdN9Vk/",
+"reach": 4,
+"views": 5,
+"likes": 1,
+"comments": 0,
+"saves": 0,
+"shares": 0
 }
 ],
 "queue": [
 {
-"date": "2026-12-13",
-"time": "12h",
+"date": "2026-12-14",
+"time": "10h",
 "type": "Reel",
-"region": "Brasil",
-"title": "Tráfego pago em 2026: a IA vai comparar a sua loja"
+"region": "Portugal e Espanha",
+"title": "Negócio em Portugal e Espanha: a Black Friday acabou"
 },
 {
-"date": "2026-12-13",
-"time": "18h",
-"type": "Reel",
-"region": "EUA",
-"title": "Negócio nos EUA: em dólar, a sua fatura mudou"
+"date": "2026-12-14",
+"time": "12h",
+"type": "Carrossel",
+"region": "Brasil",
+"title": "Anúncios no Google: Natal no balcão"
 }
 ]
 }
