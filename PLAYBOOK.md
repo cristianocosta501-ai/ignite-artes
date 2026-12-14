@@ -10,12 +10,12 @@ Calendário contínuo, sem data de término. Revisão de rumo com o Cristiano to
 - Todo post leva mídia própria: imagem estática (PNG 1080x1350, renderizada em 2x) ou carrossel (PDF 1080x1350). Nada de post só com texto.
 
 ## 2. Mix semanal
+Decisão do Cristiano em 14/12/2026: o perfil não fala de cases (nem de clientes nem de operações anteriores); o foco é tendências e novidades do marketing.
 | Tipo | Quantidade | Exemplo |
 |---|---|---|
-| Notícia ou caso de outra empresa, com opinião | 2 | mudança de plataforma, campanha de marca, pesquisa de mercado |
-| Método ou bastidor de quem opera | 1 | carrossel de checagens, painel, rotina de auditoria |
-| Experiência própria do Cristiano | 1 | resultados reais da seção 5, decisão que ele tomou |
-| Ignit Agency | 1 | bastidor ou oferta (RAIO-X); um por semana, sempre |
+| Notícia, tendência ou novidade do marketing, com opinião | 3 | mudança de plataforma, pesquisa de mercado, movimento de mídia ou varejo |
+| Método ou leitura prática ligada a uma tendência | 1 | o que conferir na conta diante de uma mudança |
+| Ignit Agency | 1 | bastidor ou oferta (RAIO-X); um por semana, sempre, sem case de cliente |
 Formatos na semana: pelo menos 2 carrosséis e 2 estáticos.
 
 ## 3. Pesquisa
@@ -32,6 +32,7 @@ Formatos na semana: pelo menos 2 carrosséis e 2 estáticos.
 - Remover caracteres invisíveis (U+00AD, U+180E, U+200B a U+200F, U+202A a U+202E, U+2060 a U+206F, U+FEFF) de todo texto.
 
 ## 5. Fatos que podem ser citados
+Desde 14/12/2026 estes resultados não viram pauta de case. Servem só como referência interna, se o Cristiano pedir.
 - Operação de apostas (EstrelaBet; desde 03/12/2026 citar SEM a marca e sempre como caso anterior à MP 1.394/2026, que proibiu a publicidade de apostas): operação saiu de "não entregava" para R$30 milhões em resultado de mídia (programática, Meta, Google, Kwai, X) com CAC de R$69; time de parceiros com mais de R$5 milhões e CAC perto de R$80 por novo apostador com primeiro depósito.
 - Sullato (Veículos e Vans e Micros): CPL de R$7 com R$4 mil por mês somando 2 contas; 10 a 18 contatos por dia. Fechamento de venda não era informado pelo cliente.
 - Angiclin: +49% em marcações e +63% em contatos para consultas, com R$1 mil por mês, só Google Ads.

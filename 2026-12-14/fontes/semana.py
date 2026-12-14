@@ -325,3 +325,108 @@ b = f"""<div class="org" style="left:1180px;top:0;height:auto"></div>{chip("Arti
 {ab(IA, 1150, 300, 2.5, 1.04)}"""
 w("art_capa", P2(b, "fr wide"))
 print("ok")
+
+# =================== 18/12 · Carrossel Cenp-Meios (tendência) — substitui CMais ===================
+NM = "Mercado · compra de mídia"; TM = 8
+FM = "Fonte: Painel Cenp-Meios via Propmark, 10.12.26 · telas ilustrativas"
+X3 = """
+.hb{font-family:"IT"}
+.hb .r{display:grid;grid-template-columns:190px 1fr 110px;align-items:center;gap:14px;padding:9px 0}
+.hb .r span{font-family:"ID";font-weight:600;font-size:28px;letter-spacing:-.02em}
+.hb .r i{display:block;height:34px;border-radius:8px;background:#C9C6BE}
+.hb .r i.o{background:#D9480F}.hb .r i.k{background:#141518}
+.hb .r b{font-family:"ID";font-weight:700;font-size:30px;text-align:right}
+.gm{font-family:"IT";font-size:19px}
+.gm .t{display:flex;gap:8px;margin-bottom:12px}.gm .t span{background:#F1F2F4;border-radius:8px;padding:5px 10px;font-size:16px;font-weight:600}
+.gm .t span.on{background:#141518;color:#fff}
+.gm .rw{display:grid;grid-template-columns:1fr 110px 110px;padding:9px 0;border-bottom:1.5px solid #F1EFEA}
+.gm .rw:last-child{border:0}.gm .rw.h{font-family:"MO";font-size:14px;color:#6B6E73;text-transform:uppercase;letter-spacing:.06em}
+"""
+def P3(body, cls="fr"): return P(body, X2 + X3, cls)
+def hb(rows, w_=900):
+    mx = max(v for _, v, _ in rows)
+    r = "".join(f'<div class="r"><span>{n}</span><i class="{c}" style="width:{v/mx*100:.0f}%"></i><b>{str(v).replace(".", ",")}%</b></div>' for n, v, c in rows)
+    return f'<div class="pn hb" style="width:{w_}px"><div class="hd"><span>Compra de mídia por agências · jan a set 2026</span><span>% do total</span></div>{r}</div>'
+
+b = f"""{org(470)}{chip(NM)}{logo()}
+{big("Internet", 150, 170, OR)}{big("passou a TV", 315, 118)}{av(870, 290, 150, 6)}
+{sub("na compra de mídia das agências no Brasil.", 470, 36)}
+{ab(hb([("Internet", 41.6, "o"), ("TV", 39.5, "k")], 620), 50, 560, -3, 1.1)}
+{tag("R$ 21,9 bi", "w", 700, 760, 4, 44)}{tag("+12,8%", "k", 760, 860, -3, 44)}
+{blk("41,6% contra 39,5%,", 1040, 60, -1.5)}{blk("de <em>janeiro a setembro</em>", 1118, 76, 1)}
+{pill("arrasta para ver o resto →", 1204, 66, -2, 36)}{dots(1, TM)}"""
+w("cmd_01", P3(b))
+
+b = f"""{chip(NM)}{logo()}
+{big("Os meios", 150, 160)}{sub("Painel Cenp-Meios, 307 agências.", 310, 42)}
+{ab(hb([("Internet", 41.6, "o"), ("TV", 39.5, "k"), ("Exterior", 13.4, ""), ("Rádio", 3.6, ""), ("Jornal", 1.3, ""), ("Cinema", 0.3, ""), ("Revista", 0.3, "")]), 60, 430, -1.5)}
+{tag("internet: R$ 9,1 bi", "o", 62, 900, -3, 38)}{tag("TV: R$ 8,7 bi", "k", 480, 920, 2, 38)}
+{blk("o digital lidera,", 1040, 60, -1.5)}{blk("mas a TV <em>segue perto</em>", 1118, 76, 1)}
+{pill("e o total cresceu →", 1204, 66, -2, 36)}{dots(2, TM)}{nxt()}"""
+w("cmd_02", P3(b))
+
+b = f"""{org(470)}{chip(NM)}{logo()}
+{big("R$ 21,9", 150, 190)}{big("bilhões", 345, 124, OR)}
+{sub("comprados por agências em nove meses.", 490, 40)}
+{card('<div class="n">+12,8%</div><div><b>de janeiro a setembro</b><small>segundo o painel</small></div>', 60, 580, -3, 560)}
+{card('<div class="n">+15,8%</div><div><b>no primeiro semestre</b><small>R$ 13,8 bi</small></div>', 140, 740, 2.5, 560)}
+{tag("ano de Copa do Mundo", "w", 640, 600, 4, 34)}
+{blk("mais verba no mercado,", 1040, 60, -1.5)}{blk("leilão <em>mais disputado</em>", 1118, 76, 1)}
+{pill("mas tem um detalhe →", 1204, 66, -2, 36)}{dots(3, TM)}{nxt()}"""
+w("cmd_03", P3(b))
+
+GER = '''<div class="pn gm" style="width:600px"><div class="hd"><span>Gerenciador de anúncios · ilustrativo</span></div>
+<div class="t"><span class="on">Campanhas</span><span>Conjuntos</span><span>Anúncios</span></div>
+<div class="rw h"><span>campanha</span><span>gasto</span><span>compra</span></div>
+<div class="rw"><span>Loja Exemplo · vendas</span><span>R$ 4.200</span><span>direta</span></div>
+<div class="rw"><span>Loja Exemplo · remarketing</span><span>R$ 1.300</span><span>direta</span></div>
+<div class="rw"><span>Clínica Exemplo · leads</span><span>R$ 900</span><span>direta</span></div></div>'''
+b = f"""{chip(NM)}{logo()}
+{big("O painel<br>não vê tudo", 150, 128)}{sub("Só mede o que passa por agência.", 430, 42)}
+{ab(GER, 60, 560, -2.5)}
+{tag("compra direta: fora do painel", "o", 520, 880, 3, 34)}
+{tag("Google · Meta · TikTok", "k", 640, 540, -3, 32)}
+{blk("a fatia real do digital", 1040, 60, -1.5)}{blk("é <em>maior</em> que 41,6%", 1118, 76, 1)}
+{pill("o que eu faria com isso →", 1204, 66, -2, 36)}{dots(4, TM)}{nxt()}"""
+w("cmd_04", P3(b))
+
+b = f"""{org(470)}{chip(NM)}{logo()}
+{tag("1", "o", 62, 150, -3, 44)}
+{big("Conte com<br>leilão caro", 240, 140)}{sub("Mais verba no digital disputa o mesmo usuário.", 520, 38, "right:140px")}
+{card('<div><b>CPM e CPC sobem quando a verba cresce</b><small>sem a campanha mudar</small></div>', 60, 650, -3, 620)}
+{card('<div><b>meta de custo por venda revista no 1º tri</b><small>e não herdada de 2026</small></div>', 120, 800, 2.5, 640)}
+{blk("plano de 2027 com", 1040, 60, -1.5)}{blk("mídia <em>mais cara</em>", 1118, 76, 1)}
+{dots(5, TM)}{nxt()}"""
+w("cmd_05", P3(b))
+
+CMP = '''<div class="pn" style="width:900px"><div class="hd"><span>Mesma régua para os meios · ilustrativo</span></div>
+<table class="tb" style="font-size:28px"><tr><th>meio</th><th>mede</th><th>régua comum</th></tr>
+<tr><td>Digital</td><td>clique, venda</td><td><span class="mt a">custo por venda</span></td></tr>
+<tr><td>TV</td><td>audiência</td><td><span class="mt a">venda incremental</span></td></tr>
+<tr><td>Exterior</td><td>impacto</td><td><span class="mt a">busca de marca na praça</span></td></tr></table></div>'''
+b = f"""{chip(NM)}{logo()}
+{tag("2", "o", 62, 150, -3, 44)}
+{big("Mesma<br>régua", 240, 160)}{sub("TV e digital comparados pelo resultado.", 520, 40)}
+{ab(CMP, 60, 640, -1.5)}
+{blk("audiência e clique", 1040, 60, -1.5)}{blk("não se <em>comparam</em> direto", 1118, 76, 1)}
+{dots(6, TM)}{nxt()}"""
+w("cmd_06", P3(b))
+
+MAPA = '<div class="map"><div class="rd" style="left:0;right:0;top:200px;height:16px"></div><div class="rd" style="top:0;bottom:0;left:300px;width:14px"></div><div class="ci"></div><div class="pin"></div><div class="lb">praça com painel · ilustrativo</div></div>'
+b = f"""{org(470)}{chip(NM)}{logo()}
+{tag("3", "o", 62, 150, -3, 44)}
+{big("Teste o<br>incremento", 240, 140)}{sub("Onde não dá para medir por clique.", 520, 40)}
+{ab(MAPA, 60, 600, -2.5, .9)}
+{card('<div><b>praça com mídia × praça sem</b><small>busca de marca e venda</small></div>', 560, 700, 3, 460)}
+{blk("verba que não se mede", 1040, 60, -1.5, 54)}{blk("por venda pede <em>teste</em>", 1118, 76, 1, 54)}
+{dots(7, TM)}{nxt()}"""
+w("cmd_07", P3(b))
+
+b = f"""{chip(NM)}{logo()}{av(60, 150, 200, -5)}
+{blk("a sua verba de 2027", 400, 60, -1.5, 66)}{blk("já está dividida", 490, 76, 1, 66)}{blk("<em>por meio</em>?", 580, 60, -1, 66)}
+{card('<div class="n">A</div><div><b>já dividi pelo resultado</b></div>', 60, 730, -3, 440)}
+{card('<div class="n">B</div><div><b>repete 2026</b></div>', 540, 760, 3, 400)}
+{pill("me conta nos comentários →", 940, 66, -2, 44)}
+{ft(FM, 90)}{dots(8, TM)}"""
+w("cmd_08", P3(b, "fr o"))
+print("ok cmd")

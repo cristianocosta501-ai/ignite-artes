@@ -72,22 +72,23 @@ O seu painel de mídia responde a essas quatro perguntas?
 
 #dashboard #bi #midiapaga #performance"""
 
-P5 = """Na CMais, empresa de cuidado de idosos, os contatos cresceram 58% e a contratação de acompanhantes e enfermeiros cresceu 47%.
+P5 = """De janeiro a setembro, a internet ficou com a maior fatia da compra de mídia feita por agências no Brasil: 41,6%, contra 39,5% da TV.
 
-Os dois números contam coisas diferentes. Contato mostra interesse. Contratação mostra que a família decidiu e fechou o serviço. Em cuidado de idosos, essa distância costuma ser grande, porque a família pesquisa, compara e conversa antes de contratar.
+Os números são do Painel Cenp-Meios, divulgados pela Propmark em 10 de dezembro. As 307 agências do painel compraram R$ 21,9 bilhões em mídia no período, alta de 12,8%. A internet somou R$ 9,1 bilhões e a TV, R$ 8,7 bilhões. Mídia exterior ficou com 13,4%, rádio com 3,6% e jornal com 1,3%.
 
-Na minha leitura, o dado que mais diz é o ritmo. Quando a contratação cresce quase no mesmo passo que o contato, o crescimento não veio de lead vazio. Por isso defendo que conta de serviço meça até a contratação sempre que der. Se a plataforma só recebe o contato, ela aprende a buscar quem preenche formulário.
+Há um detalhe importante. O painel mede só o que passa por agência. A verba que o anunciante compra direto no Google, na Meta e no TikTok fica de fora, e é ali que está boa parte das contas médias e pequenas. Na minha leitura, a fatia real do digital é maior do que a do painel.
 
-O que eu defendo para esse tipo de serviço:
+O que eu levo disso para o planejamento de 2027:
 
-1. Contato como sinal de leitura, e não como meta final
-2. Contratação registrada no CRM com a origem do contato
-3. Comparação mensal entre o ritmo de contatos e o de contratações
-4. Verba revisada pelo custo por contratação
+1. Mais verba no digital deixa o leilão mais disputado, então a meta de custo por venda precisa ser revista
+2. TV e digital comparados pelo mesmo critério de resultado, sempre que der
+3. Verba que não se mede por clique, como TV e exterior, com teste de incremento por praça
 
-A sua conta sabe quantos contatos viram cliente?
+A sua verba de 2027 já está dividida por meio, ou ainda segue a divisão de 2026?
 
-#midiapaga #googleads #growth #saude"""
+#midia #planejamento #midiapaga #marketing"""
+C5 = """Fonte: Propmark, 10/12/2026, "Compra de mídia atinge R$ 21,9 bilhões, alta de 12,8%" (Painel Cenp-Meios, janeiro a setembro de 2026): https://propmark.com.br/agencias/compra-de-midia-atinge-r-219-bilhoes-alta-de-128/
+O painel considera só a compra feita pelas agências participantes."""
 
 ART_T = "A resposta da IA virou prateleira"
 ART = """A resposta da IA virou prateleira
@@ -147,8 +148,8 @@ POSTS = [
  dict(data="2026-12-15", formato="estatico", tema="Natal: 63% preferem a loja física", midia="p_natal.png", documentTitle=None, texto=P2, primeiro_comentario=C2),
  dict(data="2026-12-16", formato="estatico", tema="Nome de campanha que se explica sozinho", midia="p_nomes.png", documentTitle=None, texto=P3, primeiro_comentario=""),
  dict(data="2026-12-17", formato="video", tema="Ignite: o painel que o cliente abre sozinho (RAIO-X)", midia="p_painel_motion.mp4", documentTitle=None, texto=P4, primeiro_comentario=""),
- dict(data="2026-12-18", formato="carrossel", tema="CMais: +47% em contratações", midia="ccm_cmais-47-contratacoes.pdf",
-      documentTitle="CMais: o número que importou foi a contratação", texto=P5, primeiro_comentario=""),
+ dict(data="2026-12-18", formato="carrossel", tema="Internet passou a TV na compra de mídia (Cenp-Meios)", midia="cmd_internet-passou-a-tv.pdf",
+      documentTitle="Internet passou a TV na compra de mídia", texto=P5, primeiro_comentario=C5),
 ]
 for p in POSTS:
     p["hora"] = "08:00"; p["texto"] = limpa(p["texto"]); p["primeiro_comentario"] = limpa(p["primeiro_comentario"])
