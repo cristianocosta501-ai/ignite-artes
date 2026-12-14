@@ -1,0 +1,26 @@
+OK  frame   18 glitch  HERÓI desvio -0.0 frames  gancho: BLACK FRIDAY vira NATAL (glitch) com "Negócio em Portugal e Espanha: a Black Friday acabou."
+OK  frame  135 whoosh        desvio 0.04 frames  transição 1
+OK  frame  144 tick          desvio 0.0 frames  barra Dinamarca (charts)
+OK  frame  150 tick          desvio 0.0 frames  barra EUA (charts)
+OK  frame  159 impact  HERÓI desvio -0.03 frames  número principal: Espanha +293% na Black Friday (charts)
+OK  frame  270 whoosh        desvio 0.04 frames  transição 2
+OK  frame  282 thump         desvio -0.0 frames  cartão citação CCP
+OK  frame  405 whoosh        desvio 0.04 frames  transição 3
+OK  frame  414 pop           desvio -0.01 frames  check 1
+OK  frame  420 pop           desvio -0.01 frames  check 2
+OK  frame  426 pop           desvio -0.01 frames  check 3
+OK  frame  540 whoosh        desvio 0.04 frames  transição 4
+OK  frame  552 click         desvio 0.0 frames  troca 1
+OK  frame  561 click         desvio 0.0 frames  troca 2
+OK  frame  675 whoosh        desvio 0.04 frames  transição 5
+OK  frame  687 thump         desvio -0.0 frames  cartão dezembro x dezembro
+OK  frame  699 tick          desvio 0.0 frames  barras dez/dez
+OK  frame  810 whoosh        desvio 0.04 frames  transição 6
+OK  frame  824 key           desvio 0.0 frames  tecla 1 de RAIO-X (type)
+OK  frame  827 key           desvio 0.0 frames  tecla 2 de RAIO-X (type)
+OK  frame  830 key           desvio 0.0 frames  tecla 3 de RAIO-X (type)
+OK  frame  833 key           desvio 0.0 frames  tecla 4 de RAIO-X (type)
+OK  frame  836 key           desvio 0.0 frames  tecla 5 de RAIO-X (type)
+OK  frame  839 key           desvio 0.0 frames  tecla 6 de RAIO-X (type)
+OK  frame  843 stamp   HERÓI desvio 0.02 frames  CTA: Comenta RAIO-X (negócio em Portugal e Espanha)
+RESULTADO: 25/25 sons no frame (tolerância ±1)

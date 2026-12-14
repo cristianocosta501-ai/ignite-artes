@@ -1,0 +1,62 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=style.css>
+<style>
+.src{font-size:32px;color:#9a9aa2;font-weight:500;margin-top:26px}.alt .src{color:#fff}
+.tag{align-self:center;margin-top:70px;width:900px;background:#F5F2EC;color:#16130F;border-radius:36px;overflow:hidden;box-shadow:0 30px 90px rgba(0,0,0,.65);text-align:center}
+.tag .top{background:#FA581A;color:#fff;font-size:40px;font-weight:900;letter-spacing:.06em;padding:22px 0}
+.tag .lab{font-size:40px;font-weight:700;color:#55524c;margin-top:30px}
+.tag .num{font-size:104px;font-weight:900;letter-spacing:-.04em;line-height:1.05;color:#D9480F;margin-top:6px;white-space:nowrap}
+.tag .dw{font-size:46px;font-weight:900;padding:6px 0 40px}
+.pb{margin-top:40px}
+.pr{margin-top:34px}.pr .nm{display:flex;justify-content:space-between;font-size:46px;font-weight:700}.pr .nm b{font-weight:900;color:#FF7A45;font-size:56px}
+.pr .tr{height:58px;background:#222228;border-radius:16px;margin-top:12px;overflow:hidden}.pr .tr div{height:100%;width:0;background:#6b3a22;border-radius:16px}.pr.top .tr div{background:#FA581A}
+.pr.top .nm span{color:#fff}.pr.top .nm b{font-size:72px}
+.qt{font-size:56px;font-weight:900;line-height:1.15}.qt small{display:block;font-size:34px;font-weight:700;color:#b9b9c0;margin-top:18px;line-height:1.2}
+.chart{margin-top:30px;padding:26px 26px 14px}
+.chart .ax{display:flex;justify-content:space-between;font-size:32px;font-weight:700;color:#b9b9c0;padding:0 10px}
+.sw{display:flex;align-items:center;gap:22px;margin-top:30px}
+.sw .of{flex:1;background:#1c1c21;border:3px solid #34343a;border-radius:28px;padding:30px 26px;font-size:46px;font-weight:700;color:#9a9aa2;text-align:center;position:relative}
+.sw .of:after{content:'';position:absolute;left:14%;right:14%;top:50%;height:6px;background:#FF7A45;transform:rotate(-6deg)}
+.sw .ar{font-size:64px;font-weight:900;color:#FF7A45}
+.sw .on{flex:1;background:#FA581A;border-radius:28px;padding:30px 26px;font-size:46px;font-weight:900;text-align:center}
+.tlr span:first-child{width:330px}
+.cur{display:inline-block;width:.5em;height:.9em;background:#fff;vertical-align:-0.08em;margin-left:4px}
+</style>
+<div id=root></div><script src=engine.js></script><script>
+const BF=[['Dinamarca','+348%',100],['Espanha','+293%',84],['EUA','+212%',61]];
+init([
+{html:`<h1 data-t>Negócio em Portugal e Espanha: <span class="hl">a Black Friday acabou.</span></h1>
+<div class="tag" data-pg><div class="top txt">SEU ANÚNCIO</div><div class="lab txt">ainda está escrito</div><div class="num" data-n>BLACK FRIDAY</div><div class="dw" data-dw>-30% só hoje</div></div>
+<div class="ex txt">anúncio ilustrativo</div>`,
+ fx(L,el,t){const f=t*30,pg=el.querySelector('[data-pg]'),n=el.querySelector('[data-n]'),dw=el.querySelector('[data-dw]'),lb=el.querySelector('.lab');
+  const after=f>=22;n.textContent=after?'NATAL':'BLACK FRIDAY';dw.textContent=after?'presente que chega a tempo':'-30% só hoje';lb.textContent=after?'em dezembro, escreva':'ainda está escrito';
+  if(f>=18&&f<26){const k=(f-18)/8,a=Math.sin(k*Math.PI);const j=((Math.floor(f)*7919)%9-4)*8*(.4+a);
+   pg.style.transform=`translateX(${j}px)`;n.style.textShadow=`${18*(.4+a)}px 0 #FF2A2A, ${-18*(.4+a)}px 0 #2A6BFF`;pg.style.clipPath=`inset(${(Math.floor(f)%3)*6}% 0 0 0)`}
+  else{pg.style.transform='none';n.style.textShadow='none';pg.style.clipPath='none'}}},
+{html:`<h2 data-t>Na Espanha, <span class="hl">a Black Friday vendeu:</span></h2>
+<div class="pb">${BF.map(([n,v,w],i)=>`<div class="pr ${i===1?'top':''}" data-pr><div class="nm"><span class="txt">${n}</span><b class="txt">${v}</b></div><div class="tr"><div data-bw="${w}"></div></div></div>`).join('')}</div>
+<div class="sub txt">faturamento do varejo contra uma sexta comum</div>
+<div class="src txt">Adyen, Black Friday 2026, via Europa Press (02/12/2026)</div>`,
+ fx(L,el){const f=L*30,at=[9,24,15];el.querySelectorAll('[data-pr]').forEach((r,i)=>{const p=clamp((f-at[i])/6);r.style.opacity=f>=at[i]?1:0;
+  const b=r.querySelector('[data-bw]');const e=p<1?(1-Math.pow(1-p,3))*(1+.08*Math.sin(p*Math.PI)):1;b.style.width=(+b.dataset.bw*e)+'%';
+  r.style.transform=p<1&&f>=at[i]?`scale(${(i===1?1.12:1.06)-(i===1?.12:.06)*eo(p)})`:'none'})}},
+{html:`<h2 data-t>Em Portugal, <span class="hl">depois vem a retração.</span></h2>
+<div class="card" data-in=".4"><div class="qt txt">“Após a Black Friday há uma retração no consumo.”<small>CCP, Confederação do Comércio e Serviços de Portugal</small></div></div>
+<div class="chart"><svg viewBox="0 0 900 260"><line x1="20" y1="240" x2="880" y2="240" stroke="#333338" stroke-width="4"/><path data-d d="M20 200 C140 190 200 150 260 40 C300 -10 330 120 380 170 C470 230 600 200 880 190" fill="none" stroke="#FA581A" stroke-width="12" stroke-linecap="round"/></svg>
+<div class="ax"><span class="txt">novembro</span><span class="txt">Black Friday</span><span class="txt">dezembro</span></div></div>
+<div class="src txt">Lusa, via DNOTICIAS.PT (27/11/2026) · curva ilustrativa</div>`},
+{alt:1,html:`<h2 data-t>O que a campanha de dezembro <span class="hl">mantém:</span></h2>
+<div class="chk" data-in=".3"><u>✓</u><span class="txt">Quem clicou em novembro</span></div>
+<div class="chk" data-in=".5"><u>✓</u><span class="txt">O criativo que vendeu</span></div>
+<div class="chk" data-in=".7"><u>✓</u><span class="txt">A verba diária, sem cortar</span></div>`},
+{html:`<h2 data-t>E o que <span class="hl">troca:</span></h2>
+<div class="sw" data-in=".4"><div class="of txt">Desconto relâmpago</div><div class="ar txt">→</div><div class="on txt">Presente pronto</div></div>
+<div class="sw" data-in=".7"><div class="of txt">Últimas horas</div><div class="ar txt">→</div><div class="on txt">Chega antes do Natal</div></div>
+<div class="sub txt" data-in=".7">Mesmo público, outra promessa.</div>`},
+{html:`<h2 data-t>Compare dezembro <span class="hl">com dezembro.</span></h2>
+<div class="card" data-in=".4"><div class="tl"><div class="tlr"><span class="txt">Dez/2025</span><div class="track"><div class="fill" data-w="74" data-in2=".8"></div></div></div><div class="tlr"><span class="txt">Dez/2026</span><div class="track"><div class="fill" data-w="88" data-in2=".8"></div></div></div></div></div>
+<div class="sub txt" data-in=".4">Não com a semana da Black Friday.</div>
+<div class="ex txt" data-in=".4">barras de exemplo ilustrativo</div>`},
+{html:`<div class="end">${LOGO}<h2 data-t>Quer a campanha de dezembro revisada?</h2><div class="pill" data-pill>Comenta <span data-ty></span><i class="cur"></i></div><div class="en txt">Negócio em Portugal e Espanha · time no Brasil</div><div class="hand">@ignit.agency</div></div>`,
+ fx(L,el){const p=el.querySelector('[data-pill]'),a=eo((L-.3)/.2);p.style.opacity=a;const W='RAIO-X',keys=[14,17,20,23,26,29];const f=Math.round(L*30);const n=keys.filter(k=>f>=k).length;el.querySelector('[data-ty]').textContent=W.slice(0,n);
+  el.querySelector('.cur').style.display=n<W.length?'inline-block':'none';const s=clamp((L-33/30)/(5/30));p.style.transform=L>=33/30&&s<1?`scale(${1.15-.15*eo(s)})`:'none'}}
+]);</script>

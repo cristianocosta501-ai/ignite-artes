@@ -1,0 +1,157 @@
+{
+ "peca": "2026-12-14 10h reel Portugal e Espanha, Black Friday acabou",
+ "fps": 30,
+ "frames": 900,
+ "cues": [
+  {
+   "frame": 18,
+   "type": "glitch",
+   "hero": true,
+   "what": "gancho: BLACK FRIDAY vira NATAL (glitch) com \"Negócio em Portugal e Espanha: a Black Friday acabou.\""
+  },
+  {
+   "frame": 135,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 1"
+  },
+  {
+   "frame": 144,
+   "type": "tick",
+   "hero": false,
+   "what": "barra Dinamarca (charts)"
+  },
+  {
+   "frame": 150,
+   "type": "tick",
+   "hero": false,
+   "what": "barra EUA (charts)"
+  },
+  {
+   "frame": 159,
+   "type": "impact",
+   "hero": true,
+   "what": "número principal: Espanha +293% na Black Friday (charts)"
+  },
+  {
+   "frame": 270,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 2"
+  },
+  {
+   "frame": 282,
+   "type": "thump",
+   "hero": false,
+   "what": "cartão citação CCP"
+  },
+  {
+   "frame": 405,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 3"
+  },
+  {
+   "frame": 414,
+   "type": "pop",
+   "hero": false,
+   "what": "check 1"
+  },
+  {
+   "frame": 420,
+   "type": "pop",
+   "hero": false,
+   "what": "check 2"
+  },
+  {
+   "frame": 426,
+   "type": "pop",
+   "hero": false,
+   "what": "check 3"
+  },
+  {
+   "frame": 540,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 4"
+  },
+  {
+   "frame": 552,
+   "type": "click",
+   "hero": false,
+   "what": "troca 1"
+  },
+  {
+   "frame": 561,
+   "type": "click",
+   "hero": false,
+   "what": "troca 2"
+  },
+  {
+   "frame": 675,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 5"
+  },
+  {
+   "frame": 687,
+   "type": "thump",
+   "hero": false,
+   "what": "cartão dezembro x dezembro"
+  },
+  {
+   "frame": 699,
+   "type": "tick",
+   "hero": false,
+   "what": "barras dez/dez"
+  },
+  {
+   "frame": 810,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição 6"
+  },
+  {
+   "frame": 824,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 1 de RAIO-X (type)"
+  },
+  {
+   "frame": 827,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 2 de RAIO-X (type)"
+  },
+  {
+   "frame": 830,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 3 de RAIO-X (type)"
+  },
+  {
+   "frame": 833,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 4 de RAIO-X (type)"
+  },
+  {
+   "frame": 836,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 5 de RAIO-X (type)"
+  },
+  {
+   "frame": 839,
+   "type": "key",
+   "hero": false,
+   "what": "tecla 6 de RAIO-X (type)"
+  },
+  {
+   "frame": 843,
+   "type": "stamp",
+   "hero": true,
+   "what": "CTA: Comenta RAIO-X (negócio em Portugal e Espanha)"
+  }
+ ]
+}
