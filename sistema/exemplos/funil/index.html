@@ -1,7 +1,7 @@
-<!doctype html><meta charset=utf-8><link rel=stylesheet href=style.css><div id=root></div><script src=engine.js></script><script>
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=style.css><div id=root></div><script src=engine.js></script><script src=capa.js></script><script>
 const fr=(n,v,w,d)=>`<div class="fr" data-in="${d}"><div class="flab"><span class="txt">${n}</span><b class="txt">${v}</b></div><div class="fb"><div data-w="${w}" data-in2="${d}"></div></div></div>`;
 init([
-{html:`<div class="tema">Google Ads e Meta Ads</div><div class="big">1.000</div><h1 data-t>cliques. <span class="hl">Quantas vendas?</span></h1><span class="ex" data-ph>Exemplo ilustrativo</span>`},
+{html:capa({assunto:'busca',tema:'Google Ads',titulo:'1.000 cliques.',destaque:'Quantas vendas?',selo:'Faça a conta'})},
 {html:`<h2 data-t>Clique não <span class="hl">paga a conta.</span></h2><div class="funnel">${fr('Cliques','1.000',100,'.2')}${fr('Conversas','80',8,'.45')}</div><span class="ex" data-ph>Exemplo ilustrativo</span>`},
 {html:`<h2 data-t>Conversa também <span class="hl">não paga.</span></h2><div class="funnel">${fr('Cliques','1.000',100,'.1')}${fr('Conversas','80',8,'.25')}${fr('Qualificados','20',2,'.5')}</div><span class="ex" data-ph>Exemplo ilustrativo</span>`},
 {alt:1,html:`<h2 data-t>Quem paga é a venda.</h2><div class="big" data-c="4">4</div><div class="sub" data-t>vendas neste exemplo</div><div class="funnel">${fr('Vendas','4',1,'.4')}</div>`},
