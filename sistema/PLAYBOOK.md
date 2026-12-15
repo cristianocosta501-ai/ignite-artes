@@ -26,17 +26,17 @@ Toda peça tem introdução, explicação e conclusão, e mostra o porquê das c
 ## Direção visual
 Layout claro com laranja, na linguagem da skill criativos-estilo-criador. As referências são as peças de 15/12 a 30/12: `2026-12-15/reel-3-ajustes-meta-ads.mp4`, `2026-12-17/reel-raio-x.mp4` e `2026-12-21/reel-orcamento-sumiu.mp4`.
 
-- Fundo off-white #F3F2EF com grade de pontos leve, texto grafite #141518 e laranja chapado em blocos, adesivos e palavras de destaque. Cores e fontes em `sistema/marcas/ignite.json` (branch main). As peças de referência usam um laranja mais vivo (#FB5817); até o Cristiano definir outro, siga esse tom no Instagram. Não use fundo preto, brilho laranja nem degradê.
+- Fundo off-white #F3F2EF com grade de pontos leve, texto grafite #141518 e laranja chapado em blocos, adesivos e palavras de destaque. No Instagram o laranja é o vivo, #FB5817 (aprovado pelo Cristiano em 15/12/2026); o perfil de marca em `sistema/marcas/ignite.json` (branch main) segue com #D9480F para os outros usos. Não use fundo preto, brilho laranja nem degradê.
 - Título gigante em maiúsculas, com uma parte em laranja. Adesivos e etiquetas levemente girados, com sombra. Pílula manuscrita quando ajudar.
 - Reel mostra demonstração: tela simulada em uso (gerenciador de anúncios, WhatsApp, planilha, relatório), com cursor, clique e digitação, e imagens. Nunca só texto e gráfico simples.
 - Tela simulada leva "ilustrativo" na arte e na legenda, sem logo nem marca de terceiros.
 - Carrossel visual: imagem, mapa, gráfico ou exemplo de produto em cada slide, não só cartão com texto.
 - Título sem nada por cima, nada cortado, área segura respeitada.
 
-Os arquivos `sistema/style.css`, `sistema/carrossel.css` e a pasta `sistema/exemplos` ainda são do layout escuro. Use deles a estrutura e a técnica; na cópia de trabalho, troque fundo, texto e cartões para as cores acima antes de renderizar.
+Os modelos já estão nesse layout (convertidos em 15/12/2026). As cores ficam em `:root` no topo de `sistema/style.css` e `sistema/carrossel.css`: `--lar` (#FB5817) para blocos e títulos grandes, `--lat` (#B53A0B) para texto laranja menor, por legibilidade. Componentes prontos: `.selo` (adesivo; variações `.k` preta, `.w` branca, `.dir` à direita), `.pil` (pílula em itálico), `.tema` (chip do assunto), `.br` (janela simulada), `.li` + `.sw` (lista com chave), `.campo` (texto digitado) e `.cur` (cursor com clique). Use `<span class="nb">` em termos que não podem quebrar de linha, como RAIO-X.
 
 ## Técnica
-Copie `sistema/` para uma pasta nova e use `exemplos/` como modelo. De 30 a 33 s, 1080x1920, 30 fps. Modelo padrão do sistema: sete cenas (seis de 4,5 s e logo + CTA com 3 s). Também vale a estrutura das referências: gancho, três passos de cerca de 7,5 s e CTA; nesse caso, ajuste a lista `cuts` e a duração das cenas no `qa.py`. Entradas terminam até 1,2 s depois do início da cena. A batida entra no segundo 0.
+Copie `sistema/` para uma pasta nova e use `exemplos/` como modelo. De 30 a 33 s, 1080x1920, 30 fps. Modelo padrão do sistema: sete cenas (seis de 4,5 s e logo + CTA com 3 s). Para Reel de demonstração (o preferido), parta de `exemplos/demonstracao`: gancho, três passos de cerca de 7 s e CTA. Os tempos ficam em `window.CORTES` no `index.html`, e `render.js` e `qa.py` seguem essa lista sozinhos. Os comandos de cursor, digitação e chave estão comentados no topo do `engine.js`. Com duração diferente de 30 s, a trilha vem do `mix.py` da skill de efeitos, porque `audio.py` só gera 30 s. Entradas terminam até 1,2 s depois do início da cena. A batida entra no segundo 0.
 
 1. `npm` não é necessário: Playwright e Chromium já estão instalados.
 2. `node render.js <pasta absoluta>` gera os frames.

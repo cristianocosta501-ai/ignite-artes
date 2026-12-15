@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=style.css><div id=root></div>
+<!-- Modelo de demonstração: tela simulada em uso. Gancho, três passos e CTA, 32 s. -->
+<script>window.CORTES=[0,5,12,19,27,32]</script><script src=engine.js></script><script>
+const jan=(t,b)=>`<div class="br"><div class="bar"><i></i><i></i><i></i><span>${t}</span></div><div class="pn">${b}</div></div>`;
+const li=(n,v,c,s)=>`<div class="li"><i class="sw" ${s?`data-on="${s}"`:''}></i><span class="nm txt">${n}</span><b class="txt ${c}">${v}</b></div>`;
+const passo=n=>`<div class="chk" style="margin:0 0 26px"><u>${n}</u></div>`;
+init([
+{html:`<div class="tema">Meta Ads</div><h1 data-t>Seu anúncio gasta <span class="hl">e não vende?</span></h1><div class="selo dir" data-in=".6">3 telas para abrir</div><div class="pil" data-in=".9">salva para conferir hoje</div>`},
+{html:`${passo(1)}<h2 data-t>Pause o que <span class="hl">só gasta</span></h2>${jan('Anúncios · custo por venda',li('Vídeo entrega','R$ 11','')+li('Carrossel','R$ 13','')+li('Foto vitrine','R$ 50','ruim','2.1')+'<div class="cur" data-k="[[0,760,620],[0.9,760,620],[2.0,70,355,1],[2.7,620,610]]"></div>')}<span class="ex" data-ph>Tela e números ilustrativos</span>`},
+{html:`${passo(2)}<h2 data-t>Escreva o prazo <span class="hl">no anúncio</span></h2>${jan('Editar anúncio','<div class="rot" style="margin-top:8px">Texto principal</div><div class="campo txt">Presentes para todo o Brasil. <span data-ty="1.1,2.5">Entrega até 23/12.</span></div>')}<div class="selo k" data-in="2.6">Antes da pergunta</div><span class="ex" data-ph>Data de exemplo</span>`},
+{html:`${passo(3)}<h2 data-t>Responda <span class="hl">na hora</span></h2><div class="bubble" data-in=".9"><span class="txt">Oi! Ainda chega antes do Natal?</span></div><div class="bubble me" data-in="1.8"><span class="txt">Chega. Qual é o seu CEP?</span></div><div class="selo" data-in="2.7">Em minutos, não em horas</div><span class="ex" data-ph>Conversa ilustrativa</span>`},
+{html:`<div class="end">${LOGO}<h2 data-t>Manda para quem cuida <span class="hl">dos seus anúncios</span></h2><div class="pill" data-in=".8">Comenta RAIO-X</div><div class="esp"></div><div class="hand" data-in="1">@ignit.agency</div></div>`}
+]);</script>

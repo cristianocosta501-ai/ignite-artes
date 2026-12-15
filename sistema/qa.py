@@ -1,9 +1,9 @@
-import sys,json,glob,numpy as np
+import sys,json,os,numpy as np
 from PIL import Image
-d=sys.argv[1];rects=json.load(open(d+'/rects.json'));cuts=[0,4.5,9,13.5,18,22.5]
+d=sys.argv[1];rects=json.load(open(d+'/rects.json'));c_=d+'/cuts.json';cuts=json.load(open(c_))[:-1] if os.path.exists(c_) else [0,4.5,9,13.5,18,22.5,27]
 L=lambda i:np.asarray(Image.open(f'{d}/frames/f_{i:05d}.jpg').convert('L'),dtype=np.int16)
-for s,c in enumerate(cuts):
-    rs=[r for r in rects[s] if r[2]>0 and r[3]>0];a=int(c*30);b=a+135;prev=None;run=best=0
+for s,c in enumerate(cuts[:-1]):
+    rs=[r for r in rects[s] if r[2]>0 and r[3]>0];a=int(c*30);b=int(cuts[s+1]*30);prev=None;run=best=0
     for i in range(a,b):
         cur=L(i)
         if prev is not None:
