@@ -1,5 +1,5 @@
 {
-"fetchedAt": "2026-12-14T08:35:00Z",
+"fetchedAt": "2026-12-15T08:27:00Z",
 "source": "Metricool",
 "profile": "ignit.agency",
 "followers": 64,
@@ -609,6 +609,12 @@
 "followers": 63,
 "reach": 12,
 "views": 55
+},
+{
+"d": "2026-12-14",
+"followers": 64,
+"reach": 31,
+"views": 194
 }
 ],
 "posts": [
@@ -1425,7 +1431,7 @@
 "title": "Por que a plataforma não sabe quem comprou",
 "url": "https://www.instagram.com/p/Dgn4WgLJfXG/",
 "reach": 15,
-"views": 33,
+"views": 34,
 "likes": 8,
 "comments": 0,
 "saves": 3,
@@ -1476,8 +1482,8 @@
 "region": "Brasil",
 "title": "Seus anúncios no Instagram dormem às 19h?",
 "url": "https://www.instagram.com/reel/DgsSxgPuFqI/",
-"reach": 40,
-"views": 65,
+"reach": 41,
+"views": 66,
 "likes": 9,
 "comments": 0,
 "saves": 3,
@@ -1542,7 +1548,7 @@
 "title": "Como anunciar na semana do 13º no bolso",
 "url": "https://www.instagram.com/reel/DgxcQNkBSy0/",
 "reach": 12,
-"views": 23,
+"views": 24,
 "likes": 7,
 "comments": 0,
 "saves": 3,
@@ -1554,9 +1560,9 @@
 "region": "EUA",
 "title": "Venda em Boston. De qual anúncio veio?",
 "url": "https://www.instagram.com/reel/DgxjARzpQkz/",
-"reach": 12,
-"views": 16,
-"likes": 6,
+"reach": 13,
+"views": 21,
+"likes": 7,
 "comments": 0,
 "saves": 3,
 "shares": 0
@@ -1567,9 +1573,9 @@
 "region": "Portugal e Espanha",
 "title": "Negócio em euro: a sua fatura mudou de preço",
 "url": "https://www.instagram.com/reel/DgzzI6Mh1MC/",
-"reach": 13,
-"views": 20,
-"likes": 8,
+"reach": 16,
+"views": 28,
+"likes": 9,
 "comments": 3,
 "saves": 4,
 "shares": 0
@@ -1580,11 +1586,11 @@
 "region": "Brasil",
 "title": "Anúncios no Google: a busca muda em dezembro",
 "url": "https://www.instagram.com/reel/Dg0BYdRKxiI/",
-"reach": 11,
-"views": 28,
-"likes": 6,
+"reach": 13,
+"views": 32,
+"likes": 8,
 "comments": 0,
-"saves": 3,
+"saves": 4,
 "shares": 0
 },
 {
@@ -1593,11 +1599,11 @@
 "region": "Austrália",
 "title": "Negócio na Austrália: o cliente sai de férias",
 "url": "https://www.instagram.com/reel/Dg3VHyju4re/",
-"reach": 11,
-"views": 23,
-"likes": 4,
+"reach": 15,
+"views": 33,
+"likes": 8,
 "comments": 0,
-"saves": 3,
+"saves": 4,
 "shares": 0
 },
 {
@@ -1606,11 +1612,11 @@
 "region": "Brasil",
 "title": "Marketing para pequenas empresas: parcelado ou Pix no anúncio de Natal",
 "url": "https://www.instagram.com/reel/Dg2lIsLPXQB/",
-"reach": 8,
-"views": 13,
-"likes": 5,
+"reach": 13,
+"views": 24,
+"likes": 9,
 "comments": 0,
-"saves": 3,
+"saves": 4,
 "shares": 0
 },
 {
@@ -1619,11 +1625,11 @@
 "region": "Brasil",
 "title": "Tráfego pago em 2026: a IA vai comparar a sua loja",
 "url": "https://www.instagram.com/reel/Dg5KiwtTeL6/",
-"reach": 7,
-"views": 14,
-"likes": 2,
+"reach": 12,
+"views": 25,
+"likes": 7,
 "comments": 0,
-"saves": 1,
+"saves": 4,
 "shares": 0
 },
 {
@@ -1632,28 +1638,95 @@
 "region": "EUA",
 "title": "Negócio nos EUA: em dólar, a sua fatura mudou",
 "url": "https://www.instagram.com/reel/Dg5zDBdN9Vk/",
-"reach": 4,
-"views": 5,
-"likes": 1,
+"reach": 12,
+"views": 17,
+"likes": 7,
 "comments": 0,
-"saves": 0,
+"saves": 3,
+"shares": 0
+},
+{
+"date": "2026-12-14",
+"type": "Reel",
+"region": "Portugal e Espanha",
+"title": "Negócio em Portugal e Espanha: a Black Friday acabou",
+"url": "https://www.instagram.com/reel/Dg7hEI4zO7T/",
+"reach": 24,
+"views": 43,
+"likes": 9,
+"comments": 0,
+"saves": 5,
+"shares": 1
+},
+{
+"date": "2026-12-14",
+"type": "Carrossel",
+"region": "Brasil",
+"title": "Sua venda pode estar sendo contada duas vezes",
+"url": "https://www.instagram.com/p/Dg8AqigDMpr/",
+"reach": 9,
+"views": 25,
+"likes": 5,
+"comments": 0,
+"saves": 2,
+"shares": 0
+},
+{
+"date": "2026-12-14",
+"type": "Carrossel",
+"region": "Brasil",
+"title": "Anúncios no Google: Natal no balcão",
+"url": "https://www.instagram.com/p/Dg7vkluG352/",
+"reach": 15,
+"views": 42,
+"likes": 10,
+"comments": 0,
+"saves": 4,
 "shares": 0
 }
 ],
 "queue": [
 {
-"date": "2026-12-14",
-"time": "10h",
+"date": "2026-12-15",
+"time": "12h",
 "type": "Reel",
-"region": "Portugal e Espanha",
-"title": "Negócio em Portugal e Espanha: a Black Friday acabou"
+"region": "Brasil",
+"title": "3 ajustes de 5 minutos no Meta Ads antes do Natal"
 },
 {
-"date": "2026-12-14",
+"date": "2026-12-16",
 "time": "12h",
 "type": "Carrossel",
 "region": "Brasil",
-"title": "Anúncios no Google: Natal no balcão"
+"title": "Como aumentar o alcance no Instagram em 2026"
+},
+{
+"date": "2026-12-17",
+"time": "12h",
+"type": "Reel",
+"region": "Brasil",
+"title": "O que tem dentro de um RAIO-X da sua conta"
+},
+{
+"date": "2026-12-18",
+"time": "12h",
+"type": "Carrossel",
+"region": "Brasil",
+"title": "O que fazer na conta de anúncios antes do recesso"
+},
+{
+"date": "2026-12-21",
+"time": "12h",
+"type": "Reel",
+"region": "Brasil",
+"title": "O cliente pediu orçamento e sumiu"
+},
+{
+"date": "2026-12-22",
+"time": "12h",
+"type": "Carrossel",
+"region": "Brasil",
+"title": "O que entra num mês de Ignite"
 }
 ]
 }
