@@ -1,0 +1,26 @@
+OK  frame    3 impact  HERÓI desvio -0.03 frames  gancho: o que tem dentro de um RAIO-X da sua conta
+OK  frame   57 stamp         desvio 0.02 frames  etiqueta GRATUITO
+OK  frame   73 tick          desvio 0.0 frames  pílula relatório em até 7 dias
+OK  frame  161 whoosh        desvio 0.04 frames  transição laranja para 1
+OK  frame  180 tick          desvio 0.0 frames  relatório entra
+OK  frame  195 tick          desvio 0.0 frames  item 1
+OK  frame  204 tick          desvio 0.0 frames  item 2
+OK  frame  213 tick          desvio 0.0 frames  item 3
+OK  frame  222 tick          desvio 0.0 frames  item 4
+OK  frame  255 stamp   HERÓI desvio 0.02 frames  carimbo VENDA CONTADA 2X (ilustrativo)
+OK  frame  386 whoosh        desvio 0.04 frames  transição laranja para 2
+OK  frame  405 tick          desvio 0.0 frames  tabela entra
+OK  frame  439 click         desvio 0.0 frames  marca-texto em curso grátis
+OK  frame  480 stamp   HERÓI desvio 0.02 frames  número principal: R$ 280 SEM VENDA (ilustrativo)
+OK  frame  611 whoosh        desvio 0.04 frames  transição laranja para 3
+OK  frame  630 tick          desvio 0.0 frames  plano entra
+OK  frame  648 tick          desvio 0.0 frames  passo 1
+OK  frame  663 tick          desvio 0.0 frames  passo 2
+OK  frame  678 tick          desvio 0.0 frames  passo 3
+OK  frame  705 stamp         desvio 0.02 frames  etiqueta VOCÊ SAI SABENDO O QUE FAZER PRIMEIRO
+OK  frame  821 whoosh        desvio 0.04 frames  transição laranja para o CTA
+OK  frame  831 stamp   HERÓI desvio 0.02 frames  CTA: Comenta RAIO-X
+OK  frame  852 tick          desvio 0.0 frames  apoio do CTA
+OK  frame  870 tick          desvio 0.0 frames  etiqueta rastreio, verba, ordem
+OK  frame  882 thump         desvio -0.0 frames  logo Ignite
+RESULTADO: 25/25 sons no frame (tolerância ±1)

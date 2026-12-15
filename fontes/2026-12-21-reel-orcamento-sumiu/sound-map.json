@@ -1,0 +1,175 @@
+{
+ "peca": "2026-12-21 12h reel o cliente pediu orçamento e sumiu (retrofit de áudio)",
+ "fps": 30,
+ "frames": 990,
+ "cues": [
+  {
+   "frame": 3,
+   "type": "impact",
+   "hero": true,
+   "what": "gancho: o cliente pediu orçamento e sumiu"
+  },
+  {
+   "frame": 54,
+   "type": "stamp",
+   "hero": false,
+   "what": "etiqueta O PROBLEMA NÃO É O PREÇO"
+  },
+  {
+   "frame": 69,
+   "type": "tick",
+   "hero": false,
+   "what": "pílula e o que fazer depois"
+  },
+  {
+   "frame": 161,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para 1"
+  },
+  {
+   "frame": 177,
+   "type": "tick",
+   "hero": false,
+   "what": "celular entra"
+  },
+  {
+   "frame": 192,
+   "type": "receive",
+   "hero": false,
+   "what": "mensagem do cliente"
+  },
+  {
+   "frame": 213,
+   "type": "send",
+   "hero": false,
+   "what": "orçamento enviado"
+  },
+  {
+   "frame": 231,
+   "type": "send",
+   "hero": false,
+   "what": "segunda mensagem enviada"
+  },
+  {
+   "frame": 261,
+   "type": "stamp",
+   "hero": true,
+   "what": "etiqueta 8 HORAS DEPOIS (ilustrativo)"
+  },
+  {
+   "frame": 292,
+   "type": "tick",
+   "hero": false,
+   "what": "pílula e ninguém voltou a falar"
+  },
+  {
+   "frame": 386,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para 2"
+  },
+  {
+   "frame": 405,
+   "type": "tick",
+   "hero": false,
+   "what": "planilha entra"
+  },
+  {
+   "frame": 417,
+   "type": "tick",
+   "hero": false,
+   "what": "linha 1"
+  },
+  {
+   "frame": 429,
+   "type": "tick",
+   "hero": false,
+   "what": "linha 2"
+  },
+  {
+   "frame": 441,
+   "type": "tick",
+   "hero": false,
+   "what": "linha 3"
+  },
+  {
+   "frame": 453,
+   "type": "tick",
+   "hero": false,
+   "what": "linha 4"
+  },
+  {
+   "frame": 486,
+   "type": "stamp",
+   "hero": true,
+   "what": "número principal: 22 ORÇAMENTOS SEM NENHUM RETORNO (ilustrativo)"
+  },
+  {
+   "frame": 611,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para 3"
+  },
+  {
+   "frame": 630,
+   "type": "tick",
+   "hero": false,
+   "what": "régua entra"
+  },
+  {
+   "frame": 645,
+   "type": "tick",
+   "hero": false,
+   "what": "mensagem 1"
+  },
+  {
+   "frame": 663,
+   "type": "tick",
+   "hero": false,
+   "what": "mensagem 2"
+  },
+  {
+   "frame": 681,
+   "type": "tick",
+   "hero": false,
+   "what": "mensagem 3"
+  },
+  {
+   "frame": 717,
+   "type": "stamp",
+   "hero": false,
+   "what": "etiqueta SEM INSISTIR. COM MOTIVO."
+  },
+  {
+   "frame": 851,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para o CTA"
+  },
+  {
+   "frame": 872,
+   "type": "stamp",
+   "hero": true,
+   "what": "CTA: Manda para quem responde o WHATSAPP aí"
+  },
+  {
+   "frame": 885,
+   "type": "tick",
+   "hero": false,
+   "what": "cartão 1"
+  },
+  {
+   "frame": 894,
+   "type": "tick",
+   "hero": false,
+   "what": "cartão 2"
+  },
+  {
+   "frame": 912,
+   "type": "thump",
+   "hero": false,
+   "what": "logo Ignite"
+  }
+ ]
+}

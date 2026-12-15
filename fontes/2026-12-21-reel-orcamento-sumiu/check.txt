@@ -1,0 +1,29 @@
+OK  frame    3 impact  HERÓI desvio -0.03 frames  gancho: o cliente pediu orçamento e sumiu
+OK  frame   54 stamp         desvio 0.02 frames  etiqueta O PROBLEMA NÃO É O PREÇO
+OK  frame   69 tick          desvio 0.0 frames  pílula e o que fazer depois
+OK  frame  161 whoosh        desvio 0.04 frames  transição laranja para 1
+OK  frame  177 tick          desvio 0.0 frames  celular entra
+OK  frame  192 receive       desvio -0.0 frames  mensagem do cliente
+OK  frame  213 send          desvio 0.0 frames  orçamento enviado
+OK  frame  231 send          desvio 0.0 frames  segunda mensagem enviada
+OK  frame  261 stamp   HERÓI desvio 0.02 frames  etiqueta 8 HORAS DEPOIS (ilustrativo)
+OK  frame  292 tick          desvio 0.0 frames  pílula e ninguém voltou a falar
+OK  frame  386 whoosh        desvio 0.04 frames  transição laranja para 2
+OK  frame  405 tick          desvio 0.0 frames  planilha entra
+OK  frame  417 tick          desvio 0.0 frames  linha 1
+OK  frame  429 tick          desvio 0.0 frames  linha 2
+OK  frame  441 tick          desvio 0.0 frames  linha 3
+OK  frame  453 tick          desvio 0.0 frames  linha 4
+OK  frame  486 stamp   HERÓI desvio 0.02 frames  número principal: 22 ORÇAMENTOS SEM NENHUM RETORNO (ilustrativo)
+OK  frame  611 whoosh        desvio 0.04 frames  transição laranja para 3
+OK  frame  630 tick          desvio 0.0 frames  régua entra
+OK  frame  645 tick          desvio 0.0 frames  mensagem 1
+OK  frame  663 tick          desvio 0.0 frames  mensagem 2
+OK  frame  681 tick          desvio 0.0 frames  mensagem 3
+OK  frame  717 stamp         desvio 0.02 frames  etiqueta SEM INSISTIR. COM MOTIVO.
+OK  frame  851 whoosh        desvio 0.04 frames  transição laranja para o CTA
+OK  frame  872 stamp   HERÓI desvio 0.02 frames  CTA: Manda para quem responde o WHATSAPP aí
+OK  frame  885 tick          desvio 0.0 frames  cartão 1
+OK  frame  894 tick          desvio 0.0 frames  cartão 2
+OK  frame  912 thump         desvio -0.0 frames  logo Ignite
+RESULTADO: 28/28 sons no frame (tolerância ±1)

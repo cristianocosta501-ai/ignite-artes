@@ -1,0 +1,157 @@
+{
+ "peca": "2026-12-17 12h reel o que tem dentro de um RAIO-X (retrofit de áudio)",
+ "fps": 30,
+ "frames": 960,
+ "cues": [
+  {
+   "frame": 3,
+   "type": "impact",
+   "hero": true,
+   "what": "gancho: o que tem dentro de um RAIO-X da sua conta"
+  },
+  {
+   "frame": 57,
+   "type": "stamp",
+   "hero": false,
+   "what": "etiqueta GRATUITO"
+  },
+  {
+   "frame": 73,
+   "type": "tick",
+   "hero": false,
+   "what": "pílula relatório em até 7 dias"
+  },
+  {
+   "frame": 161,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para 1"
+  },
+  {
+   "frame": 180,
+   "type": "tick",
+   "hero": false,
+   "what": "relatório entra"
+  },
+  {
+   "frame": 195,
+   "type": "tick",
+   "hero": false,
+   "what": "item 1"
+  },
+  {
+   "frame": 204,
+   "type": "tick",
+   "hero": false,
+   "what": "item 2"
+  },
+  {
+   "frame": 213,
+   "type": "tick",
+   "hero": false,
+   "what": "item 3"
+  },
+  {
+   "frame": 222,
+   "type": "tick",
+   "hero": false,
+   "what": "item 4"
+  },
+  {
+   "frame": 255,
+   "type": "stamp",
+   "hero": true,
+   "what": "carimbo VENDA CONTADA 2X (ilustrativo)"
+  },
+  {
+   "frame": 386,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para 2"
+  },
+  {
+   "frame": 405,
+   "type": "tick",
+   "hero": false,
+   "what": "tabela entra"
+  },
+  {
+   "frame": 439,
+   "type": "click",
+   "hero": false,
+   "what": "marca-texto em curso grátis"
+  },
+  {
+   "frame": 480,
+   "type": "stamp",
+   "hero": true,
+   "what": "número principal: R$ 280 SEM VENDA (ilustrativo)"
+  },
+  {
+   "frame": 611,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para 3"
+  },
+  {
+   "frame": 630,
+   "type": "tick",
+   "hero": false,
+   "what": "plano entra"
+  },
+  {
+   "frame": 648,
+   "type": "tick",
+   "hero": false,
+   "what": "passo 1"
+  },
+  {
+   "frame": 663,
+   "type": "tick",
+   "hero": false,
+   "what": "passo 2"
+  },
+  {
+   "frame": 678,
+   "type": "tick",
+   "hero": false,
+   "what": "passo 3"
+  },
+  {
+   "frame": 705,
+   "type": "stamp",
+   "hero": false,
+   "what": "etiqueta VOCÊ SAI SABENDO O QUE FAZER PRIMEIRO"
+  },
+  {
+   "frame": 821,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para o CTA"
+  },
+  {
+   "frame": 831,
+   "type": "stamp",
+   "hero": true,
+   "what": "CTA: Comenta RAIO-X"
+  },
+  {
+   "frame": 852,
+   "type": "tick",
+   "hero": false,
+   "what": "apoio do CTA"
+  },
+  {
+   "frame": 870,
+   "type": "tick",
+   "hero": false,
+   "what": "etiqueta rastreio, verba, ordem"
+  },
+  {
+   "frame": 882,
+   "type": "thump",
+   "hero": false,
+   "what": "logo Ignite"
+  }
+ ]
+}

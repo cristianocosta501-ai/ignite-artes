@@ -1,0 +1,151 @@
+{
+ "peca": "2026-12-15 12h reel 3 ajustes no Meta Ads (retrofit de áudio)",
+ "fps": 30,
+ "frames": 960,
+ "cues": [
+  {
+   "frame": 3,
+   "type": "impact",
+   "hero": true,
+   "what": "gancho: 3 ajustes de 5 minutos no Meta Ads"
+  },
+  {
+   "frame": 51,
+   "type": "stamp",
+   "hero": false,
+   "what": "etiqueta ANTES DO NATAL"
+  },
+  {
+   "frame": 67,
+   "type": "tick",
+   "hero": false,
+   "what": "pílula salva esse"
+  },
+  {
+   "frame": 161,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para o ajuste 1"
+  },
+  {
+   "frame": 180,
+   "type": "tick",
+   "hero": false,
+   "what": "tela do gerenciador entra"
+  },
+  {
+   "frame": 236,
+   "type": "click",
+   "hero": false,
+   "what": "clique em custo por resultado e reordenação"
+  },
+  {
+   "frame": 288,
+   "type": "stamp",
+   "hero": true,
+   "what": "número principal: CUSTO 4X MAIOR (ilustrativo)"
+  },
+  {
+   "frame": 305,
+   "type": "tick",
+   "hero": false,
+   "what": "pílula a verba vai pro que vende"
+  },
+  {
+   "frame": 386,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para o ajuste 2"
+  },
+  {
+   "frame": 405,
+   "type": "tick",
+   "hero": false,
+   "what": "tela do relatório entra"
+  },
+  {
+   "frame": 424,
+   "type": "click",
+   "hero": false,
+   "what": "menu Detalhamento abre"
+  },
+  {
+   "frame": 447,
+   "type": "click",
+   "hero": false,
+   "what": "submenu abre"
+  },
+  {
+   "frame": 477,
+   "type": "click",
+   "hero": false,
+   "what": "clique em hora do dia"
+  },
+  {
+   "frame": 519,
+   "type": "stamp",
+   "hero": false,
+   "what": "etiqueta VERBA ATÉ A NOITE"
+  },
+  {
+   "frame": 611,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para o ajuste 3"
+  },
+  {
+   "frame": 630,
+   "type": "tick",
+   "hero": false,
+   "what": "tela de edição entra"
+  },
+  {
+   "frame": 656,
+   "type": "typing",
+   "hero": false,
+   "what": "digita o prazo no anúncio"
+  },
+  {
+   "frame": 717,
+   "type": "stamp",
+   "hero": false,
+   "what": "etiqueta ENTREGA ATÉ 23/12"
+  },
+  {
+   "frame": 738,
+   "type": "tick",
+   "hero": false,
+   "what": "etiqueta RESPONDE ANTES DA PERGUNTA"
+  },
+  {
+   "frame": 821,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para o CTA"
+  },
+  {
+   "frame": 842,
+   "type": "stamp",
+   "hero": true,
+   "what": "CTA: Manda para quem cuida dos SEUS ANÚNCIOS"
+  },
+  {
+   "frame": 864,
+   "type": "tick",
+   "hero": false,
+   "what": "cartão 2"
+  },
+  {
+   "frame": 873,
+   "type": "tick",
+   "hero": false,
+   "what": "cartão 3"
+  },
+  {
+   "frame": 882,
+   "type": "thump",
+   "hero": false,
+   "what": "logo Ignite"
+  }
+ ]
+}

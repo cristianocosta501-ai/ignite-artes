@@ -1,0 +1,25 @@
+OK  frame    3 impact  HERÓI desvio -0.03 frames  gancho: 3 ajustes de 5 minutos no Meta Ads
+OK  frame   51 stamp         desvio 0.02 frames  etiqueta ANTES DO NATAL
+OK  frame   67 tick          desvio 0.0 frames  pílula salva esse
+OK  frame  161 whoosh        desvio 0.04 frames  transição laranja para o ajuste 1
+OK  frame  180 tick          desvio 0.0 frames  tela do gerenciador entra
+OK  frame  236 click         desvio 0.0 frames  clique em custo por resultado e reordenação
+OK  frame  288 stamp   HERÓI desvio 0.02 frames  número principal: CUSTO 4X MAIOR (ilustrativo)
+OK  frame  305 tick          desvio 0.0 frames  pílula a verba vai pro que vende
+OK  frame  386 whoosh        desvio 0.04 frames  transição laranja para o ajuste 2
+OK  frame  405 tick          desvio 0.0 frames  tela do relatório entra
+OK  frame  424 click         desvio 0.0 frames  menu Detalhamento abre
+OK  frame  447 click         desvio 0.0 frames  submenu abre
+OK  frame  477 click         desvio 0.0 frames  clique em hora do dia
+OK  frame  519 stamp         desvio 0.02 frames  etiqueta VERBA ATÉ A NOITE
+OK  frame  611 whoosh        desvio 0.04 frames  transição laranja para o ajuste 3
+OK  frame  630 tick          desvio 0.0 frames  tela de edição entra
+OK  frame  656 typing        desvio 0.02 frames  digita o prazo no anúncio
+OK  frame  717 stamp         desvio 0.02 frames  etiqueta ENTREGA ATÉ 23/12
+OK  frame  738 tick          desvio 0.0 frames  etiqueta RESPONDE ANTES DA PERGUNTA
+OK  frame  821 whoosh        desvio 0.04 frames  transição laranja para o CTA
+OK  frame  842 stamp   HERÓI desvio 0.02 frames  CTA: Manda para quem cuida dos SEUS ANÚNCIOS
+OK  frame  864 tick          desvio 0.0 frames  cartão 2
+OK  frame  873 tick          desvio 0.0 frames  cartão 3
+OK  frame  882 thump         desvio -0.0 frames  logo Ignite
+RESULTADO: 24/24 sons no frame (tolerância ±1)
