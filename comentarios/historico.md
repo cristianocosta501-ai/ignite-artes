@@ -115,3 +115,9 @@
 - Nenhum post sugerido. Quatro buscas (Meta Ads, Google Ads, mídia paga, tráfego pago, Natal, varejo, CAC, atribuição, criativo, Cide-Digital e prefixos de ID das publicações de 12 a 14/12) só devolveram posts do LinkedIn de 2017 a meados de 2026, páginas de perfil e artigos antigos. A abertura da página do Meio & Mensagem no LinkedIn falhou por permissão de leitura não concedida nesta execução. Nada foi completado com post antigo.
 - Vigésimo primeiro dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
 - Lista de alvos sem alterações; nenhum nome novo nesta semana.
+
+## 2026-12-15 (terça)
+- Nenhum post sugerido. Seis buscas (Meta Ads, Google Ads, mídia paga, tráfego pago, Cide-Digital, queda da Meta de 14/12, Natal, varejo, CAC, atribuição, criativo e prefixos de ID das publicações de 13 a 15/12) só devolveram posts do LinkedIn de 2022 a meados de 2026 e matérias de veículos. A abertura de 7 páginas e perfis da lista (Meio & Mensagem, E-Commerce Brasil, Mercado & Consumo, Google Ads, Rafael Kiso, Gustavo Esteves, IAB Brasil) falhou por permissão de leitura não concedida nesta execução. Nada foi completado com post antigo.
+- Pista fora da regra (post não visto, sem link e sem comentário pronto): Myles Harris publicou no LinkedIn o print da nova opção "Lead Quality Preference" da Meta para campanhas de lead qualificado, citado no resumo semanal da JXT Group de 14/12/2026 e por Jon Loomer; data do post não conferida, achável no perfil dele. Em inglês.
+- Vigésimo segundo dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
+- Lista de alvos sem alterações; nenhum nome novo nesta semana.
