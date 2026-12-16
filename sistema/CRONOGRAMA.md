@@ -4,7 +4,7 @@ Grade em vigor desde 14/12/2026: 5 peças por semana, de segunda a sexta às 12h
 
 ## Dezembro: já na fila
 
-Até 30/12 não há peça para produzir. Na fila, só falta o retrofit de áudio dos Reels de 23, 28 e 30/12. 24, 25 e 31/12 e 01/01 ficam sem post.
+Até 30/12 não há peça para produzir. O retrofit de áudio de todos os Reels da fila foi concluído em 16/12. 24, 25 e 31/12 e 01/01 ficam sem post.
 
 | Data | Hora | Tipo | Pilar | Assunto | Status |
 |---|---|---|---|---|---|
@@ -14,10 +14,10 @@ Até 30/12 não há peça para produzir. Na fila, só falta o retrofit de áudio
 | Sex 18/12 | 12h | Carrossel | Otimização | O que fazer na conta de anúncios antes do recesso | Na fila (Cristiano, 14/12) |
 | Seg 21/12 | 12h | Reel | Otimização | O cliente pediu orçamento e sumiu | Na fila (Cristiano, 14/12); áudio refeito em 15/12, 28/28 sons no frame |
 | Ter 22/12 | 12h | Carrossel | Serviços | O que entra num mês de Ignite | Na fila (Cristiano, 14/12) |
-| Qua 23/12 | 12h | Reel | Tendências | 5 mudanças de 2026 que mexeram nos seus anúncios | Na fila (Cristiano, 14/12); retrofit de áudio pendente |
-| Seg 28/12 | 12h | Reel | Otimização | A verba de janeiro em 3 contas | Na fila (Cristiano, 14/12); retrofit de áudio pendente |
+| Qua 23/12 | 12h | Reel | Tendências | 5 mudanças de 2026 que mexeram nos seus anúncios | Na fila (Cristiano, 14/12); áudio refeito em 16/12, 32/32 sons no frame |
+| Seg 28/12 | 12h | Reel | Otimização | A verba de janeiro em 3 contas | Na fila (Cristiano, 14/12); áudio refeito em 16/12, 26/26 sons no frame |
 | Ter 29/12 | 12h | Carrossel | Tendências | O que muda no marketing da pequena empresa em 2027 | Na fila (Cristiano, 14/12) |
-| Qua 30/12 | 12h | Reel | Serviços | O painel que a Ignite abre toda segunda | Na fila (Cristiano, 14/12); retrofit de áudio pendente |
+| Qua 30/12 | 12h | Reel | Serviços | O painel que a Ignite abre toda segunda | Na fila (Cristiano, 14/12); áudio refeito em 16/12, 25/25 sons no frame |
 
 ## Janeiro: próximas peças
 
