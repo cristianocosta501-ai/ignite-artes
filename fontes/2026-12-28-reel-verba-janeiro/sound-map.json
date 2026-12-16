@@ -1,0 +1,163 @@
+{
+ "peca": "2026-12-28 12h reel a verba de janeiro em 3 contas (retrofit de áudio)",
+ "fps": 30,
+ "frames": 930,
+ "cues": [
+  {
+   "frame": 3,
+   "type": "impact",
+   "hero": true,
+   "what": "gancho: a verba de janeiro em 3 contas"
+  },
+  {
+   "frame": 54,
+   "type": "stamp",
+   "hero": false,
+   "what": "etiqueta SEM CHUTE"
+  },
+  {
+   "frame": 69,
+   "type": "tick",
+   "hero": false,
+   "what": "pílula pega uma calculadora"
+  },
+  {
+   "frame": 146,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para 1"
+  },
+  {
+   "frame": 165,
+   "type": "tick",
+   "hero": false,
+   "what": "planilha entra"
+  },
+  {
+   "frame": 177,
+   "type": "tick",
+   "hero": false,
+   "what": "linha 1"
+  },
+  {
+   "frame": 195,
+   "type": "tick",
+   "hero": false,
+   "what": "linha 2"
+  },
+  {
+   "frame": 216,
+   "type": "tick",
+   "hero": false,
+   "what": "linha 3"
+  },
+  {
+   "frame": 240,
+   "type": "stamp",
+   "hero": false,
+   "what": "etiqueta 10 x 4 = 40"
+  },
+  {
+   "frame": 356,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para 2"
+  },
+  {
+   "frame": 375,
+   "type": "tick",
+   "hero": false,
+   "what": "planilha entra"
+  },
+  {
+   "frame": 387,
+   "type": "tick",
+   "hero": false,
+   "what": "linha 1"
+  },
+  {
+   "frame": 405,
+   "type": "tick",
+   "hero": false,
+   "what": "linha 2"
+  },
+  {
+   "frame": 426,
+   "type": "tick",
+   "hero": false,
+   "what": "linha 3"
+  },
+  {
+   "frame": 450,
+   "type": "stamp",
+   "hero": false,
+   "what": "etiqueta 40 x 3 = 120"
+  },
+  {
+   "frame": 566,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para 3"
+  },
+  {
+   "frame": 585,
+   "type": "tick",
+   "hero": false,
+   "what": "planilha entra"
+  },
+  {
+   "frame": 597,
+   "type": "tick",
+   "hero": false,
+   "what": "linha 1"
+  },
+  {
+   "frame": 615,
+   "type": "tick",
+   "hero": false,
+   "what": "linha 2"
+  },
+  {
+   "frame": 636,
+   "type": "tick",
+   "hero": false,
+   "what": "linha 3"
+  },
+  {
+   "frame": 660,
+   "type": "stamp",
+   "hero": true,
+   "what": "número principal: 120 x R$ 25 = R$ 3.000 (exemplo)"
+  },
+  {
+   "frame": 684,
+   "type": "tick",
+   "hero": false,
+   "what": "pílula use o custo real do seu painel"
+  },
+  {
+   "frame": 791,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para o CTA"
+  },
+  {
+   "frame": 808,
+   "type": "stamp",
+   "hero": true,
+   "what": "CTA: Salva e faz a SUA CONTA"
+  },
+  {
+   "frame": 825,
+   "type": "tick",
+   "hero": false,
+   "what": "etiqueta vendas, orçamentos, contatos, verba"
+  },
+  {
+   "frame": 852,
+   "type": "thump",
+   "hero": false,
+   "what": "logo Ignite"
+  }
+ ]
+}

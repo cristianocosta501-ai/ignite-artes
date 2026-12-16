@@ -1,0 +1,157 @@
+{
+ "peca": "2026-12-30 12h reel o painel que a Ignite abre toda segunda (retrofit de áudio)",
+ "fps": 30,
+ "frames": 945,
+ "cues": [
+  {
+   "frame": 3,
+   "type": "impact",
+   "hero": true,
+   "what": "gancho: o painel que a gente abre toda segunda"
+  },
+  {
+   "frame": 54,
+   "type": "stamp",
+   "hero": false,
+   "what": "etiqueta VENDA PRIMEIRO"
+  },
+  {
+   "frame": 69,
+   "type": "tick",
+   "hero": false,
+   "what": "pílula por dentro da operação"
+  },
+  {
+   "frame": 146,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para 1"
+  },
+  {
+   "frame": 165,
+   "type": "tick",
+   "hero": false,
+   "what": "painel entra"
+  },
+  {
+   "frame": 177,
+   "type": "tick",
+   "hero": false,
+   "what": "contatos"
+  },
+  {
+   "frame": 184,
+   "type": "tick",
+   "hero": false,
+   "what": "tempo de resposta"
+  },
+  {
+   "frame": 192,
+   "type": "tick",
+   "hero": false,
+   "what": "orçamentos"
+  },
+  {
+   "frame": 199,
+   "type": "tick",
+   "hero": false,
+   "what": "vendas"
+  },
+  {
+   "frame": 240,
+   "type": "stamp",
+   "hero": true,
+   "what": "número principal: CONTATO SUBIU, VENDA CAIU (ilustrativo)"
+  },
+  {
+   "frame": 356,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para 2"
+  },
+  {
+   "frame": 375,
+   "type": "tick",
+   "hero": false,
+   "what": "gráfico por canal entra"
+  },
+  {
+   "frame": 387,
+   "type": "tick",
+   "hero": false,
+   "what": "barra do Google"
+  },
+  {
+   "frame": 391,
+   "type": "tick",
+   "hero": false,
+   "what": "barra de indicação"
+  },
+  {
+   "frame": 450,
+   "type": "stamp",
+   "hero": false,
+   "what": "etiqueta GOOGLE LIDEROU OS CONTATOS"
+  },
+  {
+   "frame": 566,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para 3"
+  },
+  {
+   "frame": 585,
+   "type": "tick",
+   "hero": false,
+   "what": "lista de decisões entra"
+  },
+  {
+   "frame": 600,
+   "type": "tick",
+   "hero": false,
+   "what": "decisão 1"
+  },
+  {
+   "frame": 615,
+   "type": "tick",
+   "hero": false,
+   "what": "decisão 2"
+  },
+  {
+   "frame": 630,
+   "type": "tick",
+   "hero": false,
+   "what": "decisão 3"
+  },
+  {
+   "frame": 660,
+   "type": "stamp",
+   "hero": false,
+   "what": "etiqueta TODA SEGUNDA, EM TODA CONTA"
+  },
+  {
+   "frame": 791,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para o CTA"
+  },
+  {
+   "frame": 806,
+   "type": "tick",
+   "hero": false,
+   "what": "título do CTA"
+  },
+  {
+   "frame": 822,
+   "type": "stamp",
+   "hero": true,
+   "what": "CTA: Comenta RAIO-X"
+  },
+  {
+   "frame": 852,
+   "type": "thump",
+   "hero": false,
+   "what": "logo Ignite"
+  }
+ ]
+}

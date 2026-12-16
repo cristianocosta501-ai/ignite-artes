@@ -1,0 +1,199 @@
+{
+ "peca": "2026-12-23 12h reel 5 mudanças de 2026 que mexeram nos seus anúncios (retrofit de áudio)",
+ "fps": 30,
+ "frames": 1260,
+ "cues": [
+  {
+   "frame": 3,
+   "type": "impact",
+   "hero": true,
+   "what": "gancho: 5 mudanças de 2026 que mexeram nos seus anúncios"
+  },
+  {
+   "frame": 54,
+   "type": "stamp",
+   "hero": false,
+   "what": "etiqueta TODAS COM FONTE"
+  },
+  {
+   "frame": 69,
+   "type": "tick",
+   "hero": false,
+   "what": "pílula salva para janeiro"
+  },
+  {
+   "frame": 146,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para 1"
+  },
+  {
+   "frame": 165,
+   "type": "tick",
+   "hero": false,
+   "what": "painel de configurações entra"
+  },
+  {
+   "frame": 186,
+   "type": "typing",
+   "hero": false,
+   "what": "digita Ativado por padrão"
+  },
+  {
+   "frame": 228,
+   "type": "stamp",
+   "hero": false,
+   "what": "etiqueta O PAINEL PODE CONTAR MAIS VENDA"
+  },
+  {
+   "frame": 341,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para 2"
+  },
+  {
+   "frame": 360,
+   "type": "tick",
+   "hero": false,
+   "what": "gráfico de visitas entra"
+  },
+  {
+   "frame": 372,
+   "type": "tick",
+   "hero": false,
+   "what": "primeira barra"
+  },
+  {
+   "frame": 378,
+   "type": "tick",
+   "hero": false,
+   "what": "barra laranja de novembro"
+  },
+  {
+   "frame": 382,
+   "type": "tick",
+   "hero": false,
+   "what": "barra laranja de dezembro"
+  },
+  {
+   "frame": 423,
+   "type": "stamp",
+   "hero": false,
+   "what": "etiqueta ANÚNCIO NÃO DEPENDE DA POSIÇÃO ORGÂNICA"
+  },
+  {
+   "frame": 536,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para 3"
+  },
+  {
+   "frame": 555,
+   "type": "tick",
+   "hero": false,
+   "what": "lista entra"
+  },
+  {
+   "frame": 570,
+   "type": "tick",
+   "hero": false,
+   "what": "item ganha"
+  },
+  {
+   "frame": 588,
+   "type": "tick",
+   "hero": false,
+   "what": "item perde"
+  },
+  {
+   "frame": 618,
+   "type": "stamp",
+   "hero": false,
+   "what": "etiqueta ALCANCE MENOR PARA AGREGADORES"
+  },
+  {
+   "frame": 731,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para 4"
+  },
+  {
+   "frame": 750,
+   "type": "tick",
+   "hero": false,
+   "what": "gráfico por hora entra"
+  },
+  {
+   "frame": 771,
+   "type": "tick",
+   "hero": false,
+   "what": "barra laranja das 19h"
+  },
+  {
+   "frame": 813,
+   "type": "stamp",
+   "hero": true,
+   "what": "número principal: R$ 357,7 MI EM UMA HORA"
+  },
+  {
+   "frame": 926,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para 5"
+  },
+  {
+   "frame": 945,
+   "type": "tick",
+   "hero": false,
+   "what": "painel de pedidos entra"
+  },
+  {
+   "frame": 957,
+   "type": "tick",
+   "hero": false,
+   "what": "pedidos"
+  },
+  {
+   "frame": 964,
+   "type": "tick",
+   "hero": false,
+   "what": "tíquete médio"
+  },
+  {
+   "frame": 1008,
+   "type": "stamp",
+   "hero": false,
+   "what": "etiqueta O MESMO CUSTO POR VENDA PESA MAIS"
+  },
+  {
+   "frame": 1121,
+   "type": "whoosh",
+   "hero": false,
+   "what": "transição laranja para o CTA"
+  },
+  {
+   "frame": 1136,
+   "type": "stamp",
+   "hero": true,
+   "what": "CTA: Salva para planejar JANEIRO"
+  },
+  {
+   "frame": 1155,
+   "type": "tick",
+   "hero": false,
+   "what": "etiqueta medição, busca, original"
+  },
+  {
+   "frame": 1164,
+   "type": "tick",
+   "hero": false,
+   "what": "etiqueta noite, tíquete"
+  },
+  {
+   "frame": 1182,
+   "type": "thump",
+   "hero": false,
+   "what": "logo Ignite"
+  }
+ ]
+}

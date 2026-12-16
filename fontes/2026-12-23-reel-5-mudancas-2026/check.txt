@@ -1,0 +1,33 @@
+OK  frame    3 impact  HERÓI desvio -0.03 frames  gancho: 5 mudanças de 2026 que mexeram nos seus anúncios
+OK  frame   54 stamp         desvio 0.02 frames  etiqueta TODAS COM FONTE
+OK  frame   69 tick          desvio 0.0 frames  pílula salva para janeiro
+OK  frame  146 whoosh        desvio 0.04 frames  transição laranja para 1
+OK  frame  165 tick          desvio 0.0 frames  painel de configurações entra
+OK  frame  186 typing        desvio 0.02 frames  digita Ativado por padrão
+OK  frame  228 stamp         desvio 0.02 frames  etiqueta O PAINEL PODE CONTAR MAIS VENDA
+OK  frame  341 whoosh        desvio 0.04 frames  transição laranja para 2
+OK  frame  360 tick          desvio 0.0 frames  gráfico de visitas entra
+OK  frame  372 tick          desvio 0.0 frames  primeira barra
+OK  frame  378 tick          desvio 0.0 frames  barra laranja de novembro
+OK  frame  382 tick          desvio 0.0 frames  barra laranja de dezembro
+OK  frame  423 stamp         desvio 0.02 frames  etiqueta ANÚNCIO NÃO DEPENDE DA POSIÇÃO ORGÂNICA
+OK  frame  536 whoosh        desvio 0.04 frames  transição laranja para 3
+OK  frame  555 tick          desvio 0.0 frames  lista entra
+OK  frame  570 tick          desvio 0.0 frames  item ganha
+OK  frame  588 tick          desvio 0.0 frames  item perde
+OK  frame  618 stamp         desvio 0.02 frames  etiqueta ALCANCE MENOR PARA AGREGADORES
+OK  frame  731 whoosh        desvio 0.04 frames  transição laranja para 4
+OK  frame  750 tick          desvio 0.0 frames  gráfico por hora entra
+OK  frame  771 tick          desvio 0.0 frames  barra laranja das 19h
+OK  frame  813 stamp   HERÓI desvio 0.02 frames  número principal: R$ 357,7 MI EM UMA HORA
+OK  frame  926 whoosh        desvio 0.04 frames  transição laranja para 5
+OK  frame  945 tick          desvio 0.0 frames  painel de pedidos entra
+OK  frame  957 tick          desvio 0.0 frames  pedidos
+OK  frame  964 tick          desvio 0.0 frames  tíquete médio
+OK  frame 1008 stamp         desvio 0.02 frames  etiqueta O MESMO CUSTO POR VENDA PESA MAIS
+OK  frame 1121 whoosh        desvio 0.04 frames  transição laranja para o CTA
+OK  frame 1136 stamp   HERÓI desvio 0.02 frames  CTA: Salva para planejar JANEIRO
+OK  frame 1155 tick          desvio 0.0 frames  etiqueta medição, busca, original
+OK  frame 1164 tick          desvio 0.0 frames  etiqueta noite, tíquete
+OK  frame 1182 thump         desvio -0.0 frames  logo Ignite
+RESULTADO: 32/32 sons no frame (tolerância ±1)

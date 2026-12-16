@@ -1,0 +1,26 @@
+OK  frame    3 impact  HERÓI desvio -0.03 frames  gancho: o painel que a gente abre toda segunda
+OK  frame   54 stamp         desvio 0.02 frames  etiqueta VENDA PRIMEIRO
+OK  frame   69 tick          desvio 0.0 frames  pílula por dentro da operação
+OK  frame  146 whoosh        desvio 0.04 frames  transição laranja para 1
+OK  frame  165 tick          desvio 0.0 frames  painel entra
+OK  frame  177 tick          desvio 0.0 frames  contatos
+OK  frame  184 tick          desvio 0.0 frames  tempo de resposta
+OK  frame  192 tick          desvio 0.0 frames  orçamentos
+OK  frame  199 tick          desvio 0.0 frames  vendas
+OK  frame  240 stamp   HERÓI desvio 0.02 frames  número principal: CONTATO SUBIU, VENDA CAIU (ilustrativo)
+OK  frame  356 whoosh        desvio 0.04 frames  transição laranja para 2
+OK  frame  375 tick          desvio 0.0 frames  gráfico por canal entra
+OK  frame  387 tick          desvio 0.0 frames  barra do Google
+OK  frame  391 tick          desvio 0.0 frames  barra de indicação
+OK  frame  450 stamp         desvio 0.02 frames  etiqueta GOOGLE LIDEROU OS CONTATOS
+OK  frame  566 whoosh        desvio 0.04 frames  transição laranja para 3
+OK  frame  585 tick          desvio 0.0 frames  lista de decisões entra
+OK  frame  600 tick          desvio 0.0 frames  decisão 1
+OK  frame  615 tick          desvio 0.0 frames  decisão 2
+OK  frame  630 tick          desvio 0.0 frames  decisão 3
+OK  frame  660 stamp         desvio 0.02 frames  etiqueta TODA SEGUNDA, EM TODA CONTA
+OK  frame  791 whoosh        desvio 0.04 frames  transição laranja para o CTA
+OK  frame  806 tick          desvio 0.0 frames  título do CTA
+OK  frame  822 stamp   HERÓI desvio 0.02 frames  CTA: Comenta RAIO-X
+OK  frame  852 thump         desvio -0.0 frames  logo Ignite
+RESULTADO: 25/25 sons no frame (tolerância ±1)

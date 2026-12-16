@@ -1,0 +1,27 @@
+OK  frame    3 impact  HERÓI desvio -0.03 frames  gancho: a verba de janeiro em 3 contas
+OK  frame   54 stamp         desvio 0.02 frames  etiqueta SEM CHUTE
+OK  frame   69 tick          desvio 0.0 frames  pílula pega uma calculadora
+OK  frame  146 whoosh        desvio 0.04 frames  transição laranja para 1
+OK  frame  165 tick          desvio 0.0 frames  planilha entra
+OK  frame  177 tick          desvio 0.0 frames  linha 1
+OK  frame  195 tick          desvio 0.0 frames  linha 2
+OK  frame  216 tick          desvio 0.0 frames  linha 3
+OK  frame  240 stamp         desvio 0.02 frames  etiqueta 10 x 4 = 40
+OK  frame  356 whoosh        desvio 0.04 frames  transição laranja para 2
+OK  frame  375 tick          desvio 0.0 frames  planilha entra
+OK  frame  387 tick          desvio 0.0 frames  linha 1
+OK  frame  405 tick          desvio 0.0 frames  linha 2
+OK  frame  426 tick          desvio 0.0 frames  linha 3
+OK  frame  450 stamp         desvio 0.02 frames  etiqueta 40 x 3 = 120
+OK  frame  566 whoosh        desvio 0.04 frames  transição laranja para 3
+OK  frame  585 tick          desvio 0.0 frames  planilha entra
+OK  frame  597 tick          desvio 0.0 frames  linha 1
+OK  frame  615 tick          desvio 0.0 frames  linha 2
+OK  frame  636 tick          desvio 0.0 frames  linha 3
+OK  frame  660 stamp   HERÓI desvio 0.02 frames  número principal: 120 x R$ 25 = R$ 3.000 (exemplo)
+OK  frame  684 tick          desvio 0.0 frames  pílula use o custo real do seu painel
+OK  frame  791 whoosh        desvio 0.04 frames  transição laranja para o CTA
+OK  frame  808 stamp   HERÓI desvio 0.02 frames  CTA: Salva e faz a SUA CONTA
+OK  frame  825 tick          desvio 0.0 frames  etiqueta vendas, orçamentos, contatos, verba
+OK  frame  852 thump         desvio -0.0 frames  logo Ignite
+RESULTADO: 26/26 sons no frame (tolerância ±1)
