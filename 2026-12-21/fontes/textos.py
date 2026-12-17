@@ -4,7 +4,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 
 P1 = """Desde 16 de dezembro, o anúncio do Google pode aparecer dentro da resposta de IA, e não só em volta dela.
 
-O Google anunciou que os anúncios nos Resumos de IA e no Modo IA chegaram ao Brasil e ao México. O post de Dan Taylor, vice-presidente de anúncios globais, foi direto: "Today: We're bringing ads in AI Mode and AI Overviews to users in Brazil and Mexico!". Segundo o Tecnoblog, entram anúncios de texto e de Shopping, marcados como "Patrocinado". Em alguns casos, o Gemini pode gerar um texto curto ligando o anúncio à pergunta, e esse texto o anunciante não edita.
+O Google anunciou que os anúncios nos Resumos de IA e no Modo IA chegaram ao Brasil e ao México. O post de Dan Taylor, executivo de anúncios do Google, foi direto: "Today: We're bringing ads in AI Mode and AI Overviews to users in Brazil and Mexico!". Segundo o Tecnoblog, entram anúncios de texto e de Shopping, marcados como "Patrocinado". Em alguns casos, o Gemini pode gerar um texto curto ligando o anúncio à pergunta, e esse texto o anunciante não edita.
 
 A notícia não diz quais campanhas entram, se haverá relatório separado desse espaço nem como excluir. Enquanto isso não sai, na minha leitura, vale cuidar do que está sob o seu controle:
 
