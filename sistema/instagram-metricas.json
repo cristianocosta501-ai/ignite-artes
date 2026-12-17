@@ -1,5 +1,5 @@
 {
-"fetchedAt": "2026-12-16T08:27:00Z",
+"fetchedAt": "2026-12-17T08:22:00Z",
 "source": "Metricool",
 "profile": "ignit.agency",
 "followers": 64,
@@ -621,6 +621,12 @@
 "followers": 64,
 "reach": 22,
 "views": 174
+},
+{
+"d": "2026-12-16",
+"followers": 64,
+"reach": 18,
+"views": 75
 }
 ],
 "posts": [
@@ -1410,11 +1416,11 @@
 "region": "Brasil",
 "title": "Tráfego pago com pouca verba: por onde começar",
 "url": "https://www.instagram.com/p/Dgkqaf4DVR0/",
-"reach": 17,
-"views": 45,
-"likes": 9,
+"reach": 18,
+"views": 47,
+"likes": 10,
 "comments": 0,
-"saves": 4,
+"saves": 5,
 "shares": 0
 },
 {
@@ -1436,8 +1442,8 @@
 "region": "Brasil",
 "title": "Por que a plataforma não sabe quem comprou",
 "url": "https://www.instagram.com/p/Dgn4WgLJfXG/",
-"reach": 17,
-"views": 39,
+"reach": 18,
+"views": 40,
 "likes": 10,
 "comments": 0,
 "saves": 4,
@@ -1449,8 +1455,8 @@
 "region": "Brasil",
 "title": "O que muda na conta de anúncios em dezembro",
 "url": "https://www.instagram.com/p/DgnPUfrpVKW/",
-"reach": 19,
-"views": 28,
+"reach": 20,
+"views": 29,
 "likes": 8,
 "comments": 0,
 "saves": 4,
@@ -1540,8 +1546,8 @@
 "region": "Brasil",
 "title": "Meta Ads: o que pode ter ligado sem você saber",
 "url": "https://www.instagram.com/p/Dgu3mhpG-9G/",
-"reach": 16,
-"views": 48,
+"reach": 17,
+"views": 49,
 "likes": 11,
 "comments": 0,
 "saves": 5,
@@ -1670,9 +1676,9 @@
 "region": "Brasil",
 "title": "Sua venda pode estar sendo contada duas vezes",
 "url": "https://www.instagram.com/p/Dg8AqigDMpr/",
-"reach": 15,
-"views": 38,
-"likes": 12,
+"reach": 16,
+"views": 39,
+"likes": 13,
 "comments": 0,
 "saves": 5,
 "shares": 0
@@ -1697,9 +1703,9 @@
 "title": "Seu anúncio no Meta Ads traz curioso ou comprador?",
 "url": "https://www.instagram.com/reel/Dg8dD4kzaHM/",
 "reach": 12,
-"views": 23,
+"views": 25,
 "likes": 10,
-"comments": 0,
+"comments": 2,
 "saves": 2,
 "shares": 0
 },
@@ -1709,22 +1715,28 @@
 "region": "Brasil",
 "title": "Como otimizar anúncios no Meta Ads antes do Natal",
 "url": "https://www.instagram.com/reel/Dg-Tu8TBymT/",
-"reach": 12,
-"views": 20,
+"reach": 17,
+"views": 26,
 "likes": 9,
+"comments": 0,
+"saves": 4,
+"shares": 0
+},
+{
+"date": "2026-12-16",
+"type": "Carrossel",
+"region": "Brasil",
+"title": "Como aumentar o alcance no Instagram em 2026",
+"url": "https://www.instagram.com/p/DhA47dEGyny/",
+"reach": 8,
+"views": 22,
+"likes": 5,
 "comments": 0,
 "saves": 4,
 "shares": 0
 }
 ],
 "queue": [
-{
-"date": "2026-12-16",
-"time": "12h",
-"type": "Carrossel",
-"region": "Brasil",
-"title": "Como aumentar o alcance no Instagram em 2026"
-},
 {
 "date": "2026-12-17",
 "time": "12h",

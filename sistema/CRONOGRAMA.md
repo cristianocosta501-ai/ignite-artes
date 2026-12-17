@@ -8,8 +8,8 @@ Até 30/12 não há peça para produzir. O retrofit de áudio de todos os Reels 
 
 | Data | Hora | Tipo | Pilar | Assunto | Status |
 |---|---|---|---|---|---|
-| Ter 15/12 | 12h | Reel | Otimização | 3 ajustes de 5 minutos no Meta Ads antes do Natal | Na fila (Cristiano, 14/12); áudio refeito em 15/12, 24/24 sons no frame |
-| Qua 16/12 | 12h | Carrossel | Otimização | Como aumentar o alcance no Instagram em 2026 | Na fila (Cristiano, 14/12) |
+| Ter 15/12 | 12h | Reel | Otimização | 3 ajustes de 5 minutos no Meta Ads antes do Natal | Publicado em 15/12 (Cristiano); áudio refeito em 15/12, 24/24 sons no frame |
+| Qua 16/12 | 12h | Carrossel | Otimização | Como aumentar o alcance no Instagram em 2026 | Publicado em 16/12 (Cristiano) |
 | Qui 17/12 | 12h | Reel | Serviços | O que tem dentro de um RAIO-X da sua conta | Na fila (Cristiano, 14/12); áudio refeito em 15/12, 25/25 sons no frame |
 | Sex 18/12 | 12h | Carrossel | Otimização | O que fazer na conta de anúncios antes do recesso | Na fila (Cristiano, 14/12) |
 | Seg 21/12 | 12h | Reel | Otimização | O cliente pediu orçamento e sumiu | Na fila (Cristiano, 14/12); áudio refeito em 15/12, 28/28 sons no frame |
