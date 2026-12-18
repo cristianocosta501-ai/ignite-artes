@@ -1,5 +1,5 @@
 {
-"fetchedAt": "2026-12-17T08:22:00Z",
+"fetchedAt": "2026-12-18T08:22:00Z",
 "source": "Metricool",
 "profile": "ignit.agency",
 "followers": 64,
@@ -627,6 +627,12 @@
 "followers": 64,
 "reach": 18,
 "views": 75
+},
+{
+"d": "2026-12-17",
+"followers": 64,
+"reach": 12,
+"views": 69
 }
 ],
 "posts": [
@@ -1728,22 +1734,41 @@
 "region": "Brasil",
 "title": "Como aumentar o alcance no Instagram em 2026",
 "url": "https://www.instagram.com/p/DhA47dEGyny/",
-"reach": 8,
-"views": 22,
-"likes": 5,
+"reach": 10,
+"views": 31,
+"likes": 6,
 "comments": 0,
-"saves": 4,
+"saves": 5,
+"shares": 0
+},
+{
+"date": "2026-12-17",
+"type": "Reel",
+"region": "Brasil",
+"title": "O que é o RAIO-X da conta de anúncios da Ignite",
+"url": "https://www.instagram.com/reel/DhDdkz1BPIp/",
+"reach": 11,
+"views": 19,
+"likes": 6,
+"comments": 0,
+"saves": 5,
+"shares": 0
+},
+{
+"date": "2026-12-17",
+"type": "Reel",
+"region": "EUA",
+"title": "Brasileiro com negócio nos EUA: anúncio em português sem filtro de cidade e raio é dinheiro vazando em dólar.",
+"url": "https://www.instagram.com/reel/Dg-I--YvQ7a/",
+"reach": 9,
+"views": 19,
+"likes": 7,
+"comments": 0,
+"saves": 3,
 "shares": 0
 }
 ],
 "queue": [
-{
-"date": "2026-12-17",
-"time": "12h",
-"type": "Reel",
-"region": "Brasil",
-"title": "O que tem dentro de um RAIO-X da sua conta"
-},
 {
 "date": "2026-12-18",
 "time": "12h",
