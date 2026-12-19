@@ -1,5 +1,5 @@
 {
-"fetchedAt": "2026-12-18T08:22:00Z",
+"fetchedAt": "2026-12-19T08:30:00Z",
 "source": "Metricool",
 "profile": "ignit.agency",
 "followers": 64,
@@ -631,8 +631,14 @@
 {
 "d": "2026-12-17",
 "followers": 64,
-"reach": 12,
-"views": 69
+"reach": 13,
+"views": 71
+},
+{
+"d": "2026-12-18",
+"followers": 64,
+"reach": 14,
+"views": 83
 }
 ],
 "posts": [
@@ -1344,12 +1350,12 @@
 "region": "Brasil",
 "title": "Por que desligar o anúncio quando a agenda enche é um erro",
 "url": "https://www.instagram.com/reel/DgfMzJaBnuL/",
-"comments": 0,
-"likes": 8,
 "reach": 37,
+"views": 65,
+"likes": 8,
+"comments": 0,
 "saves": 5,
-"shares": 2,
-"views": 65
+"shares": 2
 },
 {
 "date": "2026-12-03",
@@ -1357,12 +1363,12 @@
 "region": "Brasil",
 "title": "Por que o público semelhante parou de trazer venda",
 "url": "https://www.instagram.com/p/DgfhFLRCGtd/",
-"comments": 0,
-"likes": 7,
 "reach": 15,
+"views": 27,
+"likes": 7,
+"comments": 0,
 "saves": 4,
-"shares": 0,
-"views": 27
+"shares": 0
 },
 {
 "date": "2026-12-03",
@@ -1370,12 +1376,12 @@
 "region": "Brasil",
 "title": "Desconto todo mês ensina o cliente a esperar",
 "url": "https://www.instagram.com/p/DggKEy_CA3w/",
-"comments": 0,
-"likes": 9,
 "reach": 13,
+"views": 23,
+"likes": 9,
+"comments": 0,
 "saves": 3,
-"shares": 0,
-"views": 23
+"shares": 0
 },
 {
 "date": "2026-12-04",
@@ -1591,8 +1597,8 @@
 "region": "Portugal e Espanha",
 "title": "Negócio em euro: a sua fatura mudou de preço",
 "url": "https://www.instagram.com/reel/DgzzI6Mh1MC/",
-"reach": 17,
-"views": 30,
+"reach": 18,
+"views": 31,
 "likes": 10,
 "comments": 3,
 "saves": 4,
@@ -1682,8 +1688,8 @@
 "region": "Brasil",
 "title": "Sua venda pode estar sendo contada duas vezes",
 "url": "https://www.instagram.com/p/Dg8AqigDMpr/",
-"reach": 16,
-"views": 39,
+"reach": 17,
+"views": 40,
 "likes": 13,
 "comments": 0,
 "saves": 5,
@@ -1696,8 +1702,8 @@
 "title": "Anúncios no Google: Natal no balcão",
 "url": "https://www.instagram.com/p/Dg7vkluG352/",
 "reach": 18,
-"views": 55,
-"likes": 12,
+"views": 56,
+"likes": 13,
 "comments": 0,
 "saves": 4,
 "shares": 0
@@ -1711,7 +1717,7 @@
 "reach": 12,
 "views": 25,
 "likes": 10,
-"comments": 2,
+"comments": 3,
 "saves": 2,
 "shares": 0
 },
@@ -1747,8 +1753,8 @@
 "region": "Brasil",
 "title": "O que é o RAIO-X da conta de anúncios da Ignite",
 "url": "https://www.instagram.com/reel/DhDdkz1BPIp/",
-"reach": 11,
-"views": 19,
+"reach": 13,
+"views": 22,
 "likes": 6,
 "comments": 0,
 "saves": 5,
@@ -1760,22 +1766,41 @@
 "region": "EUA",
 "title": "Brasileiro com negócio nos EUA: anúncio em português sem filtro de cidade e raio é dinheiro vazando em dólar.",
 "url": "https://www.instagram.com/reel/Dg-I--YvQ7a/",
-"reach": 9,
-"views": 19,
+"reach": 10,
+"views": 20,
 "likes": 7,
 "comments": 0,
 "saves": 3,
 "shares": 0
+},
+{
+"date": "2026-12-18",
+"type": "Carrossel",
+"region": "Brasil",
+"title": "O que fazer na conta de anúncios antes do recesso de fim de ano",
+"url": "https://www.instagram.com/p/DhGCT0EFD-l/",
+"reach": 12,
+"views": 30,
+"likes": 7,
+"comments": 0,
+"saves": 5,
+"shares": 0
+},
+{
+"date": "2026-12-18",
+"type": "Carrossel",
+"region": "Brasil",
+"title": "Antes de colocar mais dinheiro no Meta Ads, confere esses 5 vazamentos.",
+"url": "https://www.instagram.com/p/Dg8CIMSDOaR/",
+"reach": 10,
+"views": 31,
+"likes": 7,
+"comments": 0,
+"saves": 5,
+"shares": 0
 }
 ],
 "queue": [
-{
-"date": "2026-12-18",
-"time": "12h",
-"type": "Carrossel",
-"region": "Brasil",
-"title": "O que fazer na conta de anúncios antes do recesso"
-},
 {
 "date": "2026-12-21",
 "time": "12h",
@@ -1796,6 +1821,27 @@
 "type": "Reel",
 "region": "Brasil",
 "title": "5 mudanças de 2026 que mexeram nos seus anúncios"
+},
+{
+"date": "2026-12-28",
+"time": "12h",
+"type": "Reel",
+"region": "Brasil",
+"title": "A verba de janeiro em 3 contas"
+},
+{
+"date": "2026-12-29",
+"time": "12h",
+"type": "Carrossel",
+"region": "Brasil",
+"title": "O que muda no marketing da pequena empresa em 2027"
+},
+{
+"date": "2026-12-30",
+"time": "12h",
+"type": "Reel",
+"region": "Brasil",
+"title": "O painel que a Ignite abre toda segunda"
 }
 ]
 }
