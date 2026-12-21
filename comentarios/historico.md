@@ -139,3 +139,9 @@
 - Pistas fora da regra (posts dentro dos temas e da janela pelo ID, mas não abertos; sem comentário pronto), links dados pela newsletter Shareable TL;DR de 17/12/2026. Autor: Bram Van der Hallen, especialista em Meta Ads, em inglês. Criação de vários anúncios de uma vez na Meta (pelo ID, 17/12) https://www.linkedin.com/posts/bramvanderhallen_meta-added-a-new-option-to-quickly-create-activity-7539251322806599680-wOYC · Horário comercial em campanhas de lead da Meta (pelo ID, 16/12 à tarde) https://www.linkedin.com/posts/bramvanderhallen_a-welcome-update-for-lead-gen-campaigns-activity-7538952949528608768-rZ7R
 - Vigésimo quinto dia útil seguido sem post (cinco semanas inteiras): a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
 - Lista de alvos sem alterações; nenhum nome novo nesta semana.
+
+## 2026-12-21 (segunda)
+- Nenhum post sugerido. Três buscas no LinkedIn (Meta Ads, Google Ads, mídia paga, tráfego pago, AI Max, Performance Max, Natal, varejo, retail media, CAC, atribuição, criativo e prefixo de ID 7540 das publicações de 19 a 21/12) só devolveram posts de 2021 a meados de 2026, páginas de perfil e matérias de veículos. A abertura de 10 páginas e perfis da lista (Meio & Mensagem, E-Commerce Brasil, Google Ads, Mercado & Consumo, Rafael Kiso, Gustavo Esteves, IAB Brasil, Eduardo Terra, TikTok for Business, Propmark) falhou por permissão de leitura não concedida nesta execução. Nada foi completado com post antigo.
+- Nenhuma pista fora da regra hoje: as páginas lidas (resumo diário do AdExchanger de 21/12, PPC News Feed) não traziam link de post do LinkedIn dentro da janela.
+- Vigésimo sexto dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
+- Lista de alvos sem alterações; nenhum nome novo nesta semana.
