@@ -1,5 +1,5 @@
 {
-"fetchedAt": "2026-12-20T08:30:00Z",
+"fetchedAt": "2026-12-21T08:22:00Z",
 "source": "Metricool",
 "profile": "ignit.agency",
 "followers": 64,
@@ -644,7 +644,13 @@
 "d": "2026-12-19",
 "followers": 64,
 "reach": 4,
-"views": 13
+"views": 14
+},
+{
+"d": "2026-12-20",
+"followers": 64,
+"reach": 2,
+"views": 7
 }
 ],
 "posts": [
@@ -1682,7 +1688,7 @@
 "title": "Negócio em Portugal e Espanha: a Black Friday acabou",
 "url": "https://www.instagram.com/reel/Dg7hEI4zO7T/",
 "reach": 34,
-"views": 55,
+"views": 56,
 "likes": 10,
 "comments": 0,
 "saves": 5,
@@ -1720,7 +1726,7 @@
 "region": "Brasil",
 "title": "Seu anúncio no Meta Ads traz curioso ou comprador?",
 "url": "https://www.instagram.com/reel/Dg8dD4kzaHM/",
-"reach": 12,
+"reach": 13,
 "views": 25,
 "likes": 10,
 "comments": 3,
@@ -1734,8 +1740,8 @@
 "title": "Como otimizar anúncios no Meta Ads antes do Natal",
 "url": "https://www.instagram.com/reel/Dg-Tu8TBymT/",
 "reach": 17,
-"views": 26,
-"likes": 9,
+"views": 27,
+"likes": 10,
 "comments": 0,
 "saves": 4,
 "shares": 0
@@ -1760,7 +1766,7 @@
 "title": "O que é o RAIO-X da conta de anúncios da Ignite",
 "url": "https://www.instagram.com/reel/DhDdkz1BPIp/",
 "reach": 13,
-"views": 23,
+"views": 24,
 "likes": 6,
 "comments": 0,
 "saves": 5,
@@ -1772,8 +1778,8 @@
 "region": "EUA",
 "title": "Brasileiro com negócio nos EUA: anúncio em português sem filtro de cidade e raio é dinheiro vazando em dólar.",
 "url": "https://www.instagram.com/reel/Dg-I--YvQ7a/",
-"reach": 10,
-"views": 20,
+"reach": 11,
+"views": 21,
 "likes": 7,
 "comments": 0,
 "saves": 3,
@@ -1786,7 +1792,7 @@
 "title": "O que fazer na conta de anúncios antes do recesso de fim de ano",
 "url": "https://www.instagram.com/p/DhGCT0EFD-l/",
 "reach": 12,
-"views": 36,
+"views": 40,
 "likes": 7,
 "comments": 0,
 "saves": 5,
