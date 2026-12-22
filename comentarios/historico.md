@@ -145,3 +145,9 @@
 - Nenhuma pista fora da regra hoje: as páginas lidas (resumo diário do AdExchanger de 21/12, PPC News Feed) não traziam link de post do LinkedIn dentro da janela.
 - Vigésimo sexto dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
 - Lista de alvos sem alterações; nenhum nome novo nesta semana.
+
+## 2026-12-22 (terça)
+- Nenhum post sugerido. Duas buscas no LinkedIn (Meta Ads, Google Ads, mídia paga, tráfego pago, Natal, varejo, marketing e prefixo de ID 7541 das publicações de 21 e 22/12) só devolveram posts de 2020 a 2023, páginas de perfil e matérias de veículos. A abertura de 6 páginas e perfis da lista (Meio & Mensagem, E-Commerce Brasil, Google Ads, Rafael Kiso, Mercado & Consumo, Gustavo Esteves) falhou por permissão de leitura não concedida nesta execução. Nada foi completado com post antigo.
+- Pista fora da regra (post não aberto, fora dos temas de mídia paga e fora das 48 horas, sem comentário pronto), link dado pelo resumo do Search Engine Roundtable de 21/12/2026: Michel van Luijtelaar, sobre a API do Perfil da Empresa no Google ter ficado cerca de 56 horas sem entregar avaliações novas; pelo ID, a publicação é de 19/12 por volta das 12h UTC. Em inglês. https://www.linkedin.com/posts/michelvanluijtelaar_localseo-googlebusinessprofile-reviews-share-7540030872104660992-TIg4/
+- Vigésimo sétimo dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
+- Lista de alvos sem alterações; nenhum nome novo nesta semana.
