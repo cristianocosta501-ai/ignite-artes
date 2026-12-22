@@ -12,7 +12,7 @@ Até 30/12 não há peça para produzir. O retrofit de áudio de todos os Reels 
 | Qua 16/12 | 12h | Carrossel | Otimização | Como aumentar o alcance no Instagram em 2026 | Publicado em 16/12 (Cristiano) |
 | Qui 17/12 | 12h | Reel | Serviços | O que tem dentro de um RAIO-X da sua conta | Publicado em 17/12 (Cristiano); áudio refeito em 15/12, 25/25 sons no frame |
 | Sex 18/12 | 12h | Carrossel | Otimização | O que fazer na conta de anúncios antes do recesso | Publicado em 18/12 (Cristiano) |
-| Seg 21/12 | 12h | Reel | Otimização | O cliente pediu orçamento e sumiu | Na fila (Cristiano, 14/12); áudio refeito em 15/12, 28/28 sons no frame |
+| Seg 21/12 | 12h | Reel | Otimização | O cliente pediu orçamento e sumiu | Publicado em 21/12 (Cristiano); áudio refeito em 15/12, 28/28 sons no frame |
 | Ter 22/12 | 12h | Carrossel | Serviços | O que entra num mês de Ignite | Na fila (Cristiano, 14/12) |
 | Qua 23/12 | 12h | Reel | Tendências | 5 mudanças de 2026 que mexeram nos seus anúncios | Na fila (Cristiano, 14/12); áudio refeito em 16/12, 32/32 sons no frame |
 | Seg 28/12 | 12h | Reel | Otimização | A verba de janeiro em 3 contas | Na fila (Cristiano, 14/12); áudio refeito em 16/12, 26/26 sons no frame |
