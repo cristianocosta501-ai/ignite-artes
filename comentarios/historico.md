@@ -151,3 +151,9 @@
 - Pista fora da regra (post não aberto, fora dos temas de mídia paga e fora das 48 horas, sem comentário pronto), link dado pelo resumo do Search Engine Roundtable de 21/12/2026: Michel van Luijtelaar, sobre a API do Perfil da Empresa no Google ter ficado cerca de 56 horas sem entregar avaliações novas; pelo ID, a publicação é de 19/12 por volta das 12h UTC. Em inglês. https://www.linkedin.com/posts/michelvanluijtelaar_localseo-googlebusinessprofile-reviews-share-7540030872104660992-TIg4/
 - Vigésimo sétimo dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
 - Lista de alvos sem alterações; nenhum nome novo nesta semana.
+
+## 2026-12-23 (quarta)
+- Nenhum post sugerido. Duas buscas no LinkedIn (Meta Ads, Google Ads, mídia paga, tráfego pago, marketing, varejo, retail media, Natal e prefixo de ID 7542 das publicações de 22 e 23/12) só devolveram posts de 2020 a 2023. A abertura de 6 páginas e perfis da lista (Meio & Mensagem, E-Commerce Brasil, Google Ads, Rafael Kiso, Mercado & Consumo, Gustavo Esteves) falhou por permissão de leitura não concedida nesta execução. Nada foi completado com post antigo.
+- Pista fora da regra (post não aberto e sem link, sem comentário pronto): Christian Amling escreveu no LinkedIn em 21/12 sobre um servidor MCP do Search Console não anunciado pelo Google, segundo a PPC Land de 23/12; a matéria não traz a URL do post. Tema de SEO, em inglês ou alemão, não conferido.
+- Vigésimo oitavo dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
+- Lista de alvos sem alterações; nenhum nome novo nesta semana.
