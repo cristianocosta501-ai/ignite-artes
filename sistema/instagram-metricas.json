@@ -1,8 +1,8 @@
 {
-"fetchedAt": "2026-12-22T08:30:00Z",
+"fetchedAt": "2026-12-23T08:30:00Z",
 "source": "Metricool",
 "profile": "ignit.agency",
-"followers": 64,
+"followers": 63,
 "daily": [
 {
 "d": "2026-09-04",
@@ -655,8 +655,14 @@
 {
 "d": "2026-12-21",
 "followers": 64,
-"reach": 16,
-"views": 49
+"reach": 17,
+"views": 53
+},
+{
+"d": "2026-12-22",
+"followers": 63,
+"reach": 12,
+"views": 63
 }
 ],
 "posts": [
@@ -1797,8 +1803,8 @@
 "region": "Brasil",
 "title": "O que fazer na conta de anúncios antes do recesso de fim de ano",
 "url": "https://www.instagram.com/p/DhGCT0EFD-l/",
-"reach": 12,
-"views": 40,
+"reach": 13,
+"views": 41,
 "likes": 7,
 "comments": 0,
 "saves": 5,
@@ -1810,8 +1816,8 @@
 "region": "Brasil",
 "title": "Antes de colocar mais dinheiro no Meta Ads, confere esses 5 vazamentos.",
 "url": "https://www.instagram.com/p/Dg8CIMSDOaR/",
-"reach": 10,
-"views": 35,
+"reach": 12,
+"views": 40,
 "likes": 7,
 "comments": 0,
 "saves": 5,
@@ -1823,8 +1829,8 @@
 "region": "Brasil",
 "title": "O cliente pediu orçamento e sumiu",
 "url": "https://www.instagram.com/reel/DhNwanSgplf/",
-"reach": 13,
-"views": 25,
+"reach": 15,
+"views": 27,
 "likes": 7,
 "comments": 0,
 "saves": 5,
@@ -1836,22 +1842,41 @@
 "region": "Brasil",
 "title": "Cola esses 3 prompts antes de aumentar o orçamento: um para achar onde o comprador desiste, um para reescrever a primeira frase com filtro e um para qualificar no WhatsApp antes de passar preço.",
 "url": "https://www.instagram.com/reel/DhDv0dCObH_/",
-"reach": 5,
-"views": 11,
-"likes": 4,
+"reach": 8,
+"views": 14,
+"likes": 5,
 "comments": 0,
-"saves": 1,
+"saves": 2,
+"shares": 0
+},
+{
+"date": "2026-12-22",
+"type": "Carrossel",
+"region": "Brasil",
+"title": "O que entra num mês de Ignite",
+"url": "https://www.instagram.com/p/DhQVLKapfkB/",
+"reach": 10,
+"views": 29,
+"likes": 6,
+"comments": 0,
+"saves": 3,
+"shares": 0
+},
+{
+"date": "2026-12-22",
+"type": "Carrossel",
+"region": "Geral",
+"title": "Brasileiro lá fora: WhatsApp ou página para anunciar?",
+"url": "https://www.instagram.com/p/Dg8C_aOjGcr/",
+"reach": 6,
+"views": 18,
+"likes": 5,
+"comments": 0,
+"saves": 3,
 "shares": 0
 }
 ],
 "queue": [
-{
-"date": "2026-12-22",
-"time": "12h",
-"type": "Carrossel",
-"region": "Brasil",
-"title": "O que entra num mês de Ignite"
-},
 {
 "date": "2026-12-23",
 "time": "12h",
