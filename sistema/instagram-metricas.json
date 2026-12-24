@@ -1,5 +1,5 @@
 {
-"fetchedAt": "2026-12-23T08:30:00Z",
+"fetchedAt": "2026-12-24T08:30:00Z",
 "source": "Metricool",
 "profile": "ignit.agency",
 "followers": 63,
@@ -661,8 +661,14 @@
 {
 "d": "2026-12-22",
 "followers": 63,
-"reach": 12,
+"reach": 13,
 "views": 63
+},
+{
+"d": "2026-12-23",
+"followers": 63,
+"reach": 15,
+"views": 78
 }
 ],
 "posts": [
@@ -1660,8 +1666,8 @@
 "region": "Brasil",
 "title": "Marketing para pequenas empresas: parcelado ou Pix no anúncio de Natal",
 "url": "https://www.instagram.com/reel/Dg2lIsLPXQB/",
-"reach": 13,
-"views": 24,
+"reach": 14,
+"views": 25,
 "likes": 9,
 "comments": 0,
 "saves": 4,
@@ -1726,7 +1732,7 @@
 "title": "Anúncios no Google: Natal no balcão",
 "url": "https://www.instagram.com/p/Dg7vkluG352/",
 "reach": 18,
-"views": 56,
+"views": 58,
 "likes": 13,
 "comments": 0,
 "saves": 4,
@@ -1804,7 +1810,7 @@
 "title": "O que fazer na conta de anúncios antes do recesso de fim de ano",
 "url": "https://www.instagram.com/p/DhGCT0EFD-l/",
 "reach": 13,
-"views": 41,
+"views": 44,
 "likes": 7,
 "comments": 0,
 "saves": 5,
@@ -1816,8 +1822,8 @@
 "region": "Brasil",
 "title": "Antes de colocar mais dinheiro no Meta Ads, confere esses 5 vazamentos.",
 "url": "https://www.instagram.com/p/Dg8CIMSDOaR/",
-"reach": 12,
-"views": 40,
+"reach": 14,
+"views": 44,
 "likes": 7,
 "comments": 0,
 "saves": 5,
@@ -1842,11 +1848,11 @@
 "region": "Brasil",
 "title": "Cola esses 3 prompts antes de aumentar o orçamento: um para achar onde o comprador desiste, um para reescrever a primeira frase com filtro e um para qualificar no WhatsApp antes de passar preço.",
 "url": "https://www.instagram.com/reel/DhDv0dCObH_/",
-"reach": 8,
-"views": 14,
-"likes": 5,
+"reach": 10,
+"views": 16,
+"likes": 7,
 "comments": 0,
-"saves": 2,
+"saves": 4,
 "shares": 0
 },
 {
@@ -1855,11 +1861,11 @@
 "region": "Brasil",
 "title": "O que entra num mês de Ignite",
 "url": "https://www.instagram.com/p/DhQVLKapfkB/",
-"reach": 10,
-"views": 29,
-"likes": 6,
+"reach": 15,
+"views": 39,
+"likes": 9,
 "comments": 0,
-"saves": 3,
+"saves": 5,
 "shares": 0
 },
 {
@@ -1868,22 +1874,41 @@
 "region": "Geral",
 "title": "Brasileiro lá fora: WhatsApp ou página para anunciar?",
 "url": "https://www.instagram.com/p/Dg8C_aOjGcr/",
-"reach": 6,
-"views": 18,
-"likes": 5,
+"reach": 10,
+"views": 30,
+"likes": 7,
 "comments": 0,
-"saves": 3,
+"saves": 5,
+"shares": 0
+},
+{
+"date": "2026-12-23",
+"type": "Reel",
+"region": "Brasil",
+"title": "5 mudanças de 2026 que mexeram nos seus anúncios",
+"url": "https://www.instagram.com/reel/DhS6CSHh_k4/",
+"reach": 11,
+"views": 21,
+"likes": 7,
+"comments": 0,
+"saves": 5,
+"shares": 0
+},
+{
+"date": "2026-12-23",
+"type": "Reel",
+"region": "Brasil",
+"title": "Seu anúncio não quebrou. Seu público cansou de ver o mesmo criativo.",
+"url": "https://www.instagram.com/reel/DhEKqhVMmWW/",
+"reach": 8,
+"views": 13,
+"likes": 8,
+"comments": 0,
+"saves": 5,
 "shares": 0
 }
 ],
 "queue": [
-{
-"date": "2026-12-23",
-"time": "12h",
-"type": "Reel",
-"region": "Brasil",
-"title": "5 mudanças de 2026 que mexeram nos seus anúncios"
-},
 {
 "date": "2026-12-28",
 "time": "12h",
