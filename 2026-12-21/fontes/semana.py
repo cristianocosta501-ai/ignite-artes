@@ -200,7 +200,7 @@ w("p_pagina", P4(b))
 
 # =================== 25/12 · Carrossel Cide-Digital (notícia) ===================
 NC = "Brasil · Cide-Digital"; TC = 8
-FC = "Fontes: Mobile Time e DPL News, 11.12.26 · fatura ilustrativa"
+FC = "Fontes: Tecnoblog e Mattos Filho, 16.12.26 · fatura ilustrativa"
 FAT2 = '''<div class="pn fat" style="width:560px"><div class="hd"><span>Plataforma grande · ilustrativo</span></div>
 <div class="ln"><span>Receita de publicidade no Brasil</span><b>100</b></div>
 <div class="ln hl"><span>Cide-Digital<br><small>5% da receita bruta</small></span><b>5</b></div>
@@ -208,7 +208,7 @@ FAT2 = '''<div class="pn fat" style="width:560px"><div class="hd"><span>Platafor
 b = f"""{org(470)}{chip(NC)}{logo()}
 {big("5%", 150, 230, OR)}{big("sobre as<br>big techs", 340, 112)}{av(850, 170, 170, 6)}
 {ab(FAT2, 470, 560, 4)}
-{tag("aprovada no Congresso", "w", 62, 620, -3, 36)}{tag("foi à sanção", "k", 110, 706, 2, 38)}
+{tag("Lei 15.588/2026", "w", 62, 620, -3, 36)}{tag("cobrança em abril", "k", 110, 706, 2, 38)}
 {card('<div><b>publicidade, intermediação e dados</b><small>receita bruta mensal</small></div>', 40, 820, -3, 420)}
 {blk("o custo é da plataforma,", 1040, 60, -1.5, 54)}{blk("o <em>repasse</em> é a dúvida", 1118, 76, 1)}
 {pill("arrasta para ver quem paga →", 1204, 66, -2, 36)}{dots(1, TC)}"""
@@ -218,7 +218,7 @@ b = f"""{chip(NC)}{logo()}
 {big("Quem<br>paga", 150, 170)}{sub("Só grupo grande, nos dois limites.", 470, 42)}
 {card('<div class="n">€ 750 mi</div><div><b>de receita global</b><small>no ano anterior</small></div>', 60, 580, -3, 620)}
 {card('<div class="n">R$ 100 mi</div><div><b>no Brasil, nesses serviços</b><small>e os dois ao mesmo tempo</small></div>', 120, 750, 2.5, 660)}
-{tag("cerca de R$ 4,5 bi", "o", 700, 200, -4, 38)}
+{tag("cerca de R$ 4,65 bi", "o", 690, 200, -4, 38)}
 {blk("a conta pequena", 1040, 60, -1.5)}{blk("não paga, mas <em>compra</em> dela", 1118, 76, 1, 52)}
 {pill("e o que entra na base →", 1204, 66, -2, 36)}{dots(2, TC)}{nxt()}"""
 w("ccd_02", P4(b))
@@ -233,12 +233,12 @@ b = f"""{org(470)}{chip(NC)}{logo()}
 {pill("e o calendário →", 1204, 66, -2, 36)}{dots(3, TC)}{nxt()}"""
 w("ccd_03", P4(b))
 
-TLC = '''<div class="tl"><div>09.12<small>Câmara aprova · 361 a 122</small></div><div>10.12<small>Senado aprova com mudanças</small></div>
-<div class="o">11.12<small>Câmara fecha o texto · vai à sanção</small></div><div class="q">abril 2027<small>vigência prevista, segundo a DPL News</small></div></div>'''
+TLC = '''<div class="tl"><div>10.12<small>Senado aprova com mudanças</small></div><div>11.12<small>Câmara fecha o texto</small></div>
+<div class="o">15.12<small>lei sancionada sem vetos</small></div><div class="q">01.04.27<small>começa a cobrança</small></div></div>'''
 b = f"""{chip(NC)}{logo()}
-{big("O<br>calendário", 150, 150)}{sub("Alíquota de 5% mantida pela Câmara.", 430, 42)}
+{big("O<br>calendário", 150, 150)}{sub("Lei nº 15.588, publicada em 16/12.", 430, 42)}
 {ab('<div class="pn" style="width:700px;padding:26px 30px">' + TLC + '</div>', 60, 540, -2)}
-{tag("redução para quem emprega: rejeitada", "k", 200, 950, 2, 30)}
+{tag("redução de até 75%: depende de regulamento", "k", 120, 950, 2, 30)}
 {blk("o plano de 2027 já", 1040, 60, -1.5)}{blk("pega o <em>segundo trimestre</em>", 1118, 76, 1, 52)}
 {pill("e quem disse o quê →", 1204, 66, -2, 36)}{dots(4, TC)}{nxt()}"""
 w("ccd_04", P4(b))

@@ -66,9 +66,11 @@ A sua página de destino foi revisada junto com a campanha deste ano?
 
 #cro #landingpage #midiapaga #performance"""
 
-P5 = """O Congresso aprovou uma contribuição de 5% sobre a receita das big techs no Brasil, e a publicidade digital está na base.
+P5 = """Desde 16 de dezembro, o Brasil tem uma contribuição de 5% sobre a receita das big techs, e a publicidade digital está na base.
 
-Segundo o Mobile Time e a DPL News, a Cide-Digital foi aprovada em 11 de dezembro e seguiu para sanção. A alíquota é de 5% sobre a receita bruta mensal de publicidade, intermediação e uso de dados de brasileiros. Paga só o grupo que fatura mais de 750 milhões de euros no mundo, cerca de R$ 4,5 bilhões, e mais de R$ 100 milhões no Brasil nesses serviços. Na primeira votação, a Câmara aprovou o texto por 361 a 122. Na volta do Senado, manteve os 5% e rejeitou a redução de alíquota que os senadores tinham incluído. A vigência prevista é abril de 2027, segundo a DPL News. O IAB Brasil pediu 2% sobre a receita líquida e a contribuição destacada na nota fiscal.
+A Cide-Digital virou a Lei nº 15.588, sancionada sem vetos em 15 de dezembro e publicada no Diário Oficial no dia seguinte. A alíquota é de 5% sobre a receita bruta mensal de publicidade, intermediação e uso de dados de brasileiros. Paga só o grupo que fatura pelo menos 750 milhões de euros no mundo, cerca de R$ 4,65 bilhões, e pelo menos R$ 100 milhões no Brasil nesses serviços. A cobrança começa em 1º de abril de 2027. A lei prevê redução de até 75% para quem usa muita mão de obra com carteira no Brasil, mas isso ainda depende de regulamento.
+
+Um detalhe pesa para quem compra mídia: segundo o escritório Mattos Filho, a empresa brasileira que paga a uma plataforma no exterior deve reter e recolher a contribuição.
 
 A cobrança é da plataforma. Até agora, não vi nenhuma plataforma dizer se vai repassar. Na minha leitura, o plano de 2027 já deveria ter:
 
@@ -76,12 +78,13 @@ A cobrança é da plataforma. Até agora, não vi nenhuma plataforma dizer se va
 2. Custo por venda acompanhado mês a mês, por plataforma, para ver o repasse cedo
 3. A taxa de marketplace no cálculo de margem, porque intermediação também entra
 
+E, se a fatura de mídia vem do exterior, uma conversa com o financeiro sobre a retenção antes de abril.
+
 Você já colocou um cenário de repasse no plano de 2027?
 
 #midiapaga #planejamento #bigtechs #marketing"""
-C5 = """Fontes: Mobile Time, 11/12/2026, "Cide-Digital aprovada": https://www.mobiletime.com.br/noticias/11/12/2026/cide-digital-aprovada-2/
-DPL News, 11/12/2026, "Taxação das big techs segue para sanção presidencial": https://dplnews.com/taxacao-das-big-techs-segue-para-sancao-presidencial/
-Até a data desta publicação, eu não encontrei registro da sanção."""
+C5 = """Fontes: Tecnoblog, 16/12/2026, "Começa a valer o novo imposto sobre big techs": https://tecnoblog.net/noticias/comeca-a-valer-o-novo-imposto-sobre-big-techs-veja-o-que-muda/
+Mattos Filho, 16/12/2026, resumo da Lei nº 15.588/2026: https://www.mattosfilho.com.br/unico/cide-digital-regras-tributacao/"""
 
 ART_T = "Como eu escolho a conversão que a conta otimiza"
 ART = """Como eu escolho a conversão que a conta otimiza
