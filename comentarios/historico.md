@@ -157,3 +157,9 @@
 - Pista fora da regra (post não aberto e sem link, sem comentário pronto): Christian Amling escreveu no LinkedIn em 21/12 sobre um servidor MCP do Search Console não anunciado pelo Google, segundo a PPC Land de 23/12; a matéria não traz a URL do post. Tema de SEO, em inglês ou alemão, não conferido.
 - Vigésimo oitavo dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
 - Lista de alvos sem alterações; nenhum nome novo nesta semana.
+
+## 2026-12-24 (quinta)
+- Nenhum post sugerido. Duas buscas no LinkedIn (Meta Ads, Google Ads, mídia paga, tráfego pago, marketing, varejo, anúncios, Natal e prefixos de ID 75417 e 75418 das publicações de 22 a 24/12) só devolveram posts de 2020 a meados de 2026 e páginas de perfil. A abertura de 4 páginas e perfis da lista (Meio & Mensagem, Google Ads, E-Commerce Brasil, Rafael Kiso) falhou por permissão de leitura não concedida nesta execução. Nada foi completado com post antigo.
+- Pista fora da regra (post dentro da janela pelo ID, mas não aberto; sem comentário pronto), link dado pelo resumo do Search Engine Roundtable de 23/12/2026: Mike Ryan, sobre os incentivos e modelos de negócio por trás dos anúncios em carrossel de CSS (serviços de comparação de preços do Google Shopping, tema europeu), com gráfico; pelo ID, a publicação é de 22/12 às 14h45 UTC (11h45 de Brasília), dentro das 48 horas só até o fim da manhã de 24/12. Em inglês. https://www.linkedin.com/posts/mikeryanretail_ok-heres-my-final-take-on-the-incentives-share-7541151818840719360-m5rq/
+- Vigésimo nono dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
+- Lista de alvos sem alterações; nenhum nome novo nesta semana.
