@@ -83,7 +83,7 @@ Em 18 de dezembro, a Meta lançou o Interests, um conector do Muse, o assistente
 
 O Muse fala português no Brasil desde 3 de dezembro, mas o post da Meta fala em "most regions" e não cita países. Para o Brasil, ainda é algo a confirmar.
 
-Na minha leitura, é o primeiro sinal de intenção declarada em conversa entrando no anúncio de uma rede social grande. Até abril, eu deixaria a casa pronta:
+Na minha leitura, a conversa com a IA vira mais um sinal de intenção dentro do anúncio, e um sinal que a própria pessoa declarou. Até abril, eu deixaria a casa pronta:
 
 1. Página do produto respondendo o que a pessoa pergunta à IA: preço, prazo e troca
 2. Catálogo com título, foto e preço iguais aos da página
