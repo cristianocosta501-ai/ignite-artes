@@ -163,3 +163,9 @@
 - Pista fora da regra (post dentro da janela pelo ID, mas não aberto; sem comentário pronto), link dado pelo resumo do Search Engine Roundtable de 23/12/2026: Mike Ryan, sobre os incentivos e modelos de negócio por trás dos anúncios em carrossel de CSS (serviços de comparação de preços do Google Shopping, tema europeu), com gráfico; pelo ID, a publicação é de 22/12 às 14h45 UTC (11h45 de Brasília), dentro das 48 horas só até o fim da manhã de 24/12. Em inglês. https://www.linkedin.com/posts/mikeryanretail_ok-heres-my-final-take-on-the-incentives-share-7541151818840719360-m5rq/
 - Vigésimo nono dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
 - Lista de alvos sem alterações; nenhum nome novo nesta semana.
+
+## 2026-12-25 (sexta)
+- Nenhum post sugerido. Duas buscas no LinkedIn (Meta Ads, Google Ads, mídia paga, tráfego pago, varejo, retail media, marketing, Natal e prefixo de ID 7542) só devolveram posts de 2020 a 2023 e páginas de perfil. A abertura de 6 páginas e perfis da lista (Meio & Mensagem, E-Commerce Brasil, Google Ads, Rafael Kiso, Mercado & Consumo, Gustavo Esteves) falhou por permissão de leitura não concedida nesta execução. Nada foi completado com post antigo.
+- Nenhuma pista fora da regra hoje: o resumo do Search Engine Roundtable de 24/12 não trazia link de post do LinkedIn.
+- Trigésimo dia útil seguido sem post (seis semanas inteiras): a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
+- Lista de alvos sem alterações; nenhum nome novo nesta semana.
