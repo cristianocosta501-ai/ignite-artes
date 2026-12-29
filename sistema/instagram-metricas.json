@@ -1,8 +1,8 @@
 {
-"fetchedAt": "2026-12-28T08:40:00Z",
+"fetchedAt": "2026-12-29T08:23:00Z",
 "source": "Metricool",
 "profile": "ignit.agency",
-"followers": 64,
+"followers": 63,
 "daily": [
 {
 "d": "2026-09-04",
@@ -692,7 +692,13 @@
 "d": "2026-12-27",
 "followers": 64,
 "reach": 4,
-"views": 15
+"views": 17
+},
+{
+"d": "2026-12-28",
+"followers": 63,
+"reach": 13,
+"views": 40
 }
 ],
 "posts": [
@@ -1807,8 +1813,8 @@
 "region": "Brasil",
 "title": "O que é o RAIO-X da conta de anúncios da Ignite",
 "url": "https://www.instagram.com/reel/DhDdkz1BPIp/",
-"reach": 13,
-"views": 24,
+"reach": 14,
+"views": 25,
 "likes": 6,
 "comments": 0,
 "saves": 5,
@@ -1872,9 +1878,9 @@
 "region": "Brasil",
 "title": "Cola esses 3 prompts antes de aumentar o orçamento: um para achar onde o comprador desiste, um para reescrever a primeira frase com filtro e um para qualificar no WhatsApp antes de passar preço.",
 "url": "https://www.instagram.com/reel/DhDv0dCObH_/",
-"reach": 13,
-"views": 19,
-"likes": 7,
+"reach": 14,
+"views": 20,
+"likes": 8,
 "comments": 0,
 "saves": 4,
 "shares": 0
@@ -1937,22 +1943,41 @@
 "region": "Brasil",
 "title": "Orçamento de anúncio para janeiro sem chutar número.",
 "url": "https://www.instagram.com/p/Dg8DJuADHF7/",
-"reach": 18,
-"views": 63,
+"reach": 20,
+"views": 65,
 "likes": 7,
 "comments": 0,
 "saves": 5,
 "shares": 0
+},
+{
+"date": "2026-12-28",
+"type": "Reel",
+"region": "Brasil",
+"title": "A verba de janeiro em 3 contas",
+"url": "https://www.instagram.com/reel/Dhfyo91tobb/",
+"reach": 10,
+"views": 21,
+"likes": 7,
+"comments": 0,
+"saves": 5,
+"shares": 0
+},
+{
+"date": "2026-12-28",
+"type": "Reel",
+"region": "EUA",
+"title": "Salva as 3 perguntas para fazer para sua agência. Você recebe relatório em português?",
+"url": "https://www.instagram.com/reel/DhGOofZTpDG/",
+"reach": 12,
+"views": 17,
+"likes": 6,
+"comments": 0,
+"saves": 3,
+"shares": 0
 }
 ],
 "queue": [
-{
-"date": "2026-12-28",
-"time": "12h",
-"type": "Reel",
-"region": "Brasil",
-"title": "A verba de janeiro em 3 contas"
-},
 {
 "date": "2026-12-29",
 "time": "12h",
