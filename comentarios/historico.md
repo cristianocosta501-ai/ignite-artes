@@ -175,3 +175,9 @@
 - Pista fora da regra (post não visto, sem link e sem comentário pronto): Thomas Eccel publicou no LinkedIn sobre a exigência de evento de compra com ID de produto no remarketing de carrinho abandonado do Google Ads, segundo o PPC News Feed de 26/12; a matéria não traz a URL do post nem a data dele. Em inglês, achável no perfil dele.
 - Trigésimo primeiro dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
 - Lista de alvos sem alterações; nenhum nome novo nesta semana.
+
+## 2026-12-29 (terça)
+- Nenhum post sugerido. Duas buscas no LinkedIn (Meta Ads, Google Ads, mídia paga, tráfego pago, planejamento 2027, marketing, varejo, anúncios e prefixos de ID 75433 a 75435 das publicações de 28 e 29/12) só devolveram posts de 2020 a 2023, páginas de perfil e artigos de blog. A abertura de 8 páginas e perfis da lista (Meio & Mensagem, E-Commerce Brasil, Google Ads, Rafael Kiso, Mercado & Consumo, Gustavo Esteves, IAB Brasil, Eduardo Terra) falhou por permissão de leitura não concedida nesta execução. Nada foi completado com post antigo.
+- Nenhuma pista fora da regra hoje: o resumo do Search Engine Roundtable de 28/12 e o resumo semanal do JXT Group de 28/12 não traziam link de post do LinkedIn.
+- Trigésimo segundo dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
+- Lista de alvos sem alterações; nenhum nome novo nesta semana.
