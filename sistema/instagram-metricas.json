@@ -1,5 +1,5 @@
 {
-"fetchedAt": "2026-12-29T08:23:00Z",
+"fetchedAt": "2026-12-30T08:30:00Z",
 "source": "Metricool",
 "profile": "ignit.agency",
 "followers": 63,
@@ -699,6 +699,12 @@
 "followers": 63,
 "reach": 13,
 "views": 40
+},
+{
+"d": "2026-12-29",
+"followers": 63,
+"reach": 15,
+"views": 58
 }
 ],
 "posts": [
@@ -1956,8 +1962,8 @@
 "region": "Brasil",
 "title": "A verba de janeiro em 3 contas",
 "url": "https://www.instagram.com/reel/Dhfyo91tobb/",
-"reach": 10,
-"views": 21,
+"reach": 11,
+"views": 22,
 "likes": 7,
 "comments": 0,
 "saves": 5,
@@ -1970,21 +1976,40 @@
 "title": "Salva as 3 perguntas para fazer para sua agência. Você recebe relatório em português?",
 "url": "https://www.instagram.com/reel/DhGOofZTpDG/",
 "reach": 12,
-"views": 17,
+"views": 19,
+"likes": 7,
+"comments": 0,
+"saves": 4,
+"shares": 0
+},
+{
+"date": "2026-12-29",
+"type": "Carrossel",
+"region": "Brasil",
+"title": "O que muda no marketing da pequena empresa em 2027",
+"url": "https://www.instagram.com/p/DhiXH8PJevC/",
+"reach": 11,
+"views": 29,
 "likes": 6,
+"comments": 0,
+"saves": 3,
+"shares": 0
+},
+{
+"date": "2026-12-29",
+"type": "Carrossel",
+"region": "Brasil",
+"title": "Em 2010, Steve Jobs enviou um e-mail para si mesmo.",
+"url": "https://www.instagram.com/p/Dg8C4tYjNwr/",
+"reach": 10,
+"views": 14,
+"likes": 3,
 "comments": 0,
 "saves": 3,
 "shares": 0
 }
 ],
 "queue": [
-{
-"date": "2026-12-29",
-"time": "12h",
-"type": "Carrossel",
-"region": "Brasil",
-"title": "O que muda no marketing da pequena empresa em 2027"
-},
 {
 "date": "2026-12-30",
 "time": "12h",
