@@ -181,3 +181,9 @@
 - Nenhuma pista fora da regra hoje: o resumo do Search Engine Roundtable de 28/12 e o resumo semanal do JXT Group de 28/12 não traziam link de post do LinkedIn.
 - Trigésimo segundo dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
 - Lista de alvos sem alterações; nenhum nome novo nesta semana.
+
+## 2026-12-30 (quarta)
+- Nenhum post sugerido. Duas buscas no LinkedIn (Meta Ads, Google Ads, mídia paga, tráfego pago, planejamento 2027, marketing, varejo, anúncios e prefixos de ID 75435 a 75438 das publicações de 28 a 30/12) só devolveram posts de 2020 a meados de 2026, páginas de ajuda e artigos de blog. A abertura de 8 páginas e perfis da lista (Meio & Mensagem, E-Commerce Brasil, Google Ads, Rafael Kiso, Mercado & Consumo, Gustavo Esteves, IAB Brasil, Eduardo Terra) falhou por permissão de leitura não concedida nesta execução. Nada foi completado com post antigo.
+- Pista fora da regra (link curto não aberto, autor e data não conferidos, sem comentário pronto): a matéria do Search Engine Roundtable de 29/12 sobre os requisitos de gasto mínimo dos formulários de lead do Google Ads aponta uma discussão no LinkedIn em https://lnkd.in/p/g2PhKYMG. Em inglês.
+- Trigésimo terceiro dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
+- Lista de alvos sem alterações; nenhum nome novo nesta semana.
