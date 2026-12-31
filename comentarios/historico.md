@@ -187,3 +187,9 @@
 - Pista fora da regra (link curto não aberto, autor e data não conferidos, sem comentário pronto): a matéria do Search Engine Roundtable de 29/12 sobre os requisitos de gasto mínimo dos formulários de lead do Google Ads aponta uma discussão no LinkedIn em https://lnkd.in/p/g2PhKYMG. Em inglês.
 - Trigésimo terceiro dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
 - Lista de alvos sem alterações; nenhum nome novo nesta semana.
+
+## 2026-12-31 (quinta)
+- Nenhum post sugerido. Duas buscas no LinkedIn (Meta Ads, Google Ads, mídia paga, tráfego pago, planejamento 2027, marketing, varejo, retrospectiva e prefixos de ID 75439 a 75443 das publicações de 29 a 31/12) só devolveram posts de 2021 a 2024, páginas de empresa e matérias de portais. A abertura de 8 páginas e perfis da lista (Meio & Mensagem, E-Commerce Brasil, Google Ads, Rafael Kiso, Mercado & Consumo, Gustavo Esteves, IAB Brasil, Eduardo Terra) falhou por permissão de leitura não concedida nesta execução. Nada foi completado com post antigo.
+- Nenhuma pista fora da regra hoje: o resumo do Search Engine Roundtable de 30/12 não trazia link de post do LinkedIn.
+- Trigésimo quarto dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
+- Lista de alvos sem alterações; nenhum nome novo nesta semana.
