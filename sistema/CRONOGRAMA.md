@@ -17,7 +17,7 @@ Até 30/12 não há peça para produzir. O retrofit de áudio de todos os Reels 
 | Qua 23/12 | 12h | Reel | Tendências | 5 mudanças de 2026 que mexeram nos seus anúncios | Publicado em 23/12 (Cristiano); áudio refeito em 16/12, 32/32 sons no frame |
 | Seg 28/12 | 12h | Reel | Otimização | A verba de janeiro em 3 contas | Publicado em 28/12 (Cristiano); áudio refeito em 16/12, 26/26 sons no frame |
 | Ter 29/12 | 12h | Carrossel | Tendências | O que muda no marketing da pequena empresa em 2027 | Publicado em 29/12 (Cristiano) |
-| Qua 30/12 | 12h | Reel | Serviços | O painel que a Ignite abre toda segunda | Na fila (Cristiano, 14/12); áudio refeito em 16/12, 25/25 sons no frame |
+| Qua 30/12 | 12h | Reel | Serviços | O painel que a Ignite abre toda segunda | Publicado em 30/12 (Cristiano); áudio refeito em 16/12, 25/25 sons no frame |
 
 ## Janeiro: próximas peças
 
