@@ -193,3 +193,9 @@
 - Nenhuma pista fora da regra hoje: o resumo do Search Engine Roundtable de 30/12 não trazia link de post do LinkedIn.
 - Trigésimo quarto dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
 - Lista de alvos sem alterações; nenhum nome novo nesta semana.
+
+## 2027-01-01 (sexta, feriado)
+- Nenhum post sugerido. Duas buscas no LinkedIn (Google Ads, Meta Ads, mídia paga, tráfego pago, planejamento 2027, marketing e prefixos de ID 7543 e 7544) só devolveram posts de 2020 a 2025. A abertura de 8 páginas e perfis da lista (Meio & Mensagem, E-Commerce Brasil, Google Ads, Rafael Kiso, Mercado & Consumo, Gustavo Esteves, IAB Brasil, Eduardo Terra) falhou por permissão de leitura não concedida nesta execução. Nada foi completado com post antigo.
+- Pista fora da regra (post não visto, sem link, sem data e sem comentário pronto): o resumo do Search Engine Roundtable de 31/12 cita um post de Claudia Tomina no LinkedIn sobre o Google marcando empresas no Ask Maps. Em inglês, tema de busca local.
+- Trigésimo quinto dia útil seguido sem post: a busca na web não indexa posts recentes do LinkedIn. A rotina só rende se o Cristiano colar links de posts ou se houver outra fonte de posts.
+- Lista de alvos sem alterações; nenhum nome novo nesta semana.
